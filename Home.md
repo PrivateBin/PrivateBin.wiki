@@ -32,7 +32,7 @@ This fork of ZeroBin refactored the source code to allow easier and cleaner exte
 ## Options
 
 Some features are optional and can be enabled or disabled in the [configuration
-file](https://github.com/elrido/ZeroBin/wiki/Configuration):
+file](Configuration):
 
 - Discussions
 
