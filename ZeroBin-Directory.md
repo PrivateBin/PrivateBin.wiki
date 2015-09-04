@@ -6,7 +6,7 @@ URL | Version | Notes
 ----|---------|------
 https://paste.scurvynet.com/ | 0.20 | file support
 https://snip.dssr.ch/ | 0.20
-https://secret.hexaly.se/ | 0.20 | SSL only via RapidSSL signed cert
+https://secret.hexaly.se/ | 0.20 | SSL with RapidSSL signed cert
 http://sebsauvage.net/paste/ | 0.19.2
 https://wiidatabase.de/paste/ | 0.19.1 | german / deutsch
 https://ponywave.de/PonyPaste/ | 0.19-1 | german / deutsch
