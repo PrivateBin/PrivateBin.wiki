@@ -57,7 +57,7 @@ http://www.karinafolkmusic.altervista.org/zerobin/ | 0.15
 URL | Notes
 ----|------
 http://0bin.net/ | Python rewrite
-https://paste.podso.net/ | unknown ZeroBin version
+https://n.wzm.me/ | unknown ZeroBin version, SSL via self-signed cert
 https://zerobin.pajonzeck.de/ | unknown ZeroBin version, cert expired at 30.08.2015
 
 Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net (1024D/5F621F57).
