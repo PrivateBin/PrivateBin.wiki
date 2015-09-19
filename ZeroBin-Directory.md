@@ -1,4 +1,4 @@
-Need a server to paste your texts? Here is a list URLs to choose from (in not necessarily objective order):
+Need a server to paste your texts? Here is a list of URLs to choose from (in not necessarily objective order):
 
 ## ZeroBin >= 0.19
 
