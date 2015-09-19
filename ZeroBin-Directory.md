@@ -4,13 +4,15 @@ Need a server to paste your texts? Here is a list URLs to choose from (in not ne
 
 URL | Version | Notes
 ----|---------|------
+https://snip.dssr.ch/ | 0.21 | file support
+https://secret.hexaly.se/ | 0.21 | SSL with GeoTrust signed cert
 https://paste.scurvynet.com/ | 0.20 | file support
-https://snip.dssr.ch/ | 0.20
-https://secret.hexaly.se/ | 0.20 | SSL with GeoTrust signed cert
 http://sebsauvage.net/paste/ | 0.19.2
 https://wiidatabase.de/paste/ | 0.19.1 | german / deutsch
 https://ponywave.de/PonyPaste/ | 0.19-1 | german / deutsch
 https://paste.unit193.net/ | 0.19
+https://paste.priva.si/ | 0.19
+https://zerobin.net/ | 0.19
 http://zerobin.carnialug.net/ | 0.19
 http://danesjenovdan.si/djnbin/ | 0.19 | slovene / slovenščina
 http://paste.gehaxelt.in/ | 0.19
@@ -32,6 +34,7 @@ URL | Version
 https://wtf.roflcopter.fr/paste/ | 0.18
 http://anadrark.com/zerobin/ | 0.18
 http://traviscj.com/ZeroBin/ | 0.18
+http://zb.zerosgaming.de/ | 0.18
 
 ## ZeroBin 0.15
 
