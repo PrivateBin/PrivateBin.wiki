@@ -38,11 +38,13 @@ root. This new location must still be accessible to your webserver / PHP process
 > Your zerobin installation lives in a subfolder called "paste" inside of your
 > document root. The URL looks like this:
 > http://example.com/paste/
+>
 > The full path of ZeroBin on your webserver is:
 > /home/example.com/htdocs/paste
 > 
 > When setting the path like this:
 > define('PATH', '../../secret/zerobin/');
+>
 > ZeroBin will look for your includes here:
 > /home/example.com/secret/zerobin
 
