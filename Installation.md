@@ -1,6 +1,6 @@
 ## Basic installation
 
-tl;dr: Download the [latest release](https://github.com/elrido/ZeroBin/releases/latest) archive and extract it in your web hosts folder were you want to install your ZeroBin instance.
+**TL;DR:** Download the [latest release archive](https://github.com/elrido/ZeroBin/releases/latest) and extract it in your web hosts folder were you want to install your ZeroBin instance.
 
 ### Requirements
 
