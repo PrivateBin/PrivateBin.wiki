@@ -24,7 +24,6 @@ http://zerobin.thican.net/ | 0.19
 http://paste.vinilox.eu/ | 0.19
 http://paste.xoofoo.org/ | 0.19
 http://zerobin.zertrin.org/ | 0.19
-https://s.gks.gs/paste/ | 0.19 | cert expired at 08.04.2015
 https://zerobin.permutation.net/ | 0.19 | cert expired at 09.09.2014
 
 ## ZeroBin 0.18
@@ -58,6 +57,5 @@ URL | Notes
 ----|------
 http://0bin.net/ | Python rewrite
 https://n.wzm.me/ | unknown ZeroBin version, SSL via self-signed cert
-https://zerobin.pajonzeck.de/ | unknown ZeroBin version, cert expired at 30.08.2015
 
 Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net (1024D/5F621F57).
