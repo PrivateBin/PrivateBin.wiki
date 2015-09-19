@@ -31,23 +31,23 @@ https://zerobin.permutation.net/ | 0.19 | cert expired at 09.09.2014
 
 URL | Notes
 ----|------
-http://anadrark.com/zerobin/
-http://traviscj.com/ZeroBin/
-http://zb.zerosgaming.de/
+http://anadrark.com/zerobin/ | 
+http://traviscj.com/ZeroBin/ | 
+http://zb.zerosgaming.de/ | 
 https://wtf.roflcopter.fr/paste/ | uses Google Analytics
 
 ## ZeroBin 0.15
 
 URL | Notes
 ----|------
-https://i1984.cz/paste/
-https://riebart.ca/zerobin/
-http://0.jaegers.net/
-http://nullfile.com/index.php
-http://paste.ethernia.net/
-http://paste.kyleundefined.com/
-http://paste.linuxundich.de/
-http://www.karinafolkmusic.altervista.org/zerobin/
+https://i1984.cz/paste/ | 
+https://riebart.ca/zerobin/ | 
+http://0.jaegers.net/ | 
+http://nullfile.com/index.php | 
+http://paste.ethernia.net/ | 
+http://paste.kyleundefined.com/ | 
+http://paste.linuxundich.de/ | 
+http://www.karinafolkmusic.altervista.org/zerobin/ | 
 http://sepa.tk/ | discussions disabled
 http://p.mufff.in/ | uses Google Analytics
 http://p.55.wf/ | uses Google Adwords
