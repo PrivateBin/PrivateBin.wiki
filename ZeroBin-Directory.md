@@ -29,28 +29,28 @@ https://zerobin.permutation.net/ | 0.19 | cert expired at 09.09.2014
 
 ## ZeroBin 0.18
 
-URL | Version
-----|--------
-https://wtf.roflcopter.fr/paste/ | 0.18
-http://anadrark.com/zerobin/ | 0.18
-http://traviscj.com/ZeroBin/ | 0.18
-http://zb.zerosgaming.de/ | 0.18
+URL | Notes
+----|------
+http://anadrark.com/zerobin/
+http://traviscj.com/ZeroBin/
+http://zb.zerosgaming.de/
+https://wtf.roflcopter.fr/paste/ | uses Google Analytics
 
 ## ZeroBin 0.15
 
-URL | Version
-----|--------
-https://i1984.cz/paste/ | 0.15
-https://riebart.ca/zerobin/ | 0.15
-http://0.jaegers.net/ | 0.15
-http://nullfile.com/index.php | 0.15
-http://p.55.wf/ | 0.15
-http://p.mufff.in/ | 0.15
-http://paste.ethernia.net/ | 0.15
-http://paste.kyleundefined.com/ | 0.15
-http://paste.linuxundich.de/ | 0.15
-http://sepa.tk/ | 0.15
-http://www.karinafolkmusic.altervista.org/zerobin/ | 0.15
+URL | Notes
+----|------
+https://i1984.cz/paste/
+https://riebart.ca/zerobin/
+http://0.jaegers.net/
+http://nullfile.com/index.php
+http://paste.ethernia.net/
+http://paste.kyleundefined.com/
+http://paste.linuxundich.de/
+http://www.karinafolkmusic.altervista.org/zerobin/
+http://sepa.tk/ | discussions disabled
+http://p.mufff.in/ | uses Google Analytics
+http://p.55.wf/ | uses Google Adwords
 
 ## Unknown / Other
 
