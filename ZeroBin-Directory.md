@@ -4,7 +4,8 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
-https://snip.dssr.ch/ | 0.21 | file support
+https://jaegers.net/apps/zerobin/ | 0.21 | 
+https://snip.dssr.ch/ | 0.21 | file support, SSL with GeoTrust signed cert
 https://secret.hexaly.se/ | 0.21 | SSL with GeoTrust signed cert
 https://paste.scurvynet.com/ | 0.20 | file support
 http://sebsauvage.net/paste/ | 0.19.2
@@ -41,7 +42,6 @@ URL | Notes
 ----|------
 https://i1984.cz/paste/ | 
 https://riebart.ca/zerobin/ | 
-http://0.jaegers.net/ | 
 http://nullfile.com/index.php | 
 http://paste.ethernia.net/ | 
 http://paste.kyleundefined.com/ | 
