@@ -78,7 +78,8 @@ For reference or if you want to create the table schema for yourself:
         postdate INT,
         expiredate INT,
         opendiscussion INT,
-        burnafterreading INT
+        burnafterreading INT,
+        meta TEXT
     );
     
     CREATE TABLE prefix_comment (
