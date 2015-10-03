@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
+https://www.systemli.org/paste/  | 0.21.1 | forced SSL, no files atm
 https://jaegers.net/apps/zerobin/ | 0.21 | 
 https://snip.dssr.ch/ | 0.21 | file support, SSL with GeoTrust signed cert
 https://secret.hexaly.se/ | 0.21 | SSL with GeoTrust signed cert
