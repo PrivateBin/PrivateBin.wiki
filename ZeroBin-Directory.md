@@ -6,12 +6,14 @@ URL | Version | Notes
 ----|---------|------
 https://www.systemli.org/paste/  | 0.21.1 | forced SSL, no files atm
 https://secret.hexaly.se/ | 0.21.1 | SSL with GeoTrust signed cert
-https://jaegers.net/apps/zerobin/ | 0.21 | 
-https://snip.dssr.ch/ | 0.21 | file support, SSL with GeoTrust signed cert
+https://paste.fizi.ca/ | 0.21.1 | file support, SSL
+https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
+https://jaegers.net/apps/zerobin/ | 0.21.1 | SSL
+https://snip.dssr.ch/ | 0.21.1 | file support, forced SSL with GeoTrust signed cert
 https://paste.scurvynet.com/ | 0.20 | file support
 http://sebsauvage.net/paste/ | 0.19.2
-https://wiidatabase.de/paste/ | 0.19.1 | german / deutsch
-https://ponywave.de/PonyPaste/ | 0.19-1 | german / deutsch
+https://wiidatabase.de/paste/ | 0.19-1 | german / deutsch
+http://paste.linuxundich.de/ | 0.19
 https://paste.unit193.net/ | 0.19
 https://paste.priva.si/ | 0.19
 https://zerobin.net/ | 0.19
@@ -24,7 +26,7 @@ http://paste.mac.info.pl/ | 0.19 | SSL only via self-signed cert
 http://paste.piratux.com/ | 0.19
 http://zerobin.thican.net/ | 0.19
 http://paste.vinilox.eu/ | 0.19
-http://paste.xoofoo.org/ | 0.19
+http://paste.xoofoo.org/ | 0.19 | custom theme
 http://zerobin.zertrin.org/ | 0.19
 https://zerobin.permutation.net/ | 0.19 | cert expired at 09.09.2014
 
@@ -41,12 +43,9 @@ https://wtf.roflcopter.fr/paste/ | uses Google Analytics
 
 URL | Notes
 ----|------
-https://i1984.cz/paste/ | 
-https://riebart.ca/zerobin/ | 
 http://nullfile.com/index.php | 
 http://paste.ethernia.net/ | 
 http://paste.kyleundefined.com/ | 
-http://paste.linuxundich.de/ | 
 http://www.karinafolkmusic.altervista.org/zerobin/ | 
 http://sepa.tk/ | discussions disabled
 http://p.mufff.in/ | uses Google Analytics
