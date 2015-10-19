@@ -13,10 +13,11 @@ https://snip.dssr.ch/ | 0.21.1 | file support, forced SSL with GeoTrust signed c
 https://paste.scurvynet.com/ | 0.20 | file support
 http://sebsauvage.net/paste/ | 0.19.2
 https://wiidatabase.de/paste/ | 0.19-1 | german / deutsch
-http://paste.linuxundich.de/ | 0.19
+https://paste.siwhine.net/ | 0.19
 https://paste.unit193.net/ | 0.19
 https://paste.priva.si/ | 0.19
 https://zerobin.net/ | 0.19
+http://paste.linuxundich.de/ | 0.19
 http://zerobin.carnialug.net/ | 0.19
 http://danesjenovdan.si/djnbin/ | 0.19 | slovene / slovenščina
 http://paste.gehaxelt.in/ | 0.19
