@@ -4,12 +4,14 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
+https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert
+https://paste.fizi.ca/ | 0.22 | file support, SSL
+https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
+http://paste.mccluster.eu/ | 0.22 
+https://h0t.in/paste/ | 0.21.1 | SSL, cyborg bootstrap theme
 https://www.systemli.org/paste/  | 0.21.1 | forced SSL, no files atm
-https://secret.hexaly.se/ | 0.21.1 | SSL with GeoTrust signed cert
-https://paste.fizi.ca/ | 0.21.1 | file support, SSL
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
 https://jaegers.net/apps/zerobin/ | 0.21.1 | SSL
-https://snip.dssr.ch/ | 0.21.1 | file support, forced SSL with GeoTrust signed cert
 https://paste.scurvynet.com/ | 0.20 | file support
 http://sebsauvage.net/paste/ | 0.19.2
 https://wiidatabase.de/paste/ | 0.19-1 | german / deutsch
