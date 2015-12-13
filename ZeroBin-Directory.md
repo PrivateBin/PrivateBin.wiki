@@ -8,13 +8,13 @@ https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert
 https://paste.fizi.ca/ | 0.22 | file support, SSL
 https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
 http://paste.mccluster.eu/ | 0.22 
+https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL
 https://h0t.in/paste/ | 0.21.1 | SSL, cyborg bootstrap theme
 https://www.systemli.org/paste/  | 0.21.1 | forced SSL, no files atm
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
 https://jaegers.net/apps/zerobin/ | 0.21.1 | SSL
 https://paste.scurvynet.com/ | 0.20 | file support
 http://sebsauvage.net/paste/ | 0.19.2
-https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL
 https://paste.siwhine.net/ | 0.19
 https://paste.unit193.net/ | 0.19
 https://paste.priva.si/ | 0.19
