@@ -14,7 +14,7 @@ https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
 https://jaegers.net/apps/zerobin/ | 0.21.1 | SSL
 https://paste.scurvynet.com/ | 0.20 | file support
 http://sebsauvage.net/paste/ | 0.19.2
-https://wiidatabase.de/paste/ | 0.19-1 | german / deutsch
+https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL
 https://paste.siwhine.net/ | 0.19
 https://paste.unit193.net/ | 0.19
 https://paste.priva.si/ | 0.19
