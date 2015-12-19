@@ -18,7 +18,7 @@ This upgrade guide is intended for installations of ZeroBin version 0.19 Alpha a
 
 7. Upload the contents of the archive you downloaded in "Preparations" step 3. into your document root.
 
-8. Edit the newly created file `cfg/conf.ini` with a text editor:
+8. Copy the newly created file `cfg/conf.ini.sample` into `cfg/conf.ini` and edit it with a text editor:
 
   1. Change the setting `base64version` to "1.7". This is required so that all your existing pastes can still be decoded correctly by the base64-javascript-library.
 
