@@ -4,21 +4,25 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
+https://pub.fedorov.net/ | 0.22 | forced SSL
+https://paste.tecff.de/ | 0.22 | forced SSL
+https://xorpaste.com/ | 0.22 | modified darkstrap theme, forced SSL, Tor hidden service
 https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert
-https://paste.fizi.ca/ | 0.22 | file support, SSL
+https://paste.fizi.ca/ | 0.22 | file support, SSL, darkstrap theme
 https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
-http://paste.mccluster.eu/ | 0.22 
-https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL
+http://paste.mccluster.eu/ | 0.22 | darkstrap theme
+https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL, darkstrap theme
 https://h0t.in/paste/ | 0.21.1 | SSL, cyborg bootstrap theme
 https://www.systemli.org/paste/  | 0.21.1 | forced SSL, no files atm
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
 https://jaegers.net/apps/zerobin/ | 0.21.1 | SSL
 https://paste.scurvynet.com/ | 0.20 | file support
 http://sebsauvage.net/paste/ | 0.19.2
-https://paste.siwhine.net/ | 0.19
 https://paste.unit193.net/ | 0.19
 https://paste.priva.si/ | 0.19
 https://zerobin.net/ | 0.19
+https://wtf.roflcopter.fr/paste/ | uses Google Analytics
+http://anadrark.com/zerobin/ | 0.19
 http://paste.linuxundich.de/ | 0.19
 http://zerobin.carnialug.net/ | 0.19
 http://danesjenovdan.si/djnbin/ | 0.19 | slovene / slovenščina
@@ -37,10 +41,8 @@ https://zerobin.permutation.net/ | 0.19 | cert expired at 09.09.2014
 
 URL | Notes
 ----|------
-http://anadrark.com/zerobin/ | 
 http://traviscj.com/ZeroBin/ | 
 http://zb.zerosgaming.de/ | 
-https://wtf.roflcopter.fr/paste/ | uses Google Analytics
 
 ## ZeroBin 0.15
 
@@ -52,7 +54,6 @@ http://paste.kyleundefined.com/ |
 http://www.karinafolkmusic.altervista.org/zerobin/ | 
 http://sepa.tk/ | discussions disabled
 http://p.mufff.in/ | uses Google Analytics
-http://p.55.wf/ | uses Google Adwords
 
 ## Unknown / Other
 
