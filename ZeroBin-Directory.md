@@ -12,8 +12,8 @@ https://paste.fizi.ca/ | 0.22 | file support, SSL, darkstrap theme
 https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
 http://paste.mccluster.eu/ | 0.22 | darkstrap theme
 https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL, darkstrap theme
+https://www.systemli.org/paste/  | 0.22 | forced SSL, no files atm
 https://h0t.in/paste/ | 0.21.1 | SSL, cyborg bootstrap theme
-https://www.systemli.org/paste/  | 0.21.1 | forced SSL, no files atm
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
 https://jaegers.net/apps/zerobin/ | 0.21.1 | SSL
 https://paste.scurvynet.com/ | 0.20 | file support
