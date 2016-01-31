@@ -68,7 +68,7 @@ http://p.mufff.in/ | uses Google Analytics
 URL | Notes
 ----|------
 http://0bin.net/ | Python rewrite
-https://paste.scurvynet.com/ | 0.20 | fork, bootstrap theme, file support
+https://paste.scurvynet.com/ | 0.19 fork, bootstrap theme, file support
 https://n.wzm.me/ | unknown ZeroBin version, SSL via self-signed cert
 
 Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net (1024D/5F621F57).
