@@ -1,22 +1,30 @@
 Need a server to paste your texts? Here is a list of URLs to choose from (in not necessarily objective order):
 
-## ZeroBin >= 0.19
+## ZeroBin >= 0.21
 
 URL | Version | Notes
 ----|---------|------
+https://grey.pw/paste/ | 0.22 | forced SSL
+https://paste.tecff.de/ | 0.22 | forced SSL
+https://paste.coded.io/ | 0.22 | forced SSL
 https://pub.fedorov.net/ | 0.22 | forced SSL
 https://paste.tecff.de/ | 0.22 | forced SSL
+https://jaegers.net/apps/zerobin/ | 0.22 | SSL
 https://xorpaste.com/ | 0.22 | modified darkstrap theme, forced SSL, Tor hidden service
 https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert
 https://paste.fizi.ca/ | 0.22 | file support, SSL, darkstrap theme
 https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
 http://paste.mccluster.eu/ | 0.22 | darkstrap theme
 https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL, darkstrap theme
-https://www.systemli.org/paste/  | 0.22 | forced SSL, no files atm
+https://www.systemli.org/paste/ | 0.22 | forced SSL, no files atm
+https://zerobin.rabouin.es/ | 0.22 | forced SSL, cert expired at 28.04.2014 and for wrong domain
 https://h0t.in/paste/ | 0.21.1 | SSL, cyborg bootstrap theme
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
-https://jaegers.net/apps/zerobin/ | 0.21.1 | SSL
-https://paste.scurvynet.com/ | 0.20 | file support
+
+## ZeroBin 0.19 (latest release of Seb Sauvage)
+
+URL | Version | Notes
+----|---------|------
 http://sebsauvage.net/paste/ | 0.19.2
 https://paste.unit193.net/ | 0.19
 https://paste.priva.si/ | 0.19
@@ -60,6 +68,7 @@ http://p.mufff.in/ | uses Google Analytics
 URL | Notes
 ----|------
 http://0bin.net/ | Python rewrite
+https://paste.scurvynet.com/ | 0.20 | fork, bootstrap theme, file support
 https://n.wzm.me/ | unknown ZeroBin version, SSL via self-signed cert
 
 Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net (1024D/5F621F57).
