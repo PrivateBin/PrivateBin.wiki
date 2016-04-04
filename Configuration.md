@@ -38,7 +38,7 @@ The order of the options in this section is preserved in the display of the drop
 
 If `syntaxhighlighting` is added to the `[formatter_options]` section, syntax highlighting (format option "Source Code") is available as a possible format. The prettify library used for this feature works well with most programming languages.
 
-If no `syntaxhighlightingtheme` is set, the built in theme is used, which works well with the `bootstrap` ZeroBin template. For the `page` ZeroBin template we suggest using the `sons-of-obsidian` theme.
+If no `syntaxhighlightingtheme` is set, the built in theme is used, which works well with the `bootstrap` ZeroBin template. For the `page`, `bootstrap-dark` and `bootstrap-dark-page` ZeroBin templates we suggest using the `sons-of-obsidian` theme.
 
 The `syntaxhighlighting` option in the `[main]` section found in version 0.20 is deprecated and will no longer be required in version 0.21.
 
