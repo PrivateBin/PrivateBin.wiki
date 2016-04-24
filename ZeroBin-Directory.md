@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
+https://www.mycodebin.com/ | 0.22 | forced SSL
 https://grey.pw/paste/ | 0.22 | forced SSL
 https://paste.tecff.de/ | 0.22 | forced SSL
 https://paste.coded.io/ | 0.22 | forced SSL
