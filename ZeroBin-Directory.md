@@ -4,6 +4,9 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
+https://paste.schleicloud.de/ | 0.22 | forced SSL
+https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL
+https://paste.kwachu.org/ | 0.22 | forced SSL
 https://www.mycodebin.com/ | 0.22 | forced SSL
 https://grey.pw/paste/ | 0.22 | forced SSL
 https://paste.tecff.de/ | 0.22 | forced SSL
@@ -18,6 +21,9 @@ https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cer
 http://paste.mccluster.eu/ | 0.22 | darkstrap theme
 https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL, darkstrap theme
 https://www.systemli.org/paste/ | 0.22 | forced SSL, no files atm
+https://paste.debian-fr.xyz/ | 0.22 | forced SSL, uses Piwik
+https://nopaste.xyz/ | 0.22 | forced SSL, uses CloudFlare
+https://paste.tehrabbitt.com/ | 0.22 | forced SSL, uses CloudFlare
 https://zerobin.rabouin.es/ | 0.22 | forced SSL, cert expired at 28.04.2014 and for wrong domain
 https://h0t.in/paste/ | 0.21.1 | SSL, cyborg bootstrap theme
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
