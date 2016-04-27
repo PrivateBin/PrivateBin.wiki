@@ -4,10 +4,10 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
-https://paste.schleicloud.de/ | 0.22 | forced SSL
-https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL
-https://paste.kwachu.org/ | 0.22 | forced SSL
 https://www.mycodebin.com/ | 0.22 | forced SSL
+https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL
+https://paste.schleicloud.de/ | 0.22 | forced SSL
+https://paste.kwachu.org/ | 0.22 | forced SSL
 https://grey.pw/paste/ | 0.22 | forced SSL
 https://paste.tecff.de/ | 0.22 | forced SSL
 https://paste.coded.io/ | 0.22 | forced SSL
@@ -16,6 +16,7 @@ https://paste.tecff.de/ | 0.22 | forced SSL
 https://jaegers.net/apps/zerobin/ | 0.22 | SSL
 https://xorpaste.com/ | 0.22 | modified darkstrap theme, forced SSL, Tor hidden service
 https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert
+http://zerobin.farcy.me/ | 0.22 | 
 https://paste.fizi.ca/ | 0.22 | file support, SSL, darkstrap theme
 https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
 http://paste.mccluster.eu/ | 0.22 | darkstrap theme
