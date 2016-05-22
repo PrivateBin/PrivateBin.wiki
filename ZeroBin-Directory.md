@@ -4,6 +4,9 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
+https://bin.acquia.com/ | 0.22 | forced SSL
+https://paste.mondedie.fr/ | 0.22 | french / français, forced SSL
+https://paste.dd.zom.bi/ | 0.22 | darkstrap theme, forced SSL
 https://www.mycodebin.com/ | 0.22 | forced SSL
 https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL
 https://paste.schleicloud.de/ | 0.22 | forced SSL
