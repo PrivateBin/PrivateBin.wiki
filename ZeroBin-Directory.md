@@ -29,7 +29,6 @@ https://paste.debian-fr.xyz/ | 0.22 | forced SSL, uses Piwik
 https://nopaste.xyz/ | 0.22 | forced SSL, uses CloudFlare
 https://paste.tehrabbitt.com/ | 0.22 | forced SSL, uses CloudFlare
 https://zerobin.rabouin.es/ | 0.22 | forced SSL, cert expired at 28.04.2014 and for wrong domain
-https://h0t.in/paste/ | 0.21.1 | SSL, cyborg bootstrap theme
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
