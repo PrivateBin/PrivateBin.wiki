@@ -103,3 +103,13 @@ For reference or if you want to create the table schema for yourself:
         id CHAR(16) NOT NULL, value TEXT, PRIMARY KEY (id)
     );
     INSERT INTO prefix_config VALUES('VERSION', '0.22');
+
+### Web server configuration
+
+* A `robots.txt` file is provided in the root dir of ZeroBin. It disallows all robots from accessing your pastes.
+  It is recommend to place it into the root of your web directory if you have installed ZeroBin in a subdirectory.
+  Make sure to adjust it, so that the file paths match your installation. Of course also adjust the file if you
+  already use a `robots.txt`.
+* A `.htaccess.disabled` is provided in the root dir of ZeroBin. It blocks some known robots and link-scanning bots.
+  If you use Apache, you can rename the file to `.htaccess` to enable this feature. If you use another webserver,
+  you have to configure it manually to do the same.
