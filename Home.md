@@ -1,5 +1,3 @@
-# PrivateBin
-
 Welcome to the PrivateBin wiki! Depending on who you are and what you want to do, we have a few guides for you.
 
 ## I want to use PrivateBin
