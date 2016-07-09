@@ -6,7 +6,7 @@ This upgrade guide is intended for installations of ZeroBin version 0.19 Alpha a
 
 2. _Optional:_ If your service is popular and frequently used, it might be nice to announce the service interruption to your users, i.e. by adding a message into the note block of `tpl/page.html`. If you have the possibility you could disable the access to your site in your hosting configuration while you perform the actual upgrade.
 
-3. Download the [latest stable release](https://github.com/elrido/ZeroBin/releases/latest) of ZeroBin.
+3. Download the [latest stable release](https://github.com/PrivateBin/PrivateBin/releases/latest) of PrivateBin.
 
 4. _Optional:_ If you don't have the URL of a current paste in your installation, you might want to create one before the upgrade to be able to test if it still works afterwards.
 

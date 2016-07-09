@@ -1,4 +1,4 @@
-As of ZeroBin 0.21 translations are available and ZeroBin is no longer English only.
+As of PrivateBin 0.21 translations are available and PrivateBin is no longer English only.
 
 The translation concept follows similar concepts as GNU gettext:
 - Each language has a translation file containing all its translated texts.
@@ -11,14 +11,14 @@ The translation concept follows similar concepts as GNU gettext:
 2. Copy one of the files into your languages [two-letter ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes#Partial_ISO_639_table), i.e. to `es.json` for a Spanish.
 3. Open the file in a text editor and change the messages after the english message ID.
 4. Save the file in UTF-8 character encoding.
-5. Add your new language code into the array called `supportedLanguages` in `js/zerobin.js` (around line 300).
+5. Add your new language code into the array called `supportedLanguages` in `js/privatebin.js` (around line 300).
 6. Done (Pull requests highly welcome!)
 
 ## Technical Details
 
 ### Format
 
-As ZeroBin has to provide a logic for both the server and the client side, the format of choice is JSON. You find these files in the directory `i18n`; They have to be accessible through the webserver.
+As PrivateBin has to provide a logic for both the server and the client side, the format of choice is JSON. You find these files in the directory `i18n`; They have to be accessible through the webserver.
 
 Each translation file is saved under the name of the languages two-letter ISO code and contains one JSON object. The attributes of the object are the message IDs to be translated from English and the values stored in them are the translated strings.
 
@@ -40,11 +40,11 @@ Some languages can have more then one plural forms. Which form to use depending 
 
 ### Gotchas
 
-Currently we do not inform the JS part about the available languages on the server, but instead these are statically encoded in the file `js/zerobin.js` in the property `i18n.supportedLanguages` (around line 300). If you add a new language, remember to add it there, too.
+Currently we do not inform the JS part about the available languages on the server, but instead these are statically encoded in the file `js/privatebin.js` in the property `i18n.supportedLanguages` (around line 300). If you add a new language, remember to add it there, too.
 
 If your new language does use more complex plurals then English, you need to add the [formula](http://localization-guide.readthedocs.org/en/latest/l10n/pluralforms.html) for it in two places:
-* [lib/i18n.php](https://github.com/elrido/ZeroBin/blob/master/lib/i18n.php) in class i18n, method _getPluralForm()
-* [js/zerobin.js](https://github.com/elrido/ZeroBin/blob/master/js/zerobin.js) in class i18n, method getPluralForm()
+* [lib/i18n.php](https://github.com/PrivateBin/PrivateBin/blob/master/lib/i18n.php) in class i18n, method _getPluralForm()
+* [js/privatebin.js](https://github.com/PrivateBin/PrivateBin/blob/master/js/privatebin.js) in class i18n, method getPluralForm()
 
 For the language labels displayed in the optional language selection drop down menu, a file called `i18n/languages.json` was created. Most languages should already be included with a translated language label and its English translation.
 

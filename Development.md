@@ -1,10 +1,10 @@
-This fork of the original ZeroBin of Sebsauvage was refactored into an object oriented MVC structure. The `index.php` only includes an autoloader and starts the application by instancing a `zerobin` object.
+This fork of the original PrivateBin of Sebsauvage was refactored into an object oriented MVC structure. The `index.php` only includes an autoloader and starts the application by instancing a `privatebin` object.
 
 ## Structure
 
-The main code or **controller** is found in `lib/zerobin.php`.
+The main code or **controller** is found in `lib/privatebin.php`.
 
-The data storage **models** are in the `lib/zerobin/` folder.
+The data storage **models** are in the `lib/privatebin/` folder.
 
 The **view** is still implemented using the RainTPL library (`lib/RainTPL.php`) using a template file located in the `tpl/` folder.
 
@@ -28,12 +28,12 @@ Example installation for Debian and Ubuntu:
 
 To run the tests, just change into the `tst/` directory and run phpunit:
 
-    $ cd ZeroBin/tst
+    $ cd PrivateBin/tst
     $ phpunit
 
-Additionally there is the `configGenerator`. Based on the configurations defined in its constructor, it generates the unit test file `tst/configuration.php`, containing all possible combinations of these configurations and test for (most) valid combinations. Some of combinations can't be tested with this method, i.e. a valid option combined with an invalid one. Other very specific test cases (i.e. to trigger multiple errors) are covered in `tst/zerobin.php`. Here is how to generate the configuration test and run it:
+Additionally there is the `configGenerator`. Based on the configurations defined in its constructor, it generates the unit test file `tst/configuration.php`, containing all possible combinations of these configurations and test for (most) valid combinations. Some of combinations can't be tested with this method, i.e. a valid option combined with an invalid one. Other very specific test cases (i.e. to trigger multiple errors) are covered in `tst/privatebin.php`. Here is how to generate the configuration test and run it:
 
-    $ cd ZeroBin/tst
+    $ cd PrivateBin/tst
     $ php configGenerator.php
     $ phpunit configuration.php
 

@@ -1,4 +1,4 @@
-This tutorial on how to install httpd, php70 and ZeroBin on a minimal red hat or CentOS 7 installation was provided by [@pozzo-balbi](https://github.com/pozzo-balbi) and was originally published at [pozzo-balbi.com/help/Zerobin](https://www.pozzo-balbi.com/help/Zerobin) under [Creative Commons Attribution ShareAlike 3.0](https://creativecommons.org/licenses/by-sa/3.0/) license.
+This tutorial on how to install httpd, php70 and PrivateBin on a minimal red hat or CentOS 7 installation was provided by [@pozzo-balbi](https://github.com/pozzo-balbi) and was originally published at [pozzo-balbi.com/help/Zerobin](https://www.pozzo-balbi.com/help/Zerobin) under [Creative Commons Attribution ShareAlike 3.0](https://creativecommons.org/licenses/by-sa/3.0/) license.
 
 ## Prerequisits
 
@@ -16,7 +16,7 @@ Update php.ini:
     sed -i 's/;realpath_cache_size = 16k/realpath_cache_size = 256k/' /etc/php.ini
     sed -i 's/;realpath_cache_ttl = 120/realpath_cache_ttl = 1200/' /etc/php.ini
 
-Now customize httpd. Remove unnecessary modules (for ZeroBin) from `/etc/httpd/conf.modules.d`. Uncomment as needed.
+Now customize httpd. Remove unnecessary modules (for PrivateBin) from `/etc/httpd/conf.modules.d`. Uncomment as needed.
 
 00-base.conf:
 
@@ -204,9 +204,9 @@ Last but not least configure Apache httpd itself.
 
 ## Installation
 
-Download the [latest version of ZeroBin](https://github.com/elrido/ZeroBin/releases/latest) and extract it to `/var/www/html/paste`.
+Download the [latest version of PrivateBin](https://github.com/PrivateBin/PrivateBin/releases/latest) and extract it to `/var/www/html/paste`.
 
-Create directories needed by ZeroBin, update permissions and (re)start httpd:
+Create directories needed by PrivateBin, update permissions and (re)start httpd:
 
     cd /var/www/html/paste
     mkdir data
