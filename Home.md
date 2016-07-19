@@ -16,7 +16,7 @@ You can also adjust the [design of your instance](Templates)
 
 At first, awesome you take the time to make PrivateBin better! :tada: :+1:
 
-Have a look at our [Contributing guide](Development).
+Have a look at our [contributing guide](Development).
 However also by translating you can help very much. In this case have a look at the [translation guide](Translation).
 
 ## I want to use PrivateBin in my application
