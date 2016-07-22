@@ -1,4 +1,4 @@
-As of PrivateBin 0.21 translations are available and PrivateBin is no longer English only.
+As of ZeroBin 0.21 translations are available and PrivateBin is no longer English only.
 
 The translation concept follows similar concepts as GNU gettext:
 - Each language has a translation file containing all its translated texts.
