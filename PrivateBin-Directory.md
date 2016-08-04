@@ -8,7 +8,7 @@ https://bin.acquia.com/ | 0.22 | forced SSL
 https://paste.mondedie.fr/ | 0.22 | french / français, forced SSL
 https://paste.dd.zom.bi/ | 0.22 | darkstrap theme, forced SSL
 https://www.mycodebin.com/ | 0.22 | forced SSL
-https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL
+https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL => Down ?
 https://paste.schleicloud.de/ | 0.22 | forced SSL
 https://paste.kwachu.org/ | 0.22 | forced SSL
 https://grey.pw/paste/ | 0.22 | forced SSL
