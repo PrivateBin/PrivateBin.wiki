@@ -31,6 +31,7 @@ https://paste.tehrabbitt.com/ | 0.22 | forced SSL, uses CloudFlare
 https://zerobin.rabouin.es/ | 0.22 | forced SSL, cert expired at 28.04.2014 and for wrong domain
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
 https://p.k0nsl.org/ | 0.22 | modified default theme, file support, forced SSL with Let's Encrypt cert
+https://pastebin.aquilenet.fr | 0.22 | SSL
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
