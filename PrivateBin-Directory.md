@@ -14,11 +14,11 @@ https://paste.kwachu.org/ | 0.22 | forced SSL
 https://grey.pw/paste/ | 0.22 | forced SSL
 https://paste.tecff.de/ | 0.22 | forced SSL
 https://paste.coded.io/ | 0.22 | forced SSL
-https://pub.fedorov.net/ | 0.22 | forced SSL
+https://pub.fedorov.net/ | 0.22 | forced SSL => Down ?
 https://paste.tecff.de/ | 0.22 | forced SSL
 https://jaegers.net/apps/zerobin/ | 0.22 | SSL
-https://xorpaste.com/ | 0.22 | modified darkstrap theme, forced SSL, Tor hidden service
-https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert
+https://xorpaste.com/ | 0.22 | modified darkstrap theme, forced SSL, Tor hidden service => Down ? 
+https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert => Down ?
 http://zerobin.farcy.me/ | 0.22 | 
 https://paste.fizi.ca/ | 0.22 | file support, SSL, darkstrap theme
 https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
@@ -27,10 +27,10 @@ https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL, darkstrap theme
 https://www.systemli.org/paste/ | 0.22 | forced SSL, no files atm
 https://paste.debian-fr.xyz/ | 0.22 | forced SSL, uses Piwik
 https://nopaste.xyz/ | 0.22 | forced SSL, uses CloudFlare
-https://paste.tehrabbitt.com/ | 0.22 | forced SSL, uses CloudFlare
+https://paste.tehrabbitt.com/ | 0.22 | forced SSL, uses CloudFlare  => Down ?
 https://zerobin.rabouin.es/ | 0.22 | forced SSL, cert expired at 28.04.2014 and for wrong domain
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
-https://p.k0nsl.org/ | 0.22 | modified default theme, file support, forced SSL with Let's Encrypt cert
+https://p.k0nsl.org/ | 0.22 | modified default theme, file support, forced SSL with Let's Encrypt cert  => Down ?
 https://pastebin.aquilenet.fr | 0.22 | SSL
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
