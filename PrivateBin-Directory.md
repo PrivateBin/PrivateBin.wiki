@@ -4,21 +4,20 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | Version | Notes
 ----|---------|------
+https://pastebin.aquilenet.fr | 0.22 | SSL
+https://p.k0nsl.org/ | 0.22 | modified default theme, file support, forced SSL with Let's Encrypt cert
 https://bin.acquia.com/ | 0.22 | forced SSL
 https://paste.mondedie.fr/ | 0.22 | french / français, forced SSL
 https://paste.dd.zom.bi/ | 0.22 | darkstrap theme, forced SSL
 https://www.mycodebin.com/ | 0.22 | forced SSL
-https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL => Down ?
+https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL
 https://paste.schleicloud.de/ | 0.22 | forced SSL
 https://paste.kwachu.org/ | 0.22 | forced SSL
 https://grey.pw/paste/ | 0.22 | forced SSL
 https://paste.tecff.de/ | 0.22 | forced SSL
 https://paste.coded.io/ | 0.22 | forced SSL
-https://pub.fedorov.net/ | 0.22 | forced SSL => Down ?
 https://paste.tecff.de/ | 0.22 | forced SSL
 https://jaegers.net/apps/zerobin/ | 0.22 | SSL
-https://xorpaste.com/ | 0.22 | modified darkstrap theme, forced SSL, Tor hidden service => Down ? 
-https://secret.hexaly.se/ | 0.22 | SSL with GeoTrust signed cert => Down ?
 http://zerobin.farcy.me/ | 0.22 | 
 https://paste.fizi.ca/ | 0.22 | file support, SSL, darkstrap theme
 https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
@@ -27,11 +26,8 @@ https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL, darkstrap theme
 https://www.systemli.org/paste/ | 0.22 | forced SSL, no files atm
 https://paste.debian-fr.xyz/ | 0.22 | forced SSL, uses Piwik
 https://nopaste.xyz/ | 0.22 | forced SSL, uses CloudFlare
-https://paste.tehrabbitt.com/ | 0.22 | forced SSL, uses CloudFlare  => Down ?
 https://zerobin.rabouin.es/ | 0.22 | forced SSL, cert expired at 28.04.2014 and for wrong domain
 https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
-https://p.k0nsl.org/ | 0.22 | modified default theme, file support, forced SSL with Let's Encrypt cert  => Down ?
-https://pastebin.aquilenet.fr | 0.22 | SSL
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
@@ -83,4 +79,4 @@ http://0bin.net/ | Python rewrite
 https://paste.scurvynet.com/ | 0.19 fork, bootstrap theme, file support
 https://n.wzm.me/ | unknown ZeroBin version, SSL via self-signed cert
 
-Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net (1024D/5F621F57).
+Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net.
