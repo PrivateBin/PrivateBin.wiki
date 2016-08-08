@@ -1,5 +1,3 @@
-# Installation
-
 **TL;DR:** Download the
 [latest release archive](https://github.com/PrivateBin/PrivateBin/releases/latest)
 and extract it in your web hosts folder were you want to install your PrivateBin
