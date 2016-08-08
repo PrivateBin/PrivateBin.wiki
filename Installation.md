@@ -1,8 +1,8 @@
 **TL;DR:** Download the
 [latest release archive](https://github.com/PrivateBin/PrivateBin/releases/latest)
 and extract it in your web hosts folder were you want to install your PrivateBin
-instance. Afterwards adjust the configuration. This is relevant for the security
-of your PrivateBin instance!
+instance. We try to provide a safe default configuration, but advise you to check
+the options and adjust them as you see fit.
 
 ## Basic installation
 
