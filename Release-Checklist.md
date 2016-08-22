@@ -9,8 +9,8 @@ This is an internal checklist of things not to forget before releasing a new Pri
 
 ## Release
 
-<!--1. generate and publish [phpunit coverage report](https://zerobin.dssr.ch/coverage-report/) // not necessary as generated automatically -->
-1. generate and publish [php source code documentation](https://zerobin.dssr.ch/documentation/)
+1. generate and publish [phpunit coverage report](https://privatebin.info/coverage/)
+1. generate and publish [php source code documentation](https://zprivatebin.info/codedoc/)
 1. check that [configuration](Configuration), [upgrade](Upgrading-from-ZeroBin-0.19-Alpha) and [installation](Installation) wiki pages are still up to date
 1. update screenshots for all templates and replace those on the [template](Templates) wiki page
 1. update the [stable demo](https://snip.dssr.ch/) site
