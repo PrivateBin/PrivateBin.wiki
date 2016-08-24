@@ -8,7 +8,7 @@ PrivateBin started as a fork of [ZeroBin](https://github.com/sebsauvage/ZeroBin)
 
 ### Why is it named "PrivateBin"?
 
-We have [asked the ZeroBin community](https://github.com/elrido/ZeroBin/issues/79) and chose [the most popular name](https://github.com/elrido/ZeroBin/issues/79#issuecomment-242116386).
+We have [asked the ZeroBin community](https://github.com/elrido/ZeroBin/issues/79) when we decided to switch to a new name and chose [the most popular name](https://github.com/elrido/ZeroBin/issues/79#issuecomment-242116386).
 
 ### If I use PrivateBin and post the link in a forum/in social media/... is my content secure?
 
