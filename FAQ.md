@@ -1,4 +1,4 @@
-# Frequently asked questions
+Please have a look at these questions *before* opening an issue here.
 
 ## How to fix "There is no suitable CSPRNG installed on your system"?
 
