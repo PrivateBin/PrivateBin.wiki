@@ -10,7 +10,8 @@ Have a look at our [installation](Installation) and [configuration](Configuratio
 If you use Red Hat [here is another guide](Installation-on-Red-Hat-with-SELinux) for installing ZeroBin with SELinux.
 
 If you finished setting up your PrivateBin instance, you can add it to the [directory](https://github.com/PrivateBin/PrivateBin/wiki/PrivateBin-Directory).
-You can also adjust the [design of your instance](Templates)
+You can also adjust the [design of your instance](Templates).
+If you have any issues with PrivateBin please at first have a look into [our FAQ](https://github.com/PrivateBin/PrivateBin/wiki/FAQ).
 
 ## I want to contribute to your project
 
