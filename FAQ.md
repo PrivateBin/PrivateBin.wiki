@@ -1,4 +1,4 @@
-Please have a look at these questions *before* opening an issue here.
+Please have a look at these questions *before* opening an issue in this repo.
 
 ## How to fix "There is no suitable CSPRNG installed on your system"?
 
