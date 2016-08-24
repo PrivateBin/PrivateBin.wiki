@@ -1,3 +1,5 @@
+# Frequently asked questions
+
 ## How to fix "There is no suitable CSPRNG installed on your system"?
 
 This error means you do not have a secure cryptographic random number generator installed on your system. This is however required by PrivateBin for security reasons.
