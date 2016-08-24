@@ -38,7 +38,7 @@ For server admins we actually [provide a way](https://github.com/PrivateBin/Priv
 * and select the storage time*
 * you can discuss topics with other people
 
-\* Only if the server admin has enabled this feature.
+\* Only available if the server admin has enabled this feature.
 
 #### As a server admin...
 * you are protected against legal orders forcing you to scan the content you receive from your users (which is not possible
