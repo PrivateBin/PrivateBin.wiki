@@ -22,8 +22,8 @@ If you cannot do this, you need to find a server, who you trust. On the one hand
 
 So on the other hand you should check the technical measures the server administrator used, so you can trust the server. Here is a small checklist with recommendations:
 
-* Check that the server uses HTTPS. On https://privatebin.net/ you can e.g. see that it does, because the address starts with `https://`.
-* Enter the web address into https://www.ssllabs.com/ and let it check the server. It actually checks the HTTPS configuration.  
+* Check that the server uses HTTPS. On https://privatebin.net/ you can e.g. see that it does, because the address starts with `https:`.
+* Enter the web address into https://www.ssllabs.com/ssltest/ and let it check the server. It actually checks the HTTPS configuration.  
   We recommend that servers have at least an **A rating**. If they have less, you might look for a better server. If they have A+ you are on a good site!
 * Enter the web address into https://securityheaders.io/. Here we also recommend an **A rating** or better.
 
