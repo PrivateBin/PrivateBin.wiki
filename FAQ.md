@@ -15,6 +15,10 @@ We have [asked the ZeroBin community](https://github.com/elrido/ZeroBin/issues/7
 As long as you set no password, **everyone who has the link can see the content of a PrivateBin**!
 The only way to prevent this is to set a long, secure password when uploading. You can find many tips to create secure password online, one of the most famous ones is shown in [this xkcd comic](https://www.xkcd.com/936/) ([explanation](https://www.explainxkcd.com/wiki/index.php/936:_Password_Strength)).
 
+### Which PrivateBin server should I use?
+
+[TODO]
+
 ### The URL is so long. Can't I just use a URL shortener?
 
 Of course you can, nobody can prohibit you from doing so. However we generally **do not recommend it**. As said in the previous question everybody who has the URL can view the PrivateBin. This includes URL shorteners, so when you submit
