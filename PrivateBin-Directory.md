@@ -3,7 +3,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 ## PrivateBin 1.0
 
 URL | forced HTTPS | file upload | other
-----|--------------|-------------|------
+----|:------------:|:-----------:|------
 https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
 https://privatebin.net | :white_check_mark: | :white_large_square:
 https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
@@ -11,7 +11,7 @@ https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | germ
 ## ZeroBin 0.22
 
 URL | forced HTTPS | file upload | other
-----|--------------|-------------|------
+----|:------------:|:-----------:|------
 https://paste.schleicloud.de/ | :white_check_mark: | :white_check_mark:
 https://paste.fizi.ca/ | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://share.cyberguerrilla.info/ | :white_check_mark: | :white_check_mark: | modified darkstrap theme
@@ -36,13 +36,13 @@ https://www.mycodebin.com/ | :white_check_mark: | :white_large_square: | uses Go
 ## ZeroBin 0.21.1
 
 URL | forced HTTPS | file upload | other
-----|--------------|-------------|------
+----|:------------:|:-----------:|------
 https://www.riebart.ca/zerobin/ | :white_check_mark: | :white_check_mark:
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
 URL | Version | forced HTTPS | other
-----|---------|--------------|------
+----|---------|:------------:|------
 http://sebsauvage.net/paste/ | 0.19.2 | :white_large_square:
 https://paste.unit193.net/ | 0.19 | :white_check_mark:
 https://paste.priva.si/ | 0.19 | :white_check_mark:
@@ -60,14 +60,14 @@ http://zerobin.zertrin.org/ | 0.19 | :white_large_square:
 ## ZeroBin 0.18
 
 URL | forced HTTPS
-----|-------------
+----|:-----------:
 http://traviscj.com/ZeroBin/ | :white_large_square:
 http://zb.zerosgaming.de/ | :white_large_square:
 
 ## ZeroBin 0.15
 
 URL | forced HTTPS | other
-----|--------------|------
+----|:------------:|------
 http://www.nullfile.com/index.php | :white_large_square:
 http://paste.ethernia.net/ | :white_large_square:
 http://paste.kyleundefined.com/ | :white_large_square:
@@ -76,7 +76,7 @@ http://www.karinafolkmusic.altervista.org/zerobin/ | :white_large_square: | uses
 ## Other
 
 URL | Version | forced HTTPS | other
-----|---------|--------------|------
+----|---------|:------------:|------
 http://0bin.net/ | Python rewrite | :white_large_square: | custom theme, file upload
 http://paste.xoofoo.org/ | 0.19 fork | :white_large_square: | custom theme, password protection
 https://paste.scurvynet.com/ | 0.19 fork | :white_check_mark: | bootstrap theme, file upload
