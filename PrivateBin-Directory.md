@@ -32,7 +32,7 @@ http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
 https://nopaste.xyz/ | :white_check_mark: | :white_large_square: | uses Cloudflare
 https://paste.debian-fr.xyz/ | :white_check_mark: | :white_large_square: | modified darkstrap theme, uses Piwik
 https://www.mycodebin.com/ | :white_check_mark: | :white_large_square: | uses Google Adsense
-https://p.k0nsl.org/ | :white_check_mark: | :white_check_mark: < Let's Encrypt SSL; modified default theme; uses Piwik
+https://p.k0nsl.org/ | :white_check_mark: | :white_check_mark:  | Let's Encrypt SSL; modified default theme; uses Piwik
 
 ## ZeroBin 0.21.1
 
