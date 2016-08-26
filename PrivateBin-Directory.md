@@ -1,57 +1,61 @@
 Need a server to paste your texts? Here is a list of URLs to choose from (in not necessarily objective order):
 
-## ZeroBin >= 0.21
+## PrivateBin 1.0
 
-URL | Version | Notes
-----|---------|------
-https://pastebin.aquilenet.fr | 0.22 | SSL
-https://p.k0nsl.org/ | 0.22 | modified default theme, file support, forced SSL with Let's Encrypt cert
-https://bin.acquia.com/ | 0.22 | forced SSL
-https://paste.mondedie.fr/ | 0.22 | french / français, forced SSL
-https://paste.dd.zom.bi/ | 0.22 | darkstrap theme, forced SSL
-https://www.mycodebin.com/ | 0.22 | forced SSL
-https://share.cyberguerrilla.info/ | 0.22 | modified darkstrap theme, forced SSL
-https://paste.schleicloud.de/ | 0.22 | forced SSL
-https://paste.kwachu.org/ | 0.22 | forced SSL
-https://grey.pw/paste/ | 0.22 | forced SSL
-https://paste.tecff.de/ | 0.22 | forced SSL
-https://paste.coded.io/ | 0.22 | forced SSL
-https://paste.tecff.de/ | 0.22 | forced SSL
-https://jaegers.net/apps/zerobin/ | 0.22 | SSL
-http://zerobin.farcy.me/ | 0.22 | 
-https://paste.fizi.ca/ | 0.22 | file support, SSL, darkstrap theme
-https://snip.dssr.ch/ | 0.22 | file support, forced SSL with GeoTrust signed cert
-http://paste.mccluster.eu/ | 0.22 | darkstrap theme
-https://wiidatabase.de/paste/ | 0.22 | german / deutsch, SSL, darkstrap theme
-https://www.systemli.org/paste/ | 0.22 | forced SSL, no files atm
-https://paste.debian-fr.xyz/ | 0.22 | forced SSL, uses Piwik
-https://nopaste.xyz/ | 0.22 | forced SSL, uses CloudFlare
-https://zerobin.rabouin.es/ | 0.22 | forced SSL, cert expired at 28.04.2014 and for wrong domain
-https://riebart.ca/zerobin/ | 0.21.1 | file support, SSL
+URL | Notes
+----|------
+https://snip.dssr.ch/ | forced HTTPS, file upload
+https://privatebin.net | forced HTTPS
+https://paste.wiidatabase.de/ | forced HTTPS, german / Deutsch, modified darkstrap theme
+
+## ZeroBin 0.22
+
+URL | Notes
+----|------
+https://paste.schleicloud.de/ | forced HTTPS, file upload
+https://paste.fizi.ca/ | forced HTTPS, darkstrap theme, file upload
+https://share.cyberguerrilla.info/ | forced HTTPS, modified darkstrap theme, file upload
+https://paste.chatq.net/ | forced HTTPS, modified bootstrap theme, file upload
+https://webapps.leutek.de/PrivateBin/ | optional HTTPS, file upload
+https://bin.acquia.com/ | forced HTTPS
+https://paste.kwachu.org/ | forced HTTPS
+https://grey.pw/paste/ | forced HTTPS
+https://paste.tecff.de/ | forced HTTPS
+https://www.systemli.org/paste/ | forced HTTPS
+https://pastebin.aquilenet.fr | forced HTTPS, darkstrap theme
+https://paste.dd.zom.bi/ | forced HTTPS, darkstrap theme
+https://paste.mondedie.fr/ | forced HTTPS, french / français, modified bootstrap theme
+https://jaegers.net/apps/zerobin/ | optional HTTPS
+https://zerobin.farcy.me/ | optional HTTPS
+https://nopaste.xyz/ | forced HTTPS, uses Cloudflare
+https://paste.debian-fr.xyz/ | forced HTTPS, modified darkstrap theme, uses Piwik
+https://www.mycodebin.com/ | forced HTTPS, uses Google Adsense
+http://paste.gehaxelt.in/ | 
+http://gilles.wittezaele.fr/paste/ | 
+
+## ZeroBin 0.21.1
+
+URL | Notes
+----|------
+https://www.riebart.ca/zerobin/ | forced HTTPS, file upload
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
 URL | Version | Notes
 ----|---------|------
 http://sebsauvage.net/paste/ | 0.19.2
-https://paste.unit193.net/ | 0.19
-https://paste.priva.si/ | 0.19
-https://zerobin.net/ | 0.19
-https://wtf.roflcopter.fr/paste/ | uses Google Analytics
+https://paste.unit193.net/ | 0.19 | forced HTTPS
+https://paste.priva.si/ | 0.19 | forced HTTPS
+https://www.zerobin.net/ | 0.19 | forced HTTPS
+https://wtf.roflcopter.fr/paste/ | 0.19 | forced HTTPS
 http://anadrark.com/zerobin/ | 0.19
 http://paste.linuxundich.de/ | 0.19
-http://zerobin.carnialug.net/ | 0.19
 http://danesjenovdan.si/djnbin/ | 0.19 | slovene / slovenščina
-http://paste.gehaxelt.in/ | 0.19
-http://gilles.wittezaele.fr/paste/ | 0.19
 http://zerobin.hbcom.info/ | 0.19
-http://paste.mac.info.pl/ | 0.19 | SSL only via self-signed cert
 http://paste.piratux.com/ | 0.19
 http://zerobin.thican.net/ | 0.19
 http://paste.vinilox.eu/ | 0.19
-http://paste.xoofoo.org/ | 0.19 | custom theme
 http://zerobin.zertrin.org/ | 0.19
-https://zerobin.permutation.net/ | 0.19 | cert expired at 09.09.2014
 
 ## ZeroBin 0.18
 
@@ -64,19 +68,18 @@ http://zb.zerosgaming.de/ |
 
 URL | Notes
 ----|------
-http://nullfile.com/index.php | 
+http://www.nullfile.com/index.php | 
 http://paste.ethernia.net/ | 
 http://paste.kyleundefined.com/ | 
-http://www.karinafolkmusic.altervista.org/zerobin/ | 
-http://sepa.tk/ | discussions disabled
-http://p.mufff.in/ | uses Google Analytics
+http://www.karinafolkmusic.altervista.org/zerobin/ | Altervista Toolbar
 
 ## Unknown / Other
 
 URL | Notes
 ----|------
-http://0bin.net/ | Python rewrite
-https://paste.scurvynet.com/ | 0.19 fork, bootstrap theme, file support
-https://n.wzm.me/ | unknown ZeroBin version, SSL via self-signed cert
+http://0bin.net/ | Python rewrite, custom theme, file upload
+http://paste.xoofoo.org/ | 0.19 fork, custom theme, password protection
+https://paste.scurvynet.com/ | 0.19 fork, forced HTTPS, bootstrap theme, file upload
+https://n.wzm.me/ | 0.19 fork, forced HTTPS with self-signed cert, custom theme
 
 Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net.
