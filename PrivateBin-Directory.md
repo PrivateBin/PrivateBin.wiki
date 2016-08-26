@@ -2,84 +2,84 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 ## PrivateBin 1.0
 
-URL | Notes
-----|------
-https://snip.dssr.ch/ | forced HTTPS, file upload
-https://privatebin.net | forced HTTPS
-https://paste.wiidatabase.de/ | forced HTTPS, german / Deutsch, modified darkstrap theme
+URL | forced HTTPS | file upload | other
+----|--------------|-------------|------
+https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
+https://privatebin.net | :white_check_mark: | :white_large_square:
+https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
 
 ## ZeroBin 0.22
 
-URL | Notes
-----|------
-https://paste.schleicloud.de/ | forced HTTPS, file upload
-https://paste.fizi.ca/ | forced HTTPS, darkstrap theme, file upload
-https://share.cyberguerrilla.info/ | forced HTTPS, modified darkstrap theme, file upload
-https://paste.chatq.net/ | forced HTTPS, modified bootstrap theme, file upload
-https://webapps.leutek.de/PrivateBin/ | optional HTTPS, file upload
-https://bin.acquia.com/ | forced HTTPS
-https://paste.kwachu.org/ | forced HTTPS
-https://grey.pw/paste/ | forced HTTPS
-https://paste.tecff.de/ | forced HTTPS
-https://www.systemli.org/paste/ | forced HTTPS
-https://pastebin.aquilenet.fr | forced HTTPS, darkstrap theme
-https://paste.dd.zom.bi/ | forced HTTPS, darkstrap theme
-https://paste.mondedie.fr/ | forced HTTPS, french / français, modified bootstrap theme
-https://jaegers.net/apps/zerobin/ | optional HTTPS
-https://zerobin.farcy.me/ | optional HTTPS
-https://nopaste.xyz/ | forced HTTPS, uses Cloudflare
-https://paste.debian-fr.xyz/ | forced HTTPS, modified darkstrap theme, uses Piwik
-https://www.mycodebin.com/ | forced HTTPS, uses Google Adsense
-http://paste.gehaxelt.in/ | 
-http://gilles.wittezaele.fr/paste/ | 
+URL | forced HTTPS | file upload | other
+----|--------------|-------------|------
+https://paste.schleicloud.de/ | :white_check_mark: | :white_check_mark:
+https://paste.fizi.ca/ | :white_check_mark: | :white_check_mark: | darkstrap theme
+https://share.cyberguerrilla.info/ | :white_check_mark: | :white_check_mark: | modified darkstrap theme
+https://paste.chatq.net/ | :white_check_mark: | :white_check_mark: | modified bootstrap theme
+https://webapps.leutek.de/PrivateBin/ | :white_large_square: | :white_check_mark:
+https://bin.acquia.com/ | :white_check_mark: | :white_large_square:
+https://paste.kwachu.org/ | :white_check_mark: | :white_large_square:
+https://grey.pw/paste/ | :white_check_mark: | :white_large_square:
+https://paste.tecff.de/ | :white_check_mark: | :white_large_square:
+https://www.systemli.org/paste/ | :white_check_mark: | :white_large_square:
+https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
+https://paste.dd.zom.bi/ | :white_check_mark: | :white_large_square: | darkstrap theme
+https://paste.mondedie.fr/ | :white_check_mark: | :white_large_square: | french / français, modified bootstrap theme
+https://jaegers.net/apps/zerobin/ | :white_large_square: | :white_large_square:
+https://zerobin.farcy.me/ | :white_large_square: | :white_large_square:
+http://paste.gehaxelt.in/ | :white_large_square: | :white_large_square:
+http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
+https://nopaste.xyz/ | :white_check_mark: | :white_large_square: | uses Cloudflare
+https://paste.debian-fr.xyz/ | :white_check_mark: | :white_large_square: | modified darkstrap theme, uses Piwik
+https://www.mycodebin.com/ | :white_check_mark: | :white_large_square: | uses Google Adsense
 
 ## ZeroBin 0.21.1
 
-URL | Notes
-----|------
-https://www.riebart.ca/zerobin/ | forced HTTPS, file upload
+URL | forced HTTPS | file upload | other
+----|--------------|-------------|------
+https://www.riebart.ca/zerobin/ | :white_check_mark: | :white_check_mark:
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
-URL | Version | Notes
-----|---------|------
-http://sebsauvage.net/paste/ | 0.19.2
-https://paste.unit193.net/ | 0.19 | forced HTTPS
-https://paste.priva.si/ | 0.19 | forced HTTPS
-https://www.zerobin.net/ | 0.19 | forced HTTPS
-https://wtf.roflcopter.fr/paste/ | 0.19 | forced HTTPS
-http://anadrark.com/zerobin/ | 0.19
-http://paste.linuxundich.de/ | 0.19
-http://danesjenovdan.si/djnbin/ | 0.19 | slovene / slovenščina
-http://zerobin.hbcom.info/ | 0.19
-http://paste.piratux.com/ | 0.19
-http://zerobin.thican.net/ | 0.19
-http://paste.vinilox.eu/ | 0.19
-http://zerobin.zertrin.org/ | 0.19
+URL | Version | forced HTTPS | other
+----|---------|--------------|------
+http://sebsauvage.net/paste/ | 0.19.2 | :white_large_square:
+https://paste.unit193.net/ | 0.19 | :white_check_mark:
+https://paste.priva.si/ | 0.19 | :white_check_mark:
+https://www.zerobin.net/ | 0.19 | :white_check_mark:
+https://wtf.roflcopter.fr/paste/ | 0.19 | :white_check_mark:
+http://anadrark.com/zerobin/ | 0.19 | :white_large_square:
+http://paste.linuxundich.de/ | 0.19 | :white_large_square:
+http://danesjenovdan.si/djnbin/ | 0.19 | :white_large_square: | slovene / slovenščina
+http://zerobin.hbcom.info/ | 0.19 | :white_large_square:
+http://paste.piratux.com/ | 0.19 | :white_large_square:
+http://zerobin.thican.net/ | 0.19 | :white_large_square:
+http://paste.vinilox.eu/ | 0.19 | :white_large_square:
+http://zerobin.zertrin.org/ | 0.19 | :white_large_square:
 
 ## ZeroBin 0.18
 
-URL | Notes
-----|------
-http://traviscj.com/ZeroBin/ | 
-http://zb.zerosgaming.de/ | 
+URL | forced HTTPS
+----|-------------
+http://traviscj.com/ZeroBin/ | :white_large_square:
+http://zb.zerosgaming.de/ | :white_large_square:
 
 ## ZeroBin 0.15
 
-URL | Notes
-----|------
-http://www.nullfile.com/index.php | 
-http://paste.ethernia.net/ | 
-http://paste.kyleundefined.com/ | 
-http://www.karinafolkmusic.altervista.org/zerobin/ | Altervista Toolbar
+URL | forced HTTPS | other
+----|--------------|------
+http://www.nullfile.com/index.php | :white_large_square:
+http://paste.ethernia.net/ | :white_large_square:
+http://paste.kyleundefined.com/ | :white_large_square:
+http://www.karinafolkmusic.altervista.org/zerobin/ | :white_large_square: | uses Altervista Toolbar
 
-## Unknown / Other
+## Other
 
-URL | Notes
-----|------
-http://0bin.net/ | Python rewrite, custom theme, file upload
-http://paste.xoofoo.org/ | 0.19 fork, custom theme, password protection
-https://paste.scurvynet.com/ | 0.19 fork, forced HTTPS, bootstrap theme, file upload
-https://n.wzm.me/ | 0.19 fork, forced HTTPS with self-signed cert, custom theme
+URL | Version | forced HTTPS | other
+----|---------|--------------|------
+http://0bin.net/ | Python rewrite | :white_large_square: | custom theme, file upload
+http://paste.xoofoo.org/ | 0.19 fork | :white_large_square: | custom theme, password protection
+https://paste.scurvynet.com/ | 0.19 fork | :white_check_mark: | bootstrap theme, file upload
+https://n.wzm.me/ | 0.19 fork | :white_check_mark: | self-signed cert, custom theme
 
 Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net.
