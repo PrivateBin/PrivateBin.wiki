@@ -4,7 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://paste.nikul.in | :white_check_mark: | :white_check_mark: | english, modified darkstrap theme
+https://paste.nikul.in | :white_check_mark: | :white_check_mark: | modified darkstrap theme
 https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
 https://privatebin.net | :white_check_mark: | :white_large_square:
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
