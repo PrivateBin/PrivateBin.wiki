@@ -15,6 +15,7 @@ https://paste.warth-hofer.de/ | :white_check_mark: | :white_check_mark: | german
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://nolsen.xyz/paste | :white_check_mark: | :white_check_mark: | Has an available Tor Hidden Service.
 https://paste.schleicloud.de/ | :white_check_mark: | :white_check_mark:
 https://paste.fizi.ca/ | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://share.cyberguerrilla.info/ | :white_check_mark: | :white_check_mark: | modified darkstrap theme
