@@ -9,6 +9,7 @@ https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
 https://privatebin.net | :white_check_mark: | :white_large_square:
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
 https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
+https://paste.warth-hofer.de/ | :white_check_mark: | :white_check_mark: | german & english, modified darkstrap theme
 
 ## ZeroBin 0.22
 
