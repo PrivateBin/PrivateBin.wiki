@@ -10,7 +10,7 @@ https://privatebin.net | :white_check_mark: | :white_large_square:
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
 https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
 https://paste.warth-hofer.de/ | :white_check_mark: | :white_check_mark: | german & english, modified darkstrap theme
-https://jaegers.net/apps/zerobin/ | :white_large_square: | :white_large_square:
+https://jaegers.net/apps/zerobin/ | :white_check_mark: | :white_large_square: | modified bootstrap theme
 
 ## ZeroBin 0.22
 
