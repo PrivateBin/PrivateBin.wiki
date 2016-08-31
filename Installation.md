@@ -19,6 +19,7 @@ the options and adjust them as you see fit.
 - some disk space or (optional) a database supported by PDO
 - ability to create files and folders in the installation directory and the PATH
 - A web browser with javascript support
+- If you are planning to install PrivateBin behind Cloudflare, make sure you disabled Rocket loader and unchecked "Javascript" for Auto Minify, found in your domain settings, under "Speed".
 
 ### Configuration
 
