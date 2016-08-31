@@ -4,7 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://nolsen.xyz/paste | :white_check_mark: | :white_check_mark: | Has an available Tor Hidden Service.
+https://nolsen.xyz/paste | :white_check_mark: | :white_check_mark: | Available Tor Hidden Service, No IP Logs.
 https://paste.nikul.in | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
 https://privatebin.net | :white_check_mark: | :white_large_square:
