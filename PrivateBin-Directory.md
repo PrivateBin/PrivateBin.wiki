@@ -21,7 +21,7 @@ https://paste.schleicloud.de/ | :white_check_mark: | :white_check_mark:
 https://paste.fizi.ca/ | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://share.cyberguerrilla.info/ | :white_check_mark: | :white_check_mark: | modified darkstrap theme
 https://paste.chatq.net/ | :white_check_mark: | :white_check_mark: | modified bootstrap theme
-https://webapps.leutek.de/PrivateBin/ | :white_large_square: | :white_check_mark:
+https://webapps.leutek.de/PrivateBin/ | :white_check_mark: | :white_check_mark:
 https://bin.acquia.com/ | :white_check_mark: | :white_large_square:
 https://paste.kwachu.org/ | :white_check_mark: | :white_large_square:
 https://grey.pw/paste/ | :white_check_mark: | :white_large_square:
