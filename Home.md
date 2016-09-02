@@ -23,4 +23,4 @@ Also by translating you can help this project very much. In this case have a loo
 
 ## I want to use PrivateBin in my application
 
-PrivateBin offers you an [API](API), so feel free to integrate it into your application. If you have a working prototype please let us know, so we can ad you to the wiki or Readme. Of course you can also edit the wiki by yourself.
+PrivateBin offers you an [API](API), so feel free to integrate it into your application. If you have a working prototype please let us know, so we can add you to the wiki or Readme. Of course you can also edit the wiki by yourself.
