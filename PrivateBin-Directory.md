@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://paste.tech-port.de/ | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://nolsen.xyz/paste | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
 https://paste.nikul.in | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
