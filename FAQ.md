@@ -13,7 +13,7 @@ We [asked the ZeroBin community](https://github.com/elrido/ZeroBin/issues/79) wh
 ### If I use PrivateBin and post the link in a forum, in social media, etc. is my content secure?
 
 As long as you set no password, **everyone who has the link can decrypt the content of a PrivateBin**!
-The only way to prevent this is to set a long, secure password when posting. You can find many tips to create secure password online, one of the most famous ones is shown in [this xkcd comic](https://www.xkcd.com/936/) ([explanation](https://www.explainxkcd.com/wiki/index.php/936:_Password_Strength)).
+The only way to prevent this is to set a long, secure password when posting. You can find many tips on how to create secure password online, one of the most famous ones is shown in [this xkcd comic](https://www.xkcd.com/936/) ([explanation](https://www.explainxkcd.com/wiki/index.php/936:_Password_Strength)).
 
 ### Which PrivateBin server should I use?
 
