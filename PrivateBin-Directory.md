@@ -14,6 +14,7 @@ https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french 
 https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
 https://paste.warth-hofer.de/ | :white_check_mark: | :white_check_mark: | german & english, modified darkstrap theme
 https://jaegers.net/apps/zerobin/ | :white_check_mark: | :white_check_mark: | modified bootstrap theme, uses Piwik with opt Out
+https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
 
 ## ZeroBin 0.22
 
@@ -29,7 +30,6 @@ https://paste.kwachu.org/ | :white_check_mark: | :white_large_square:
 https://grey.pw/paste/ | :white_check_mark: | :white_large_square:
 https://paste.tecff.de/ | :white_check_mark: | :white_large_square:
 https://www.systemli.org/paste/ | :white_check_mark: | :white_large_square:
-https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
 https://paste.dd.zom.bi/ | :white_check_mark: | :white_large_square: | darkstrap theme
 https://paste.mondedie.fr/ | :white_check_mark: | :white_large_square: | french / français, modified bootstrap theme
 https://zerobin.farcy.me/ | :white_large_square: | :white_large_square:
