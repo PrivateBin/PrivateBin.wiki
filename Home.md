@@ -20,7 +20,7 @@ You can also adjust the [design of your instance](Templates).
 At first, awesome you take the time to make PrivateBin better! :tada: :+1:
 
 Have a look at our [contributing guide](Development). If you have no idea what to contribute you can have a look at the issues tagged with [`help wanted`](https://github.com/PrivateBin/PrivateBin/labels/help%20wanted).
-Also by translating you can help this project very much. In this case have a look at the [translation guide](Translation).
+Also by translating PrivateBin into another language you can help this project very much. In this case have a look at the [translation guide](Translation).
 
 ## I want to use PrivateBin in my application
 
