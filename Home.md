@@ -3,6 +3,7 @@ Welcome to the PrivateBin wiki! Depending on who you are and what you want to do
 ## I want to use PrivateBin
 
 Have a look at [the list of public PrivateBin](PrivateBin-Directory).
+If you also want to use it on your desktop/mobile phone you may have a look at our [clients list](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients).
 
 ## I am a server administrator wanting to setup PrivateBin
 
@@ -23,4 +24,4 @@ Also by translating you can help this project very much. In this case have a loo
 
 ## I want to use PrivateBin in my application
 
-PrivateBin offers you an [API](API), so feel free to integrate it into your application. If you have a working prototype please let us know, so we can add you to the wiki or Readme. Of course you can also edit the wiki by yourself.
+PrivateBin offers you an [API](API), so feel free to integrate it into your application. If you have a working prototype please let us know, so we can add you to [the clients list](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients). Of course you can also edit the wiki by yourself.
