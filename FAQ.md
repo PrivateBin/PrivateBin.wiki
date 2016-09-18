@@ -1,5 +1,22 @@
 Please have a look at these questions *before* opening an issue in this repo.
 
+* [General](#general)
+  * [Why have you changed your name?](#why-have-you-changed-your-name)
+  * [Why is it named "PrivateBin"?](#why-is-it-named-privatebin)
+  * [If I use PrivateBin and post the link in a forum, in social media, etc. is my content secure?](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)
+  * [Which PrivateBin server should I use?](#which-privatebin-server-should-i-use)
+  * [The URL is so long. Can't I just use an URL shortener?](#the-url-is-so-long-cant-i-just-use-an-url-shortener)
+  * [Why should I use PrivateBin?](#why-should-i-use-privatebin)
+    * [As a user...](#as-a-user)
+    * [As a server admin...](#as-a-server-admin)
+  * [Should I switch from ZeroBin to PrivateBin?](#should-i-switch-from-zerobin-to-privatebin)
+  * [But JavaScript encryption is not secure!](#but-javascript-encryption-is-not-secure)
+* [Technical](#technical)
+  * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
+  * [How should I setup HTTPS?](#how-should-i-setup-https)
+  * [How to fix "There is no suitable CSPRNG installed on your system"?](#how-to-fix-there-is-no-suitable-csprng-installed-on-your-system)
+  * [PrivateBin does not seem to react in any way. I can not create or read pastes or even click on the hamburger menu. What is going on?](#privatebin-does-not-seem-to-react-in-any-way-i-can-not-create-or-read-pastes-or-even-click-on-the-hamburger-menu-what-is-going-on)
+
 ## General
 
 ### Why have you changed your name?
