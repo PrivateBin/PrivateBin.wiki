@@ -27,7 +27,6 @@ https://paste.chatq.net/ | :white_check_mark: | :white_check_mark: | modified bo
 https://webapps.leutek.de/PrivateBin/ | :white_check_mark: | :white_check_mark:
 https://bin.acquia.com/ | :white_check_mark: | :white_large_square:
 https://paste.kwachu.org/ | :white_check_mark: | :white_large_square:
-https://grey.pw/paste/ | :white_check_mark: | :white_large_square:
 https://paste.tecff.de/ | :white_check_mark: | :white_large_square:
 https://www.systemli.org/paste/ | :white_check_mark: | :white_large_square:
 https://paste.dd.zom.bi/ | :white_check_mark: | :white_large_square: | darkstrap theme
