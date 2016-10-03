@@ -6,7 +6,7 @@ URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 https://nsa.black/ | :white_check_mark: | :white_check_mark: | No IP Logs
 https://paste.tech-port.de/ | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
-https://nolsen.xyz/paste | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
+https://paste.nolsen.xyz | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
 https://paste.nikul.in | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
 https://privatebin.net | :white_check_mark: | :white_large_square:
