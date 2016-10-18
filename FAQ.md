@@ -59,7 +59,7 @@ If you use an URL shortener, we recommend that you set a password and/or use a s
 * the generated short URL is a HTTPS-URL
 * does not publish the shortened URLs somewhere
 
-If these requirements are fulfilled, you may consider to use it. If you additionally selected to destroy the PrivateBin on the first visit (burn after reading) or you did set a strong password on your paste (see previous question), you can be fairly sure that nobody intercepts your message.
+If these requirements are fulfilled, you may consider to use it. If you additionally selected to destroy the PrivateBin on the first visit (burn after reading) or you did set a strong password on your paste (see [this question](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)), you can be fairly sure that nobody intercepts your message.
 
 For server admins we do actually [provide a way](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#urlshortener) to integrate an URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance or with the same security considerations as the PrivateBin instance itself.
 
