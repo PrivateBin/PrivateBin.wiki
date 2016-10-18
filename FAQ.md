@@ -15,9 +15,9 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
   * [How should I setup HTTPS?](#how-should-i-setup-https)
   * [How to fix "There is no suitable CSPRNG installed on your system"?](#how-to-fix-there-is-no-suitable-csprng-installed-on-your-system)
-  * [PrivateBin does not work on my Android phone and I have enabled data saver mode](#privatebin-does-not-work-on-my-android-phone-and-i-have-enabled-data-saver-mode)
-  * [PrivateBin does not work and I am using Cloudflare DDoS protection](#privatebin-does-not-work-and-i-am-using-cloudflare-ddos-protection)
-  * [PrivateBin does not work and I have changed something related to the JS files](#privatebin-does-not-work-and-i-have-changed-something-related-to-the-js-files)
+  * [How to make PrivateBin work on my Android phone with data saver mode?](#user-content-how-to-make-privatebin-work-on-my-android-phone-with-data-saver-mode)
+  * [How to make PrivateBin work when using Cloudflare for DDoS protection?](#user-content-how-to-make-privatebin-work-when-using-cloudflare-for-ddos-protection)
+  * [How to make PrivateBin work when I have changed some JavaScript files?](#user-content-how-to-make-privatebin-work-when-i-have-changed-some-javascript-files)
 
 
 ## General
