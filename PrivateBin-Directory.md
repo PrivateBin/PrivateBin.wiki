@@ -15,7 +15,7 @@ https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | germ
 https://paste.warth-hofer.de/ | :white_check_mark: | :white_check_mark: | german & english, modified darkstrap theme
 https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | modified bootstrap theme, uses Piwik with opt Out
 https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
-https://p.0x0f.su | :white_check_mark: | :white_large_square: | No logs
+https://p.0x0f.su | :white_check_mark: | :white_check_mark: | No logs
 
 ## ZeroBin 0.22
 
