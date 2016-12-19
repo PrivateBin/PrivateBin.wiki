@@ -13,7 +13,7 @@ https://privatebin.net | :white_check_mark: | :white_large_square:
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
 https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
 https://paste.warth-hofer.de/ | :white_check_mark: | :white_check_mark: | german & english, modified darkstrap theme
-https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | modified bootstrap theme, uses Piwik with opt Out
+https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | slightly modified bootstrap theme
 https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
 https://p.0x0f.su | :white_check_mark: | :white_check_mark: | No logs
 
