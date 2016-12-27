@@ -1,5 +1,12 @@
 Need a server to paste your texts? Here is a list of URLs to choose from (in not necessarily objective order):
 
+## PrivateBin 1.1
+
+URL | forced HTTPS | file upload | other
+----|:------------:|:-----------:|------
+https://privatebin.net | :white_check_mark: | :white_large_square:
+https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
+
 ## PrivateBin 1.0
 
 URL | forced HTTPS | file upload | other
@@ -9,8 +16,6 @@ https://paste.tech-port.de/ | :white_check_mark: | :white_large_square: | No IP 
 https://paste.nolsen.xyz | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
 https://paste.nikul.in | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
-https://privatebin.net | :white_check_mark: | :white_large_square:
-https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
 https://paste.wiidatabase.de/ | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
 https://paste.warth-hofer.de/ | :white_check_mark: | :white_check_mark: | german & english, modified darkstrap theme
 https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | No IP Logs, all languages, slightly modified bootstrap theme
