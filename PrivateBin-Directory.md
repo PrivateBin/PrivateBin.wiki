@@ -4,9 +4,10 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
 https://privatebin.net | :white_check_mark: | :white_large_square:
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
-https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
+https://wtf.roflcopter.fr/paste/ | 0.19 | :white_check_mark: | :white_large_square:
 
 ## PrivateBin 1.0
 
@@ -59,7 +60,6 @@ http://sebsauvage.net/paste/ | 0.19.2 | :white_large_square:
 https://paste.unit193.net/ | 0.19 | :white_check_mark:
 https://paste.priva.si/ | 0.19 | :white_check_mark:
 https://www.zerobin.net/ | 0.19 | :white_check_mark:
-https://wtf.roflcopter.fr/paste/ | 0.19 | :white_check_mark:
 http://anadrark.com/zerobin/ | 0.19 | :white_large_square:
 http://paste.linuxundich.de/ | 0.19 | :white_large_square:
 http://danesjenovdan.si/djnbin/ | 0.19 | :white_large_square: | slovene / slovenščina
