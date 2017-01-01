@@ -132,6 +132,12 @@ There are many guides and test tools, which may help you how to setup HTTPS. Her
 * Use [Mozilla's config generator](https://mozilla.github.io/server-side-tls/ssl-config-generator/) to create a strong configuration. (we recommend the "Modern" configuration)
 * Test your server configuration with [SSLLabs](https://www.ssllabs.com/ssltest/). You should try to achieve A+ (it's possible, really!).
 
+### How can I change the "PrivateBin" name used on the website?
+
+If you just want to change the name and it should be the same in all languages, just set the [option `name` in your configuration file](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#name).
+
+If you would also like to change other texts or links, you should change the [translation](https://github.com/PrivateBin/PrivateBin/wiki/Translation) files in the `i18n/` folder. The title, the "Ignorance is bliss" motto and the message explaining about the project are right at the top of those files. This way you can have your very own English "FishBin", German "FischEimer" and Chinese "鱼缸" all on one site.
+
 ### How to fix "There is no suitable CSPRNG installed on your system"?
 
 This error means you do not have a cryptographically secure random number generator available on your system. This is a [requirement](https://github.com/PrivateBin/PrivateBin/wiki/Installation#requirements) of PrivateBin for security reasons.
