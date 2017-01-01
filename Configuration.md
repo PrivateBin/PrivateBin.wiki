@@ -10,6 +10,12 @@ By default there are eight sections: `[main]`, `[expire]`, `[expire_options]`, `
 
 ## Options
 
+### name
+
+The `name` option allows you to replace the default "PrivateBin" title on the website and in messages with something your own name.
+
+If no `name` is set, the built in "PrivateBin" title will be used.
+
 ### discussion / opendiscussion
 
 The `discussion` option enables or disables the discussion feature, defaults to true.
