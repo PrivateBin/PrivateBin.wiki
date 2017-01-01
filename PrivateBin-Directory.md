@@ -12,6 +12,13 @@ https://snip.dssr.ch/ | :white_check_mark: | :white_check_mark:
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://paste.schleicloud.de/ | :white_check_mark: | :white_check_mark:
+https://paste.fizi.ca/ | :white_check_mark: | :white_check_mark: | darkstrap theme
+https://bin.acquia.com/ | :white_check_mark: | :white_large_square:
+https://paste.tecff.de/ | :white_check_mark: | :white_large_square:
+https://www.systemli.org/paste/ | :white_check_mark: | :white_large_square:
+https://paste.dd.zom.bi/ | :white_check_mark: | :white_large_square: | darkstrap theme
+https://paste.mondedie.fr/ | :white_check_mark: | :white_large_square: | french / français, modified bootstrap theme
 https://nsa.black/ | :white_check_mark: | :white_check_mark: | No IP Logs
 https://paste.tech-port.de/ | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://paste.nolsen.xyz | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
@@ -26,17 +33,10 @@ https://p.0x0f.su | :white_check_mark: | :white_check_mark: | No logs
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://paste.schleicloud.de/ | :white_check_mark: | :white_check_mark:
-https://paste.fizi.ca/ | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://share.cyberguerrilla.info/ | :white_check_mark: | :white_check_mark: | modified darkstrap theme
 https://paste.chatq.net/ | :white_check_mark: | :white_check_mark: | modified bootstrap theme
 https://webapps.leutek.de/PrivateBin/ | :white_check_mark: | :white_check_mark:
-https://bin.acquia.com/ | :white_check_mark: | :white_large_square:
 https://paste.kwachu.org/ | :white_check_mark: | :white_large_square:
-https://paste.tecff.de/ | :white_check_mark: | :white_large_square:
-https://www.systemli.org/paste/ | :white_check_mark: | :white_large_square:
-https://paste.dd.zom.bi/ | :white_check_mark: | :white_large_square: | darkstrap theme
-https://paste.mondedie.fr/ | :white_check_mark: | :white_large_square: | french / français, modified bootstrap theme
 https://zerobin.farcy.me/ | :white_large_square: | :white_large_square:
 http://paste.gehaxelt.in/ | :white_large_square: | :white_large_square:
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
