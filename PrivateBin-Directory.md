@@ -9,8 +9,8 @@ https://privatebin.net | :white_check_mark: | :white_large_square:
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | french / Français
 https://wtf.roflcopter.fr/paste/ | :white_check_mark: | :white_large_square:
 https://paste.biocrafting.net | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload)
-https://paste.imirhil.fr | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA, CSP…
-http://paste.aeriszyr4wbpvuo2.onion/ | :white_large_square: | :white_large_square: | Tor hidden service, CSP
+https://paste.imirhil.fr | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
+http://paste.aeriszyr4wbpvuo2.onion/ | :white_large_square: | :white_large_square: | Tor hidden service
 
 ## PrivateBin 1.0
 
