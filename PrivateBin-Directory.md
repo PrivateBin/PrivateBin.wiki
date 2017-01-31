@@ -11,6 +11,7 @@ https://wtf.roflcopter.fr/paste/ | :white_check_mark: | :white_large_square:
 https://paste.biocrafting.net | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload)
 https://paste.imirhil.fr | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
 http://paste.aeriszyr4wbpvuo2.onion/ | :white_large_square: | :white_large_square: | Tor hidden service
+https://paste.warth-hofer.de | :white_check_mark: | :white_check_mark: |  No IP Logs, Let's Encrypt SSL, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 
 ## PrivateBin 1.0
 
@@ -28,7 +29,6 @@ https://paste.tech-port.de | :white_check_mark: | :white_large_square: | No IP L
 https://paste.nolsen.xyz | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
 https://paste.nikul.in | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://paste.wiidatabase.de | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
-https://paste.warth-hofer.de | :white_check_mark: | :white_check_mark: | german & english, modified darkstrap theme
 https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | No IP Logs, all languages, slightly modified bootstrap theme
 https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
 https://p.0x0f.su | :white_check_mark: | :white_check_mark: | No logs
