@@ -57,3 +57,6 @@ The validation logic can be found [in the Sjcl.php file](https://github.com/Priv
 * **cipher**: cipher algorithm, only aes is supported by SJCL for symmetric encryption
 * **salt**: the salt, encoded as base64 string
 * **ct**: cipher text, encoded as base64 string
+
+## More information
+…can be found on [this wiki page](Encryption format).
