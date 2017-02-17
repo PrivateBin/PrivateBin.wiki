@@ -1,5 +1,3 @@
-# Paste Encryption
-
 ## Data passed in
 The following data is what we pass in
 
