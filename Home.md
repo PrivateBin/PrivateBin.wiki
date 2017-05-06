@@ -12,7 +12,7 @@ If you use Red Hat [here is another guide](Installation-on-Red-Hat-with-SELinux)
 
 If you have any issues with PrivateBin please at first have a look into [our FAQ](https://github.com/PrivateBin/PrivateBin/wiki/FAQ).
 
-If you finished setting up your PrivateBin instance, you can add it to the [directory](https://github.com/PrivateBin/PrivateBin/wiki/PrivateBin-Directory).
+If you have finished setting up your PrivateBin instance, you can add it to the [directory](https://github.com/PrivateBin/PrivateBin/wiki/PrivateBin-Directory).
 You can also adjust the [design of your instance](Templates).
 
 ## I want to contribute to your project
