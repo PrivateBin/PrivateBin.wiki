@@ -15,6 +15,7 @@ http://paste.aeriszyr4wbpvuo2.onion/ | :white_large_square: | :white_large_squar
 https://paste.warth-hofer.de | :white_check_mark: | :white_check_mark: |  No IP Logs, Let's Encrypt SSL, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | No IP Logs, all languages, logo added to bootstrap theme
 https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
+https://paste.carrade.eu | :white_check_mark: | :white_check_mark: | french / Français, Let's Encrypt SSL, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
 
 ## PrivateBin 1.0
 
