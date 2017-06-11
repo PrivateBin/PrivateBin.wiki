@@ -11,6 +11,7 @@ Please have a look at these questions *before* opening an issue in this repo.
     * [As a server admin...](#as-a-server-admin)
   * [Should I switch from ZeroBin to PrivateBin?](#should-i-switch-from-zerobin-to-privatebin)
   * [But JavaScript encryption is not secure!](#but-javascript-encryption-is-not-secure)
+  * [Can I upload/download the pastes with curl/wget/…?](#can-i-upload-download-the-pastes-with-curl-wget)
 * [Technical](#technical)
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
   * [How should I setup HTTPS?](#how-should-i-setup-https)
@@ -94,6 +95,12 @@ You can also look at the release notes of PrivateBin to see what else changed.
 At first, this is not a question. Secondly we acknowledge that and are well aware that JavaScript cannot provide the same level of security as other methods do, because you still need to trust the server administrator not to deliver manipulated scripts. That is why we explicitly mention this conceptual issue [in our Readme](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide).
 
 However people have different security requirements and sometimes a fast way to send someone an encrypted message is needed. If you want to be secure against any attacks, we strongly recommend you to **host your own PrivateBin instance** and use transport encryption (HTTPS) to prevent any modification of the data sent and received by PrivateBin.
+
+### Can I upload/download the pastes with curl/wget/…?
+
+You cannot do it that easily, because the whole purpose of PrivateBin is to encrypt the pastes. And this is done in your browser using JavaScript.
+
+You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](https://github.com/PrivateBin/PrivateBin/wiki/API).
 
 ## Technical
 
