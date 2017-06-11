@@ -11,7 +11,7 @@ Please have a look at these questions *before* opening an issue in this repo.
     * [As a server admin...](#as-a-server-admin)
   * [Should I switch from ZeroBin to PrivateBin?](#should-i-switch-from-zerobin-to-privatebin)
   * [But JavaScript encryption is not secure!](#but-javascript-encryption-is-not-secure)
-  * [Can I upload/download the pastes with curl/wget/…?](#can-i-upload-download-the-pastes-with-curl-wget)
+  * [Can I upload/download the pastes with curl/wget/…?](#can-i-uploaddownload-the-pastes-with-curlwget)
 * [Technical](#technical)
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
   * [How should I setup HTTPS?](#how-should-i-setup-https)
