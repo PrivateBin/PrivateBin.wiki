@@ -4,7 +4,7 @@ and extract it in your web hosts folder where you want to install your PrivateBi
 instance. We try to provide a safe default configuration, but we advise you to
 check the options and adjust them as you see fit.
 
-**NOTE:** See [our FAQ](https://github.com/PrivateBin/PrivateBin/wiki/FAQ#how-can-i-securely-clonedownload-your-project) for information, how to securely download the PrivateBin release files.
+**NOTE:** See [our FAQ](https://github.com/PrivateBin/PrivateBin/wiki/FAQ#how-can-i-securely-clonedownload-your-project) for information how to securely download the PrivateBin release files.
 
 ## Basic installation
 
