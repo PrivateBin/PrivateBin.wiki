@@ -54,7 +54,7 @@ If a requirement is not fulfilled but you still want to use that server, you may
 
 ### The URL is so long. Can't I just use an URL shortener?
 
-Of course you can, nobody can prohibit you from doing so. However we generally **do not recommend it**. As said in the previous question everybody who has the URL can view the PrivateBin. This includes URL shorteners, so when you submit your URL including the key, it can be retrieved from the shorteners access logs.
+Of course you can, nobody can prohibit you from doing so. However we generally **do not recommend it**. As said in the previous questions everybody who has the URL can view the PrivateBin. This includes URL shorteners, so when you submit your URL including the key, it can be retrieved from the shorteners access logs.
 
 If you use an URL shortener, we recommend that you set a password and/or use a self-hosted one. If this is not possible, you may check if the URL shortener:
 
