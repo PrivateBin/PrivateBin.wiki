@@ -16,6 +16,7 @@ https://paste.warth-hofer.de | :white_check_mark: | :white_check_mark: |  No IP 
 https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | No IP Logs, all languages, logo added to bootstrap theme
 https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
 https://paste.carrade.eu | :white_check_mark: | :white_check_mark: | French / Français, Let's Encrypt SSL, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
+https://paste.wiidatabase.de | :white_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
 
 ## PrivateBin 1.0
 
@@ -32,7 +33,6 @@ https://nsa.black | :white_check_mark: | :white_check_mark: | No IP Logs
 https://paste.tech-port.de | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://paste.nolsen.xyz | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
 https://paste.nikul.in | :white_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
-https://paste.wiidatabase.de | :white_check_mark: | :white_large_square: | german / Deutsch, modified darkstrap theme
 https://p.0x0f.su | :white_check_mark: | :white_check_mark: | No logs
 
 ## ZeroBin 0.22
