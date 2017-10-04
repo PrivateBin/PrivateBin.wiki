@@ -31,6 +31,7 @@ https://paste.tecff.de | :white_check_mark: | :white_large_square:
 https://bin.acquia.com | :white_check_mark: | :white_large_square:
 https://paste.fizi.ca | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://paste.schleicloud.de | :white_check_mark: | :white_check_mark:
+https://pastebin.togart.de | :white_check_mark: | :white_large_square: | Let's Encrypt SSL, A+ rated on SSL Labs, A rated on securityheaders.io
 
 ## PrivateBin 1.0
 
