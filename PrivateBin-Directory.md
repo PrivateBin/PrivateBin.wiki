@@ -8,7 +8,7 @@ https://paste.itworx-solutions.at/ | :white_check_mark: | :white_check_mark: | L
 https://pb.nwsec.de | :white_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
 https://privatebin.net | :white_check_mark: | :white_large_square:
 https://snip.dssr.ch | :white_check_mark: | :white_check_mark:
-https://p.dousse.eu | :white_check_mark: | :white_check_mark: | No IP Logs, Let's Encrypt SSL, A+ rated on SSL Labs, A rated on securityheaders.io
+https://p.dousse.eu | :white_check_mark: | :white_check_mark: | No IP Logs, Let's Encrypt SSL, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | French / Français
 https://wtf.roflcopter.fr/paste/ | :white_check_mark: | :white_large_square:
 https://paste.biocrafting.net | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload)
