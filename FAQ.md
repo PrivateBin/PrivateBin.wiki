@@ -21,7 +21,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [How to make PrivateBin work on my Android phone with data saver mode?](#user-content-how-to-make-privatebin-work-on-my-android-phone-with-data-saver-mode)
   * [How to make PrivateBin work when using Cloudflare for DDoS protection?](#user-content-how-to-make-privatebin-work-when-using-cloudflare-for-ddos-protection)
   * [How to make PrivateBin work when I have changed some JavaScript files?](#user-content-how-to-make-privatebin-work-when-i-have-changed-some-javascript-files)
-  * [How to fix email-decode.min.js script causing errors?](#user-content-how-to-fix-email-decode-script-causing-errors)
+  * [How to fix email-decode.min.js script causing errors?](#user-content-how-to-fix-email-decode-min-js-script-causing-errors)
 
 ## General
 
