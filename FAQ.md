@@ -212,6 +212,6 @@ When changing the JS files (or adding new ones) you need to [regenerate the SRI 
 
 If you didn't change the JS files intentionally, there might be someone/something interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
 
-### How to fix email.decode.min.js script from causing-errors?
+### How to fix email-decode.min.js script from causing-errors?
 
 This problem seems to be specific to CloudFlare users.  If you've enabled Email Obfuscation for your site, then you will need to create a page rule for your PrivateBin url with the Email Obfuscation disabled. 
