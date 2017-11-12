@@ -4,7 +4,6 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://thecloud.org.uk/paste/ | :white_check_mark: | :white_large_square: | SSL , No Logging
 https://paste.itworx-solutions.at/ | :white_check_mark: | :white_check_mark: | Let's Encrypt SSL
 https://pb.nwsec.de | :white_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
 https://privatebin.net | :white_check_mark: | :white_large_square:
@@ -34,6 +33,7 @@ https://bin.acquia.com | :white_check_mark: | :white_large_square:
 https://paste.fizi.ca | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://paste.schleicloud.de | :white_check_mark: | :white_check_mark:
 https://pastebin.togart.de | :white_check_mark: | :white_large_square: | Let's Encrypt SSL, A+ rated on SSL Labs, A rated on securityheaders.io
+https://thecloud.org.uk/paste/ | :white_check_mark: | :white_large_square: | SSL, No Logging
 
 ## PrivateBin 1.0
 
