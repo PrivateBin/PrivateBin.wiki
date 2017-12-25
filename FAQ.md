@@ -21,7 +21,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [How to make PrivateBin work on my Android phone with data saver mode?](#user-content-how-to-make-privatebin-work-on-my-android-phone-with-data-saver-mode)
   * [How to make PrivateBin work when using Cloudflare for DDoS protection?](#user-content-how-to-make-privatebin-work-when-using-cloudflare-for-ddos-protection)
   * [How to make PrivateBin work when I have changed some JavaScript files?](#user-content-how-to-make-privatebin-work-when-i-have-changed-some-javascript-files)
-
+  * [What are the recommended file and folder permissions for Privatebin?](#what-are-the-recommended-file-and-folder-permissions-for-privatebin)
 
 ## General
 
@@ -204,10 +204,48 @@ More details on Google Chromes Data Saver mode on Android can be found at [Googl
 
 ### How to make PrivateBin work when using Cloudflare for DDoS protection?
 
-Cloudflare works as a reverse proxy in front of your webserver. Apart from protecting your site against DDoS it acts as a man-in-the-middle even for HTTPS sites and by default tries to optimize your site for faster loading. Part of that optimization (currently) breaks our [SRI](https://scotthelme.co.uk/subresource-integrity/) used to ensure that your JS files don't get modified (actually it works as intended as Cloudflare _does_ modify them). It has been reported that disabling the "rocket loader" feature in Cloudflare solves this issue.
+Cloudflare works as a reverse proxy in front of your webserver. Apart from protecting your site against DDoS it acts as a man-in-the-middle even for HTTPS sites and by default tries to optimize your site for faster loading. Part of that optimization (currently) breaks our [SRI](https://scotthelme.co.uk/subresource-integrity/) used to ensure that your JS files don't get modified (actually it works as intended as Cloudflare _does_ modify them). It has been reported that disabling the "rocket loader" feature in Cloudflare solves this issue.  If you don't want to disable "Rocket Loader" site wide, then you can disable it on a per page basis by adding the "Disable Performance" rule to that page only, this will turn off "Minification, Rocket Loader, Mirage and Polish".
+
+Similarly, if you encounter problems with `email-decode.min.js` you've enabled "email obfuscation" for your site in Cloudflare. In that case you will need to create a page rule for your PrivateBin URL to disable "email obfuscation". 
 
 ### How to make PrivateBin work when I have changed some JavaScript files?
 
 When changing the JS files (or adding new ones) you need to [regenerate the SRI hashes](https://github.com/PrivateBin/PrivateBin/wiki/Development#subresource-integrity-for-javascript-resources) in your template, so that they match the updated files.
 
 If you didn't change the JS files intentionally, there might be someone/something interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
+
+
+
+### What are the recommended file and folder permissions for Privatebin?
+
+Depending on your setup, the PHP process may run under a different user then the web server. Here are a few common setup scenarios:
+
+1. "Classic" Apache web server with mod_php - In this case PHP scripts are run as child-processes of the apache server and as the same user as the apache server. Since there is only one user in this scenario that needs access, one could go with just owner level permissions (0600 instead of 0640 for example).
+
+2. Any webserver, PHP runs as (fast)cgi or PHP-FPM (fast process manager) process - here the webserver and PHP may run in separate users. This is very common on shared hosters, where each customers PHP scripts are run in their own user, so that they can't read other customers files, etc. For this setup to work, the owner needs to be set to the same as the php process (usually not something that you can change on a share hoster) and the group needs to be set to a group the web servers user is in.
+
+The permissions need to look like this:
+
+* Directories: 0550 (read-only for owner and group, not accessible for others)
+* Data directory: 0750 (writeable for owner, read-only for group, not accessible for others)
+* Files: 0640 (writeable for owner, read-only for group, not accessible for others), created files get these permissions automatically
+
+For most setups it is also possible to use the following script. Make sure to edit the users and folders where necessary.
+
+```sh
+#!/bin/sh
+pbpath='/var/www/privatebin'
+pbdata='/var/www/privatebin/data'
+# htuser='www-data' (unused)
+htgroup='www-data'
+rootuser='root'
+
+echo "[chmod] files and directories"
+find "${pbpath}/" -type f -print0 | xargs -0 chmod 0640
+find "${pbpath}/" -type d -print0 | xargs -0 chmod 0550
+find "${pbdata}/" -type f -print0 | xargs -0 chmod 0640
+find "${pbdata}/" -type d -print0 | xargs -0 chmod 0750
+
+echo "[chown] Directories"
+chown -R ${rootuser}:${htgroup} "${pbpath}/"
+```

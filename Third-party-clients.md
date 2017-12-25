@@ -1,3 +1,3 @@
 Here is a list of clients, which implement the [PrivateBin API](https://github.com/PrivateBin/PrivateBin/wiki/API) so you can use them with any PrivateBin server of your choice:
 
-* coming soon...
+* [proof-of-concept CLI client in node.js](https://github.com/PrivateBin/PrivateBin-Cli)
