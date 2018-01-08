@@ -4,36 +4,36 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://pasteit.se | :white_large_square: | :white_large_square: | darkstrap theme, Let's Encrypt SSL
-https://paste.itworx-solutions.at/ | :white_check_mark: | :white_check_mark: | Let's Encrypt SSL
-https://pb.nwsec.de | :white_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
+https://pasteit.se | :white_large_square: | :white_large_square: | darkstrap theme
+https://paste.itworx-solutions.at/ | :white_check_mark: | :white_check_mark: |
+https://pb.nwsec.de | :white_check_mark: | :white_large_square: | A rated on SSL Labs, A rated on securityheaders.io
 https://privatebin.net | :white_check_mark: | :white_large_square:
 https://snip.dssr.ch | :white_check_mark: | :white_check_mark:
-https://p.dousse.eu | :white_check_mark: | :white_check_mark: | No IP Logs, Let's Encrypt SSL, A+ rated on SSL Labs, A+ rated on securityheaders.io
+https://p.dousse.eu | :white_check_mark: | :white_check_mark: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://paste.unixcorn.org | :white_check_mark: | :white_large_square: | French / Français
 https://wtf.roflcopter.fr/paste/ | :white_check_mark: | :white_large_square:
-https://paste.biocrafting.net | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload)
-https://paste.imirhil.fr | :white_check_mark: | :white_large_square: | No IP Logs, Let's Encrypt SSL, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
-https://paste.warth-hofer.de | :white_check_mark: | :white_check_mark: |  No IP Logs, Let's Encrypt SSL, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
-https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | No IP Logs, all languages, logo added to bootstrap theme
+https://paste.biocrafting.net | :white_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload)
+https://paste.imirhil.fr | :white_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
+https://paste.warth-hofer.de | :white_check_mark: | :white_check_mark: |  No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
+https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | No IP Logs, multilanguage, modified bootstrap theme
 https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
-https://paste.carrade.eu | :white_check_mark: | :white_check_mark: | French / Français, Let's Encrypt SSL, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
+https://paste.carrade.eu | :white_check_mark: | :white_check_mark: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
 https://paste.wiidatabase.de | :white_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
 https://paste.debian-fr.xyz | :white_check_mark: | :white_large_square: | modified darkstrap theme, uses Piwik
 https://nopaste.xyz | :white_check_mark: | :white_large_square: | uses Cloudflare
 https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 https://webapps.leutek.de/PrivateBin/ | :white_check_mark: | :white_check_mark:
-https://p.0x0f.su | :white_check_mark: | :white_check_mark: | No logs
+https://p.0x0f.su | :white_check_mark: | :white_check_mark: | No IP Logs
 https://paste.nolsen.xyz | :white_check_mark: | :white_check_mark: | No IP Logs, Available Tor Hidden Service
-https://paste.mondedie.fr | :white_check_mark: | :white_large_square: | french / français, modified bootstrap theme
+https://paste.mondedie.fr | :white_check_mark: | :white_large_square: | French / Français, modified bootstrap theme
 https://paste.dd.zom.bi | :white_check_mark: | :white_large_square: | darkstrap theme
 https://www.systemli.org/paste/ | :white_check_mark: | :white_large_square:
 https://paste.tecff.de | :white_check_mark: | :white_large_square:
 https://bin.acquia.com | :white_check_mark: | :white_large_square:
 https://paste.fizi.ca | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://paste.schleicloud.de | :white_check_mark: | :white_check_mark:
-https://pastebin.togart.de | :white_check_mark: | :white_large_square: | Let's Encrypt SSL, A+ rated on SSL Labs, A rated on securityheaders.io
-https://thecloud.org.uk/paste/ | :white_check_mark: | :white_large_square: | SSL, No Logging
+https://pastebin.togart.de | :white_check_mark: | :white_large_square: | A+ rated on SSL Labs, A rated on securityheaders.io
+https://thecloud.org.uk/paste/ | :white_check_mark: | :white_large_square: | No IP Logs
 
 ## PrivateBin 1.0
 
@@ -51,7 +51,7 @@ https://paste.chatq.net | :white_check_mark: | :white_check_mark: | modified boo
 https://paste.kwachu.org | :white_check_mark: | :white_large_square:
 http://paste.gehaxelt.in | :white_large_square: | :white_large_square:
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
-https://p.k0nsl.org | :white_check_mark: | :white_check_mark:  | Let's Encrypt SSL; modified default theme; uses Piwik
+https://p.k0nsl.org | :white_check_mark: | :white_check_mark:  | modified default theme, uses Piwik
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
@@ -63,7 +63,7 @@ https://paste.priva.si | 0.19 | :white_check_mark:
 https://www.zerobin.net | 0.19 | :white_check_mark:
 http://anadrark.com/zerobin/ | 0.19 | :white_large_square:
 http://paste.linuxundich.de | 0.19 | :white_large_square:
-http://danesjenovdan.si/djnbin/ | 0.19 | :white_large_square: | slovene / slovenščina
+http://danesjenovdan.si/djnbin/ | 0.19 | :white_large_square: | Slovene / Slovenščina
 http://zerobin.hbcom.info | 0.19 | :white_large_square:
 http://paste.piratux.com | 0.19 | :white_large_square:
 http://zerobin.thican.net | 0.19 | :white_large_square:
