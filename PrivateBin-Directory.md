@@ -4,7 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://plexle.fi | :white_check_mark: | :white_large_square: | Zero Logs, A rated on SSL Labs, A rated on securityheaders.io | DDoS Protection
+https://plexle.fi | :white_check_mark: | :white_large_square: | Zero Logs, A rated on SSL Labs, A rated on securityheaders.io, DDoS Protection | 
 https://pwnage.pw | :white_check_mark: | :white_large_square: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://pasteit.se | :white_large_square: | :white_large_square: | darkstrap theme
 https://paste.itworx-solutions.at/ | :white_check_mark: | :white_check_mark: |
