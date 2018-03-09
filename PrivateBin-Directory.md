@@ -17,7 +17,7 @@ https://wtf.roflcopter.fr/paste/ | :white_check_mark: | :white_large_square:
 https://paste.biocrafting.net | :white_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload)
 https://paste.imirhil.fr | :white_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
 https://paste.warth-hofer.de | :white_check_mark: | :white_check_mark: |  No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
-https://jaegers.net/privatebin/ | :white_check_mark: | :white_check_mark: | No IP Logs, multilanguage, modified bootstrap theme
+https://0.jaegers.net | :white_check_mark: | :white_check_mark: | No IP Logs, multilanguage, modified bootstrap theme
 https://pastebin.aquilenet.fr | :white_check_mark: | :white_large_square: | darkstrap theme
 https://paste.carrade.eu | :white_check_mark: | :white_check_mark: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
 https://paste.wiidatabase.de | :white_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
