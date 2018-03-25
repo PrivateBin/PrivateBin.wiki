@@ -35,6 +35,7 @@ https://bin.acquia.com | :white_check_mark: | :white_large_square:
 https://paste.fizi.ca | :white_check_mark: | :white_check_mark: | darkstrap theme
 https://pastebin.togart.de | :white_check_mark: | :white_large_square: | A+ rated on SSL Labs, A rated on securityheaders.io
 https://thecloud.org.uk/paste/ | :white_check_mark: | :white_large_square: | No IP Logs
+https://pastebin.grey.pw/ | :white_check_mark: | :white_check_mark:
 
 ## PrivateBin 1.0
 
