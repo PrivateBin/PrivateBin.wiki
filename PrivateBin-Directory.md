@@ -34,7 +34,7 @@ https://paste.tecff.de | :ballot_box_with_check: | :white_large_square:
 https://bin.acquia.com | :ballot_box_with_check: | :white_large_square:
 https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
 https://pastebin.togart.de | :ballot_box_with_check: | :white_large_square: | A+ rated on SSL Labs, A rated on securityheaders.io
-https://thecloud.org.uk/paste/ | :ballot_box_with_check: | :white_large_square: | No IP Logs
+https://privatebin.tk/ | :ballot_box_with_check: | :white_large_square: | No IP Logs
 https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 
 ## PrivateBin 1.0
