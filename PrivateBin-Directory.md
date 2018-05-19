@@ -53,7 +53,6 @@ https://paste.chatq.net | :ballot_box_with_check: | :ballot_box_with_check: | mo
 https://paste.kwachu.org | :ballot_box_with_check: | :white_large_square:
 http://paste.gehaxelt.in | :white_large_square: | :white_large_square:
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
-https://p.k0nsl.org | :ballot_box_with_check: | :ballot_box_with_check:  | modified default theme, uses Piwik
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
@@ -69,7 +68,6 @@ http://danesjenovdan.si/djnbin/ | 0.19 | :white_large_square: | Slovene / Sloven
 http://zerobin.hbcom.info | 0.19 | :white_large_square:
 http://paste.piratux.com | 0.19 | :white_large_square:
 http://zerobin.thican.net | 0.19 | :white_large_square:
-http://paste.vinilox.eu | 0.19 | :white_large_square:
 http://zerobin.zertrin.org | 0.19 | :white_large_square:
 http://www.karinafolkmusic.altervista.org/zerobin/ | 0.19.5 | :white_large_square: | uses Altervista Toolbar
 
@@ -85,7 +83,6 @@ http://zb.zerosgaming.de | :white_large_square:
 URL | Version | forced HTTPS | other
 ----|---------|:------------:|------
 http://0bin.net | Python rewrite | :white_large_square: | custom theme, file upload
-http://paste.xoofoo.org | 0.19 fork | :white_large_square: | custom theme, password protection
 https://paste.scurvynet.com | 0.19 fork | :ballot_box_with_check: | bootstrap theme, file upload
 https://n.wzm.me | 0.19 fork | :ballot_box_with_check: | self-signed cert, custom theme
 
