@@ -26,7 +26,7 @@ https://nopaste.xyz | :ballot_box_with_check: | :white_large_square: | uses Clou
 https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 https://webapps.leutek.de/PrivateBin/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://p.0x0f.su | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs
-https://paste.nolsen.xyz | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, Available Tor Hidden Service
+https://paste.nolsen.xyz | :ballot_box_with_check: | :white_large_square: | No IP Logs, Available Tor Hidden Service
 https://paste.mondedie.fr | :ballot_box_with_check: | :white_large_square: | French / Français, modified bootstrap theme
 https://paste.dd.zom.bi | :ballot_box_with_check: | :white_large_square: | darkstrap theme
 https://www.systemli.org/paste/ | :ballot_box_with_check: | :white_large_square:
