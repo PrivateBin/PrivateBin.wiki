@@ -274,5 +274,5 @@ find "${pbdata}/" -type d -print0 | xargs -0 chmod 0750
 
 echo "[chown] Directories"
 chown -R ${rootuser}:${htgroup} "${pbpath}/"
-chown -R ${pbuser}:${rootuser} "${pbpath}/"
+chown -R ${pbuser}:${rootuser} "${pbdata}/"
 ```
