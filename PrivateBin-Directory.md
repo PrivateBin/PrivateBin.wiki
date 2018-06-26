@@ -75,7 +75,6 @@ http://www.karinafolkmusic.altervista.org/zerobin/ | 0.19.5 | :white_large_squar
 
 URL | forced HTTPS
 ----|:-----------:
-https://traviscj.com/ZeroBin/ | :ballot_box_with_check:
 http://zb.zerosgaming.de | :white_large_square:
 
 ## Other
