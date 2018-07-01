@@ -12,6 +12,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [Should I switch from ZeroBin to PrivateBin?](#should-i-switch-from-zerobin-to-privatebin)
   * [But JavaScript encryption is not secure!](#but-javascript-encryption-is-not-secure)
   * [Can I upload/download the pastes with curl/wget/…?](#can-i-uploaddownload-the-pastes-with-curlwget)
+  * [Why does not it load embedded images?](#why-does-not-it-load-embedded-images)
 * [Technical](#technical)
   * [What parts are or aren't encrypted in a paste?](#what-parts-are-or-arent-encrypted-in-a-paste)
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
@@ -102,6 +103,12 @@ However people have different security requirements and sometimes a fast way to 
 You cannot do it that easily, because the whole purpose of PrivateBin is to encrypt the pastes. And this is done in your browser using JavaScript.
 
 You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](https://github.com/PrivateBin/PrivateBin/wiki/API). We do also provide a [A proof-of-concept CLI client](https://github.com/PrivateBin/PrivateBin-Cli) that does this.
+
+### Why does not it load embedded images?
+
+The reason is PrivateBin uses a [Content Security Policy](https://content-security-policy.com/), which – by default – disallows the loading of images embedded in a HTML or Markdown paste in PrivateBin. This e.g. prevents someone from tracking users with images loaded from third-party resources.
+
+However, you can ask your server admin to change the CSP of the PrivateBin instance, so third-party images are allowed. The server admin has to change the `img-src` directive to include domains, where images are allowed to be loaded from. One can e.g. change it to `img-src 'self' data: https:` to allow images from all HTTPS sites (in addition to the defaults in PrivateBin).
 
 ## Technical
 
