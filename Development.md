@@ -15,7 +15,7 @@ As usual, the rule of thumb is to keep the code style as consistent as possible,
 To make it simple to adopt the projects code style, we provide configurations for various tools. You just have to install the necessary tools in your IDE and they should use these automatically.
 
 - General: [editorconfig](http://editorconfig.org/)
-- JavaScript: [ESLint](https://github.com/PrivateBin/PrivateBin/blob/master/.eslintrc)
+- JavaScript: [ESLint](https://eslint.org/)
 - CSS: [CSSLint](https://github.com/CSSLint/csslint)
 
 ### Code Structure
