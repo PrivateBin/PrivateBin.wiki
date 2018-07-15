@@ -14,7 +14,7 @@ As usual, the rule of thumb is to keep the code style as consistent as possible,
 
 To make it simple to adopt the projects code style, we provide configurations for various tools. You just have to install the necessary tools in your IDE and they should use these automatically.
 
-- PHP: [editorconfig](http://editorconfig.org/)
+- General: [editorconfig](http://editorconfig.org/)
 - JavaScript: [ESLint](https://github.com/PrivateBin/PrivateBin/blob/master/.eslintrc)
 - CSS: [CSSLint](https://github.com/CSSLint/csslint)
 
