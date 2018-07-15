@@ -1,127 +1,111 @@
-This fork of the original PrivateBin of Sebsauvage was refactored into an object oriented MVC structure. The `index.php` only loads an autoloader (`lib/auto.php`) and starts the application by instancing a `privatebin` object.
+If you just want to contribute a small little change, fixing a typo or updating a translation file, just submit a pull request with your change and we will help you out with any failed automated checks.
 
-# Code Style
+## Introduction
 
-To make it easy for you to adopt our code style, we provide you some configuration files for different tools. You just have to install the necessary tools in your IDE and they should use our configuration files automatically.
+This fork of the original ZeroBin of Sebsauvage was refactored into an object oriented structure, both in the PHP and JavaScript logic. Unit testing was introduced to ensure overall quality is maintened, even when core functionality is refactored or new features are introduced.
 
-- Basic style: [editorconfig](http://editorconfig.org/)
+Here below is some background on the principles that are used to ensure the project stays maintainable long term and the automation we have set up to keep and improve the quality of the project.
+
+## Design Goals
+
+### Code Style
+
+As usual, the rule of thumb is to keep the code style as consistent as possible, so that it stays easy to read and therefore to maintain.
+
+To make it simple to adopt the projects code style, we provide configurations for various tools. You just have to install the necessary tools in your IDE and they should use these automatically.
+
+- PHP: [editorconfig](http://editorconfig.org/)
 - JavaScript: [ESLint](https://github.com/PrivateBin/PrivateBin/blob/master/.eslintrc)
 - CSS: [CSSLint](https://github.com/CSSLint/csslint)
 
-# Structure
+### Code Structure
+
+The `index.php` only loads an autoloader (`lib/auto.php`) and starts the application by instancing the `PrivateBin` singleton.
 
 The main code or **controller** is found in `lib/PrivateBin.php`.
 
-The **data storage abstractions** are in the `lib/Data/` folder.
+The **data storage abstractions** are found in the `lib/Data/` folder.
 
-The **models** are in the `lib/Model/` folder.
+The **data models** for pastes and comments are found in the `lib/Model/` folder.
 
 The **view** is in `lib/View.php` and uses PHP template files located in the `tpl/` folder.
 
-Any option that not every server administrator might want to use or provide should be implemented with **configuration** options in the file `cfg/conf.ini`, default settings are defined in `lib/Configuration.php`.
+Any feature that not every server administrator might want to offer should be implemented with **configuration** options in the file `cfg/conf.ini`, default settings have to be added to `lib/Configuration.php`. See below for a step by step guide on how to introduce these.
 
-More details can be found in the [API documentation](https://zerobin.dssr.ch/documentation/).
+More details can be found in the API documentations for the [PHP](https://privatebin.info/codedoc/) and [JavaScript](https://privatebin.info/jsdoc/) code.
 
-# Unit Tests
+### Paste Format
 
-## PHP
+**Summary: Changes in the paste format may be done, but without removing support for reading all older paste formats.**
 
-For unit tests of the php code the folder `tst/` can be used. Apart from helping to implement new features correctly it helps to keep regressions at bay. By default a code coverage report is generated after phpunit is run, the one of the latest release is [publicly](https://codeclimate.com/github/PrivateBin/PrivateBin/coverage) [available](https://www.codacy.com/app/PrivateBin/PrivateBin/files).
+The pastes and each of their comments are essentially a file format, regardless if stored as JSON files on disk or as a row in a database table. Due to the nature of the application, the fact that the server can't decrypt their contents, any changes to the encrypted payload needs to be done in a backwards compatible fashion on the read side, while writing may be limited to the latest PrivateBin format plus the legacy ZeroBin format (see caveat section below).
 
-In order to run these tests, you will need to install the following packages and their dependencies:
+Consider the following use cases that we need to cover:
 
-- phpunit
-- php-gd
-- php-sqlite3
-- php-xdebug (for code coverage reports)
+- A paste is created in format A. Later, an upgraded PrivateBin version writes a paste in format B, but still can display (read) the old format A paste.
+- A paste is created in format A, discussion is enabled for it. Later, an upgraded PrivateBin version adds a comment in format B. It can display a paste including all its discussion comments, regardless which version each of the elements were created in.
 
-Example for Debian and Ubuntu:
+While we could introduce a mechanism that can read an old paste and convert it to the latest format and write it back to the server, this means that any visitor of a paste can therefore also change the content. The server has no way of detect that as the content is encrypted. For the client this is extra work, still requiring it to be able to read all old formats and no benefit. Therefore a write once, read only, zero update and delete on expiration (on first view, in case of burn-after-reading) or by deletetoken are the only mechanisms implemented.
 
-```console
-$ sudo apt install phpunit php-gd php-sqlite php-xdebug
-```
+> Caveat: PrivateBin incorporates the legacy Base64.js 1.7 library for supporting upgrades from legacy ZeroBin installations. If that mode is chosen, then the writes also are done in this legacy format.
 
-To run the tests, change into the `tst` directory and run phpunit:
+Due to the issues expirienced with the incompatible change from the legacy ZeroBin format, it is highly recommended that any future changes of the format are done in an easily detectable fashion, preferable by incrementing the formats version number. All formats need to be documented, both in code with format specific unit tests and here in the Wiki, so they can be implemented by third party projects like the CLI clients.
 
-```console
-$ cd PrivateBin/tst
-$ phpunit
-```
+### Server Design
 
-Additionally there is the `ConfigurationTestGenerator`. Based on the configurations defined in its constructor, it generates the unit test file `tst/ConfigurationCombinationsTest.php`, containing all possible combinations of these configurations and tests for (most of the) valid combinations. Some of combinations can't be tested with this method, i.e. a valid option combined with an invalid one. Other very specific test cases (i.e. to trigger multiple errors) are covered in `tst/PrivateBinTest.php`. Here is how to generate the configuration test and run it:
+The server part of PrivateBin is currently implemented in PHP. Since the paste and comments are not decypherable to it, it essentially becomes a pure storage service. It could be rewritten in other languages, reusing the existing JS logic for the webinterface. Similarly, as long as the JSON REST-API is preserved, the client logic does not notice if the pastes are stored in files or in a database, as the current implementation shows. Due to this, we also offer JSONP interfaces, which allow discovery of server capabilities by the client.
 
-```console
-$ cd PrivateBin/tst
-$ php ConfigurationTestGenerator.php
-$ phpunit ConfigurationCombinationsTest.php
-```
+The overarching goal is that the client logic can be run independently of the server. Consider these use cases:
 
-Note that it can take an hour or longer to run the several thousand tests.
+- PrivateBin server and client being hosted on a single installation (the default).
+- CLI clients may upload pastes to all compatible servers.
+- A Webinterfaces hosted on server A could read pastes from server B and clone it to server C.
 
-## JavaScript
+### API & shared resources
 
-For unit tests of the JS code the folder `js/` can be used. Apart from helping to implement new features correctly it helps to keep regressions at bay. By default a code coverage report is generated after istanbul is run.
+The lowest common denominator between PHP and Javascript is the JSON format. Hence the paste format, the REST-API and the translation source files (used by both the server for static messages and HTML template and the webinterface for translation of dynamic user interface elements) all use JSON.
 
-In order to run these tests, you will need to install the following packages and its dependencies:
+## Continuous Integration
 
-- npm
+We have set up various automated checks performed on each commits to the main PrivateBin repository and submitted pull requests. While these can occasionally be a bit obnoxious, they help us detect at what point problems or quality issues are introduced into our code base before the overall quality deteriorates too much, requiring dedicated cleanup efforts that block us in moving on with the project.
 
-Then you can use the node package manager to install the latest stable release of mocha and istanbul (for code coverage reports) globally and jsVerify, jsdom and jsdom-global locally:
+Since this is a free & open source project maintained by enthusiasts in their spare time, it is much more difficult to get these motivated to do long, boring cleanups then keep working on fun new features and fixing some small code smells on the side.
 
-```console
-$ npm install -g mocha istanbul
-$ cd PrivateBin/js
-$ npm install jsverify jsdom jsdom-global
-```
+### StyleCI - Code Style
 
-Example for Debian and Ubuntu, including steps to allow current user to install node modules globally:
+As all projects, we do have some specific styles that we follow. The most important rule is, keep the code style consistent. You personally may like to indent differently than we do here, but changing it on some lines and not others will make the code harder to maintain for everyone involved.
 
-```console
-$ sudo apt install npm
-$ sudo mkdir /usr/local/lib/node_modules
-$ sudo chown -R $(whoami) $(npm config get prefix)/{lib/node_modules,bin,share}
-$ ln -s /usr/bin/nodejs /usr/local/bin/node
-$ npm install -g mocha istanbul
-$ cd PrivateBin/js
-$ npm install jsverify jsdom jsdom-global
-```
+StyleCI checks the code style, from indentation (4 spaces in PHP & JS, 8 character sized tabs in HTML parts of the template files) to PHP (PSR-4) and Javascript syntax. Some semantics we try to keep the same in both languages, like spaces between formula elements and the bracket style.
 
-To run the tests, just change into the `js` directory and run istanbul:
+### Codacy & Scrutinizer - Code Review
 
-```console
-$ cd PrivateBin/js
-$ istanbul cover _mocha
-```
+These two CI tools can detect more complex patterns in code changes and they present these in a quality score per file over time.
 
-### Property based unit testing
+Amongst detected issues are known security risks, overly complex methods that may need refactoring, duplication in need of DRYing. Unit test coverage is also considered, so please consider including tests covering all new branches in any added logic. Simpler code is automatically higher scored.
 
-In the JavaScript unit tests we use the JSVerify library to leverage property based unit testing. Instead of artificially creating specific test cases to cover all relevant paths of the tested code (with the generated coverage reports providing means to check the tested paths), property based testing allows us to describe the patterns of data that are valid input.
+### TravisCI
 
-With each run of the tests, for each `jsc.property` 100 random inputs are generated and tested. For example we tell the test to generate random strings, which will include empty strings, numeric strings, long strings, unicode sequences, etc. This is great for finding corner cases that one might not think of when explicitly writing one test case at a time.
+We use Travis to run PHP unit tests (using phpunit) on all supported PHP versions, ensuring no changes requiring raising the minimum version accidentally. In general we try to support even older PHP versions, as long as we don't absolutely need a certain versions feature for core functionality.
 
-There is another benefit, too: When an error is found, JSVerify will try to find the smallest, still failing test case for you and print this out including the associated random number generator (RNG) state, so you can reproduce it easily:
+Travis also runs our JS unit tests (using mocha / jsVerify) in all of these environments. These focus on functional tests as they run in nodejs and an emulated DOM environment. At this time we don't run browser compatibility tests.
 
-```console
-[...]
+## Tools & workflow
 
-  30 passing (3s)
-  1 failing
+Of course every developer will use the tools he/she likes and knows best.
 
-  1) Helper getCookie returns the requested cookie:
-     Error: Failed after 30 tests and 11 shrinks. rngState: 88caf85079d32e416b; Counterexample: ["{", "9", "9", "YD8%fT"]; [" ", "_|K:"];
+### Cloud9 IDE
 
-[...]
-```
+We do offer a [Janitor](https://janitor.technology/) [Docker container](https://hub.docker.com/r/janitortechnology/privatebin/) for those that would like to use the Cloud9 IDE or just do a small change without having to set up a full development environment. This container can also be used offline in Docker, without a Janitor account.
 
-Of course it may just be that you need to adjust a test case if the random pattern generated is ambiguous. In the above example the cookie string would contain two identical keys "9", something that may not be valid, but that our code could encounter and needs to be able to handle.
+It includes the Cloud9 IDE, a webserver for a live preview of all changes and the full unit testing stack.
 
-After you adjusted the code of the library or the test you can rerun the test with the same RNG state as follows:
+### Unit Tests
 
-```console
-$ istanbul cover _mocha -- test.js --jsverifyRngState 88caf85079d32e416b
-```
+Details on the unit testing frameworks for PHP and JavaScript can be found in the projects [unit testing README](https://github.com/PrivateBin/PrivateBin/blob/master/tst/README.md).
 
-# Creating new config options
+We also provide a [Docker container](https://hub.docker.com/r/privatebin/unit-testing/) including all the tools.
+
+### Creating new configuration options
 
 1. Add your config option to `cfg/conf.sample.php`.
 2. Add the default value for that config option to `lib/Configuration.php` in the `$_defaults` array.
@@ -130,9 +114,9 @@ $ istanbul cover _mocha -- test.js --jsverifyRngState 88caf85079d32e416b
 
 A good example of a change, where an option was added is [this one](https://github.com/PrivateBin/PrivateBin/commit/f54036976a486d3f7c83e52fd37ea357fd4e7a62).
 
-# Data Model
+### Data Model
 
-If you want to create your own data models, you might want to know how the arrays, that you have to store, look like:
+If you want to create your own data models, you might want to know how the arrays, that you have to handle, need to look like:
 
 ```php
 public function create($pasteid, $paste)
@@ -162,9 +146,9 @@ public function createComment($pasteid, $parentid, $commentid, $comment)
 }
 ```
 
-# Composer
+### Composer
 
-If you need to execute composer, because you e.g. want to include or update the dependencies of PrivateBin, please run this command:
+When you want to include or update the PHP dependencies of PrivateBin, please execute composer like this:
 
 ```shell
 composer install --no-dev --optimize-autoloader
@@ -172,11 +156,11 @@ composer install --no-dev --optimize-autoloader
 
 Note that the `.gitignore` will exclude all non-PHP files in the vendor dir when you create a commit.
 
-# Subresource Integrity for Javascript resources
+### Subresource Integrity for Javascript resources
 
-Because we implemented [Subresource Integrity (SRI)](https://www.w3.org/TR/SRI/) the SRI hashes in the templates need to be regenerated after each change of a javascript file. To make this easy, we implemented a mechanism for this into the unit testing bootstrap process. After changing any javascript file, follow this process:
+Because we implemented [Subresource Integrity (SRI)](https://www.w3.org/TR/SRI/), the SRI hashes in the templates need to be regenerated after each change of any JavaScript file. To make this easy, we implemented a mechanism for this into the PHP unit testing bootstrap process. After changing any JavaScript file, update the SRI hashes as follows:
 
-- run the unit tests as described above
-- deploy the updated javascript file(s) _and_ the updated templates on your webserver
+1. Run the PHP unit tests, as described above
+2. Deploy the updated JavaScript file(s) _and_ the updated templates to your webserver
 
-Of course you also manually adjust the hashes in the template files. For more information how to do this [have a look at this article](https://scotthelme.co.uk/subresource-integrity/) or e.g. use [some online generator](https://www.srihash.org/).
+Of course you can also manually adjust the hashes in the template files. For more information how to do this [have a look at this article](https://scotthelme.co.uk/subresource-integrity/) or e.g. use [some online generator](https://www.srihash.org/).
