@@ -1,16 +1,21 @@
 Need a server to paste your texts? Here is a list of URLs to choose from (in not necessarily objective order):
 
+## PrivateBin 1.2
+
+URL | forced HTTPS | file upload | other
+----|:------------:|:-----------:|------
+https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
+https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB
+
 ## PrivateBin 1.1
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://plexle.fi | :ballot_box_with_check: | :white_large_square: |  DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
+https://plexle.fi | :ballot_box_with_check: | :white_large_square: | DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
 https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) | :ballot_box_with_check: | :white_large_square: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io, alternative domain extensions
 https://pasteit.se | :white_large_square: | :white_large_square: | darkstrap theme
 https://paste.itworx-solutions.at/ | :ballot_box_with_check: | :ballot_box_with_check: |
 https://pb.nwsec.de | :ballot_box_with_check: | :white_large_square: | A rated on SSL Labs, A rated on securityheaders.io
-https://privatebin.net | :ballot_box_with_check: | :white_large_square:
-https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check:
 https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://paste.unixcorn.org | :ballot_box_with_check: | :white_large_square: | French / Français
 https://wtf.roflcopter.fr/paste/ | :ballot_box_with_check: | :white_large_square:
