@@ -6,6 +6,7 @@ URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
 https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB
+https://paste.warth-hofer.de | :ballot_box_with_check: | :ballot_box_with_check: |  Uploadlimit 20 MiB, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 
 ## PrivateBin 1.1
 
@@ -21,7 +22,6 @@ https://paste.unixcorn.org | :ballot_box_with_check: | :white_large_square: | Fr
 https://wtf.roflcopter.fr/paste/ | :ballot_box_with_check: | :white_large_square:
 https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload)
 https://paste.imirhil.fr | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
-https://paste.warth-hofer.de | :ballot_box_with_check: | :ballot_box_with_check: |  No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, multilanguage, bootstrap theme with own logo, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://pastebin.aquilenet.fr | :ballot_box_with_check: | :white_large_square: | darkstrap theme
 https://paste.carrade.eu | :ballot_box_with_check: | :ballot_box_with_check: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
