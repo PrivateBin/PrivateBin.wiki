@@ -59,4 +59,4 @@ The validation logic can be found [in the Sjcl.php file](https://github.com/Priv
 * **ct**: cipher text, encoded as base64 string
 
 ## More information
-…can be found on [this wiki page](Encryption format).
+…can be found on [this wiki page](Encryption-format).
