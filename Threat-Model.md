@@ -138,7 +138,7 @@ Threat levels are given from 1 (high) to 4 (low).
 
 S.: Spoofing  
 T.: Tampering  
-R.: Repudiation
+R.: Repudiation  
 I.: Information disclosure  
 D.: Denial of Service  
 E.: Elevation of Privilege  
