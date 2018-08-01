@@ -67,6 +67,14 @@ The parameters in detail:
 
 ## Third-Party maintained Docker images
 
-If you want to add your own PrivateBin image, please feel free to add it to the list. We will occasionally check these if they got updated after releases or PHP security fixes and may remove them if we get the impression they are not maintained any more.
+If you want to add your own PrivateBin image, please feel free to add it to the list. We will occasionally check these if they got updated after releases or PHP security fixes and may remove them if we get the impression they are not maintained any more. It would be nice to have different options to choose from like Apache with mod-php, Debian Slim or CentOS based images.
 
 You can find many more [PrivateBin images in the docker hub](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=privatebin&starCount=0).
+
+### Jeroen Geusebroek's PrivateBin ([jgeusebroek/privatebin](https://hub.docker.com/r/jgeusebroek/privatebin/))
+
+A very small (22 MiB) image, based on Alpine (latest) and Alpine's packaged PHP and nginx versions.
+
+### Hoellen's PrivateBin ([hoellen/privatebin](https://hub.docker.com/r/hoellen/privatebin/))
+
+A still maintained fork of @Wonderfall's popular docker image collection. Based on Alpine (3.8) and it compiles it's own nginx and php-fpm binaries from source.
