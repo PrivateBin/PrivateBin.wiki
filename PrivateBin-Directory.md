@@ -13,8 +13,8 @@ https://paste.warth-hofer.de | :ballot_box_with_check: | :ballot_box_with_check:
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 http://fresclan.free.fr/ | :white_large_square: | :ballot_box_with_check: | 
-http://valence.mikeofp.free.fr/ | :white_large_square: | :ballot_box_with_check: | 
-http://www.eliteclan.free.fr/ | :white_large_square: | :ballot_box_with_check: | 
+http://valence.mikeofp.free.fr/ | :white_large_square: | :white_large_square: | 
+http://www.eliteclan.free.fr/ | :white_large_square: | :white_large_square: | 
 https://plexle.fi | :ballot_box_with_check: | :white_large_square: | DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
 https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) | :ballot_box_with_check: | :white_large_square: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io, alternative domain extensions
 https://pasteit.se | :white_large_square: | :white_large_square: | darkstrap theme
