@@ -1,7 +1,5 @@
 Docker is one of multiple methods to containerize Linux applications. Linux containers combine an application and its dependencies into a package format that can easily be deployed onto native Linux environments or Linux VMs running on MacOS or Windows. Containers are especially valuable in making complex application stacks (like the Linux/Webserver/PHP one that PrivateBin requires) really easy to deploy and maintain.
 
-Docker combines a format for distributing container images, a public image registry to distribute these and the command line tools to download, deploy, run and manage these images on Linux, MacOS and Windows (in the latter two cases it will handle a Linux VM to run the containers in it for you).
-
 ## Official PrivateBin maintained Docker images
 
 ### PrivateBin instance ([privatebin/nginx-fpm-alpine](https://hub.docker.com/r/privatebin/nginx-fpm-alpine/))
