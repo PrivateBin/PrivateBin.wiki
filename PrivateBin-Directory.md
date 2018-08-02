@@ -44,6 +44,8 @@ https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | dark
 https://pastebin.togart.de | :ballot_box_with_check: | :white_large_square: | A+ rated on SSL Labs, A rated on securityheaders.io
 https://privatebin.tk/ | :ballot_box_with_check: | :white_large_square: | No IP Logs
 https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
+https://share.cyberguerrilla.info | :ballot_box_with_check: | :ballot_box_with_check: | modified darkstrap theme
+http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
 
 ## PrivateBin 1.0
 
@@ -56,11 +58,8 @@ https://paste.nikul.in | :ballot_box_with_check: | :white_large_square: | No IP 
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://share.cyberguerrilla.info | :ballot_box_with_check: | :ballot_box_with_check: | modified darkstrap theme
 https://paste.chatq.net | :ballot_box_with_check: | :ballot_box_with_check: | modified bootstrap theme
 https://paste.kwachu.org | :ballot_box_with_check: | :white_large_square:
-http://paste.gehaxelt.in | :white_large_square: | :white_large_square:
-http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
 
 ## ZeroBin 0.19 (latest release of Seb Sauvage)
 
