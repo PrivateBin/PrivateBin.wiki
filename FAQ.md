@@ -6,6 +6,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [If I use PrivateBin and post the link in a forum, in social media, etc. is my content secure?](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)
   * [Which PrivateBin server should I use?](#which-privatebin-server-should-i-use)
   * [The URL is so long. Can't I just use an URL shortener?](#the-url-is-so-long-cant-i-just-use-an-url-shortener)
+  * [How can a delete a paste?](#how-can-a-delete-a-paste)
   * [Why should I use PrivateBin?](#why-should-i-use-privatebin)
     * [As a user...](#as-a-user)
     * [As a server admin...](#as-a-server-admin)
@@ -67,6 +68,14 @@ If you use an URL shortener, we recommend that you set a password and/or use a s
 If these requirements are fulfilled, you may consider to use it. If you additionally selected to destroy the PrivateBin on the first visit (burn after reading) or you did set a strong password on your paste (see [this question](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)), you can be fairly sure that nobody intercepts your message.
 
 For server admins we do actually [provide a way](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#urlshortener) to integrate an URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance and with the same security considerations as the PrivateBin instance itself. Open-source software for this is available, e.g. [YOURLS](https://yourls.org/).
+
+### How can a delete a paste?
+
+If you are a user of PrivateBin: When you create a paste, apart from the link to the new paste, also a delete link is displayed that you can copy and store for later, in case you want to delete the paste again.
+
+Without the delete token, you have to wait until the paste has expired. Visiting the paste after the expiration will guarantee that it is deleted. Otherwise it will get deleted eventually during a purge cycle.
+
+If you are running your own PrivateBin instance: The paste is stored in the data folder and you can find it (for example using the find or locate commands on Linux) easily, as it is named like the paste ID. This is the part or the URL of the paste between the question mark ("?") and the hash ("#"). With a configured a database, its the row with that value in the ID column.
 
 ### Why should I use PrivateBin?
 
