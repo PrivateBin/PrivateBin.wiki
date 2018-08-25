@@ -4,7 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) | :ballot_box_with_check: | :white_large_square: | No IP logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=pwnage.pw), A+ rated on [securityheaders.io](https://securityheaders.com/?q=pwnage.pw&followRedirects=on), alternative domain extensions
+https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) [.cx](https://pwnage.cx) | :ballot_box_with_check: | :white_large_square: | No IP logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=pwnage.pw), A+ rated on [securityheaders.io](https://securityheaders.com/?q=pwnage.pw&followRedirects=on), alternative domain extensions
 https://vim.cx | :ballot_box_with_check: | :ballot_box_with_check: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
 https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB
