@@ -46,6 +46,13 @@ The parameters in detail:
 
 Note: Inside the container, the first thing that will be done is to copy your repository into /tmp/repo. The unit tests are then run in this copy. While this slows things done a bit, it further ensures, that a test script inside your repository can't accidentally delete objects in it.
 
+You can also run just the php and javascript test suites instead of both:
+
+```bash
+docker run --rm --read-only -v ~/PrivateBin:/srv:ro privatebin/unit-testing phpunit
+docker run --rm --read-only -v ~/PrivateBin:/srv:ro privatebin/unit-testing mocha
+```
+
 ### Janitor image with Cloud9 and Theia WebIDE ([janitortechnology/privatebin](https://hub.docker.com/r/janitortechnology/privatebin/))
 
 [Janitor](https://janitor.technology/) offers a range of container images that let you easily start developing in a project. If you already have a Janitor account, you will now find the image in the project and can start it on the website and access the Cloud9 IDE. Check the menu "Run", "Run configurations" for important tasks like updating the checked out git repo, launching the unit tests (phpunit, mocha or all at once) and submit a merge request when done.
