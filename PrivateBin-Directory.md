@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :ballot_box_with_check: | :white_large_square: | 
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :ballot_box_with_check: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
 https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) [.cx](https://pwnage.cx) | :ballot_box_with_check: | :white_large_square: | No IP logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=pwnage.pw), A+ rated on [securityheaders.io](https://securityheaders.com/?q=pwnage.pw&followRedirects=on), alternative domain extensions
 https://vim.cx | :ballot_box_with_check: | :ballot_box_with_check: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
