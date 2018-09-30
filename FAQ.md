@@ -148,11 +148,8 @@ As of the PrivateBin 1.0 release we [cryptographically sign](https://git-scm.com
 Should the signature ever change, please look for a signed message of the current developers, which states that there is a new developer with a new signature or another valid reason, why the keys change.
 Here is the workflow you should use for verifying commits or tags:
 
-1. Download our public keys [from PrivateBin.info](https://privatebin.info/credits.html).
-2. Verify the keys. Here are our fingerprints:  
-    [@elrido](https://github.com/elrido/): `1C2A 890A F113 5CEC 3681 666A 0F5C 940A 6BD8 1F92`  
-    [@rugk](https://github.com/rugk): `ABA9 B8F6 F448 B07F D7EA 4A1A 05D4 0A63 6AFA B34D`  `  
-    [release git signing key](https://privatebin.info/key/release.asc: `…`  
+1. Download our release key [from PrivateBin.info](https://privatebin.info/key/release.asc).
+2. Verify the key. Here is the fingerprint: `28CA 7C96 4938 EA5C 1481  D42A E11B 7950 E9E1 83DB`  
     You can use `gpg --list-public-keys --fingerprint` to view the fingerprints of all public keys or `gpg --with-fingerprint <keyfile.asc>` to print the fingerprint before you actually import the key.
 3. (Optional) Import the keys [and adjust the trust level](https://www.gnupg.org/gph/en/manual/x334.html). You can either sign the keys with your own or manually set the trust level to the highest one.  
     **Note:** If you only update PrivateBin manually and do not automate the setup you can skip this step.
