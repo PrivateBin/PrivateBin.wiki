@@ -148,8 +148,11 @@ As of the PrivateBin 1.0 release we [cryptographically sign](https://git-scm.com
 Should the signature ever change, please look for a signed message of the current developers, which states that there is a new developer with a new signature or another valid reason, why the keys change.
 Here is the workflow you should use for verifying commits or tags:
 
-1. Download our release key [from PrivateBin.info](https://privatebin.info/key/release.asc).
-2. Verify the key. Here is the fingerprint: `28CA 7C96 4938 EA5C 1481  D42A E11B 7950 E9E1 83DB`  
+1. Download our public keys [from PrivateBin.info](https://privatebin.info/credits.html).
+2. Verify the keys. Here are our fingerprints:  
+    [@elrido](https://github.com/elrido/): `1C2A 890A F113 5CEC 3681 666A 0F5C 940A 6BD8 1F92`  
+    [@rugk](https://github.com/rugk): `ABA9 B8F6 F448 B07F D7EA 4A1A 05D4 0A63 6AFA B34D`    
+    [common git signing key](https://privatebin.info/key/release.asc): `28CA 7C96 4938 EA5C 1481  D42A E11B 7950 E9E1 83DB`  
     You can use `gpg --list-public-keys --fingerprint` to view the fingerprints of all public keys or `gpg --with-fingerprint <keyfile.asc>` to print the fingerprint before you actually import the key.
 3. (Optional) Import the keys [and adjust the trust level](https://www.gnupg.org/gph/en/manual/x334.html). You can either sign the keys with your own or manually set the trust level to the highest one.  
     **Note:** If you only update PrivateBin manually and do not automate the setup you can skip this step.
@@ -160,12 +163,13 @@ If you get a message that the signature is untrusted you may have skipped the pr
 * You can verify the stable releases. If you go to the [releases page](https://github.com/PrivateBin/PrivateBin/releases) you can find `.asc` signature files attached for recent PrivateBin releases. 
     You can use them with a GUI tool or the CLI to verify the downloaded ZIP or TAR.GZ archives:
     ```
-    $ gpg2 --verify PrivateBin-1.1.zip.asc
-    gpg: assuming signed data in 'PrivateBin-1.1.zip'
-    gpg: Signature made Wed Jun 21 15:10:34 2017 CEST
-    gpg:                using RSA key 0x05D40A636AFAB34D
-    gpg: Good signature from "rugk git (software signing only) <rugk@posteo.de>" [<trust level here>]
-    Primary key fingerprint: ABA9 B8F6 F448 B07F D7EA  4A1A 05D4 0A63 6AFA B34D
+	$ gpg2 --verify PrivateBin-1.2.1.tar.gz.asc
+	gpg: assuming signed data in 'PrivateBin-1.2.1.tar.gz'
+	gpg: Signature made Sat Aug 11 22:38:29 2018 CEST
+	gpg:                using RSA key 0xE11B7950E9E183DB
+	gpg: Good signature from "PrivateBin release (solely used for signing releases)" [<trust level here>]
+	gpg:                 aka "PrivateBin code-sign (solely used for code signing) <git@privatebin.net>" [<trust level here>]
+	Primary key fingerprint: 28CA 7C96 4938 EA5C 1481  D42A E11B 7950 E9E1 83DB
     ```
 
     Do not forget to verify subsequent releases/release files in the same manner.
@@ -182,6 +186,8 @@ If you get a message that the signature is untrusted you may have skipped the pr
     ````
 * When using the git verification method, you can also easily verify the new changes, when updating PrivateBin by "pulling" the new changes from this repo. It is enough to just run `git pull --verify-signatures`. It will check the signatures automatically and will notify you if a commit is not signed by a trusted PGP key.
     Note that if you skipped step 3 the imported key is not trusted and the command may fail too. In this case you can just do a usual `git pull` and then use the steps explained above to verify the signature.
+
+Currently, we usually sign releases with the "PrivateBin release" key and git commits with individual keys by the developer, who committed them. 
 
 **Note:** The GitHub wiki is currently not signed by anyone.
 
