@@ -1,4 +1,6 @@
-## Data passed in
+## Preparation
+
+### Data passed in
 The following data is what we pass in:
 
     paste_password: UTF-8 string
@@ -6,7 +8,7 @@ The following data is what we pass in:
 
 Note that ECMA script strings are UTF-16 encoded (this includes contents of form fields retrieved via the DOM on a otherwise UTF-8 web page) and need to be converted to UTF-8 first.
 
-## Process data
+### Process data
 If paste_password is an empty string:
 
     paste_passphrase = base64(random(32)) # 32 bytes
@@ -23,29 +25,52 @@ The paste_blob is passed base64 encoded to the AES function.
 
 Because of a bug [in the deflate algorithm used in PrivateBin](https://github.com/PrivateBin/PrivateBin/issues/188#issuecomment-281284360) you can't use a standard-conform deflate algorithm for that in the format version 1.
 
-## Key generation for encryption (PBKDF2)
+### Key derivation (PBKDF2)
+
+Since passwords and keys are usually too short to be usable for encryption, it is common practice to use salted key derivation to turn such low entropy input into the actual key to use during en/decryption.
 
     kdf_salt = random(8) # 8 bytes
-    kdf_iterations = 10000
+    kdf_iterations = 1000
     kdf_keysize = 256 # bits of resulting kdf_key
 
     kdf_key = PBKDF2_HMAC_SHA256(kdf_keysize, kdf_salt, paste_password)
 
-# Encryption
+## Encryption
 
+    cipher_algo = "aes"
+    cipher_mode = "gcm" # was "ccm" before PrivateBin version 1.0
     cipher_iv = random(16) # 128 bit
-    cipher_tag_strength = 128
+    cipher_tag_size = 128
     cipher_associated_data = ""
 
     cipher_text = Cipher(AES(kdf_key), GCM(iv, cipher_associated_data), paste_blob)
 
+## Format version 2 (PrivateBin >= 1.3)
+
+Goals for this versions are:
+- using a standards conforming deflate implementation #193 and offering compression to be turned off #38 (compression: zlib or none)
+- allow paste versioning, by including an encrypted link to another paste #255
+- increase the iterations in the used KDF to at least 10000 #350
+
+## Format version 1 (PrivateBin <= 1.2.1)
+
+The main difference to version 2 is the use of the RawDeflate library that [isn't quite compliant with the deflate standard](https://github.com/PrivateBin/PrivateBin/issues/188#issuecomment-281284360) and with some inputs creates messages that can't be decompressed [even by itself](https://github.com/PrivateBin/PrivateBin/issues/328#issuecomment-400444994).
+
+Before PrivateBin version 1.0 the `cipher_mode` was "ccm", from version 1.0 onwards it is "gcm". Both versions can be read, even by older PrivateBin instances.
+
+This format uses 1000 iterations for key derivation when creating new messages, but it can read messages with a higher iteration count.
+
     cipher_data = {"iv": cipher_iv,
                    "v": 1,
                    "iter": kdf_iterations,
-                   "ks": kdf_keysize,
-                   "ts": cipher_tag_strength,
+                   "ks": kdf_key_size,
+                   "ts": cipher_tag_size,
                    "mode": cipher_mode,
                    "adata": cipher_associated_data,
                    "cipher": cipher_algo,
                    "salt": kdf_salt,
                    "ct": cipher_text}
+
+## Legacy Format (ZeroBin)
+
+This is nearly identical to format version 1, but uses Base64.js version 1.7 which produces non-standard base64 encoding due to a faulty implementation. Pastes encoded in this format can't be read without [enabling the legacy mode in PrivateBin](Configuration#zerobincompatibility).
