@@ -15,6 +15,13 @@ paste_data_json = {
         "https://example.com/"
     ]
 }
+paste_meta: UTF-8 string containing a JSON structure with the meta data of the paste
+paste_meta_json = {
+    "expiredate": [unix timestamp of the expiration time],
+    "format": "plantext" or "syntaxhighlighting" or "markdown",
+    "burnafterreading": true or false,
+    "opendiscussion": true or false
+}
 ```
 The children may contain external URLs (privatebin pastes or other websites) or just paste IDs followed by the key. Both don't include a password, so users have the option of linking to a new paste without giving access, if they change the password during the clone.
 
@@ -51,9 +58,8 @@ Since passwords and keys are usually too short to be usable for encryption, it i
     cipher_mode = "gcm" # was "ccm" before PrivateBin version 1.0
     cipher_iv = random(16) # 128 bit
     cipher_tag_size = 128
-    cipher_associated_data = ""
 
-    cipher_text = base64(cipher(AES(kdf_key), GCM(iv, cipher_associated_data), paste_blob))
+    cipher_text = cipher(AES(kdf_key), GCM(iv, paste_meta), paste_blob)
 
 ## Format version 2 (PrivateBin >= 1.3)
 
@@ -61,39 +67,40 @@ The main changes in this over version 1 are:
 - the use of a standards conforming deflate implementation #193 and offering compression to be turned off #38.
 - allow paste versioning, by including an encrypted link to another paste #255
 - increase the iterations in the used KDF to at least 10000 #350
+- proper use of [adata for authenticating](http://web.cs.ucdavis.edu/~rogaway/papers/ad.pdf) the meta data. Clients can be sure the server didn't change the static parts created with the paste. The dynamic parts of the meta data is stored separately.
 
 Paste format:
 ```
 {
-    "data": {
-       "iv": cipher_iv,
-       "v": 2,
-       "iter": kdf_iterations,
-       "ks": kdf_key_size,
-       "ts": cipher_tag_size,
-       "mode": cipher_mode,
-       "adata": base64(cipher_associated_data),
-       "cipher": cipher_algo,
-       "compression": "none" or "zlib",
-       "salt": base64(kdf_salt),
-       "ct": cipher_text
-    },
+    "v": 2,
+    "iv": cipher_iv,
+    "iter": kdf_iterations,
+    "ks": kdf_key_size,
+    "ts": cipher_tag_size,
+    "mode": cipher_mode,
+    "adata": paste_meta,
+    "cipher": cipher_algo,
+    "compression": "none" or "zlib",
+    "salt": base64(kdf_salt),
+    "ct": base64(cipher_text),
     "meta": {
-        "postdate": unix_timestamp_created,
-        "expiredate": unix_timestamp_expired,
-        "format": "plantext" or ,
-        "burnafterreading": true or false,
-        "opendiscussion": true or false
+        "postdate": unix_timestamp_created, # generated server side, only returned for comments
+        "remaining_time": [seconds] # generated server side, only returned for pastes
     }
 }
 ```
 
-The meta data isn't encrypted for the following reasons:
-- "postdate": Needed for comments as these need to be sorted by date on the server side to allow for (future) pagination. Could be useful for sorting of pastes if we ever offer an administration interface. Not really a secret, as the server knows this anyway.
-- "expiredate": Required server side to handle expiration of pastes. When responding the server calculates the remaining time based on this.
-- "formatter": Required by the server to check if it supports it's display (configurable option).
-- "burnafterreading": Required to allow for deletion without deletetoken / alternative delete behaviour after first access.
-- "opendiscussion": Required server side to know if comments are accepted for a given paste or not. When responding it is used to avoid searching for non-existing comments when they are disabled in the paste => faster response.
+The paste is JSON encoded and as such the order of properties doesn't matter. The order of list elements in arrays (i.e. the children or comments) is important and needs to be preserved.
+
+The "meta" block is appended by the server. When creating a paste it is not present (ignored by the server if present).
+
+The meta data in "adata" and "meta" isn't encrypted for the following reasons:
+- `postdate` - Needed for comments as these need to be sorted by date on the server side to allow for (future) pagination. Could be useful for sorting of pastes if we ever offer an administration interface. Not really a secret, as the server knows this anyway.
+- `expiredate` - Required server side to handle expiration of pastes. When responding the server calculates the `remaining time` based on this.
+- `remaining_time` - Calculated by the server based on the `expiredate` to check if the paste has expired and needs to be deleted. Since the server has it anyway, it is returned to the client so it doesn't need to do the same calculation, reducing the risk of incorrect display if the clients clock isn't set correctly.
+- `formatter` - Required by the server to check if it supports it's display (configurable option).
+- `burnafterreading` - Required to allow for deletion without deletetoken / alternative delete behaviour after first access.
+- `opendiscussion` - Required server side to know if comments are accepted for a given paste or not. When responding it is used to avoid searching for non-existing comments when they are disabled in the paste.
 
 ## Format version 1 (PrivateBin <= 1.2.1)
 
@@ -110,6 +117,8 @@ If a paste_password has been specified:
 The paste_data is purely the paste contents, not a JSON structure:
 
     paste_data: UTF-8 text
+
+The meta data is not authenticated as part of the adata property and instead part of the general meta data.
 
 Before PrivateBin version 1.0 the `cipher_mode` was "ccm", from version 1.0 onwards it is "gcm". Both versions can be read, even by older PrivateBin instances.
 
