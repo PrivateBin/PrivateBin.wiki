@@ -4,6 +4,17 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://wtf.roflcopter.fr/paste/ | :ballot_box_with_check: | :white_large_square:
+https://paste.imirhil.fr | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
+https://paste.wiidatabase.de | :ballot_box_with_check: | :white_large_square: | German / Deutsch, modified darkstrap theme
+https://paste.nolsen.xyz | :ballot_box_with_check: | :white_large_square: | No IP Logs, Available Tor Hidden Service
+https://paste.mondedie.fr | :ballot_box_with_check: | :white_large_square: | French / Français, modified bootstrap theme
+https://paste.dd.zom.bi | :ballot_box_with_check: | :white_large_square: | darkstrap theme
+https://www.systemli.org/paste/ | :ballot_box_with_check: | :white_large_square:
+https://paste.tecff.de | :ballot_box_with_check: | :white_large_square:
+https://bin.acquia.com | :ballot_box_with_check: | :white_large_square:
+https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
+https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://paste.tech-port.de | :ballot_box_with_check: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :ballot_box_with_check: | :white_large_square: | 
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :ballot_box_with_check: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
@@ -24,28 +35,14 @@ http://fresclan.free.fr/ | :white_large_square: | :ballot_box_with_check: |
 http://valence.mikeofp.free.fr/ | :white_large_square: | :white_large_square: | 
 http://www.eliteclan.free.fr/ | :white_large_square: | :white_large_square: | 
 https://plexle.fi | :ballot_box_with_check: | :white_large_square: | DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
-https://pasteit.se | :white_large_square: | :white_large_square: | darkstrap theme
 https://paste.itworx-solutions.at/ | :ballot_box_with_check: | :ballot_box_with_check: |
-https://pb.nwsec.de | :ballot_box_with_check: | :white_large_square: | A rated on SSL Labs, A rated on securityheaders.io
 https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
-https://paste.unixcorn.org | :ballot_box_with_check: | :white_large_square: | French / Français
-https://wtf.roflcopter.fr/paste/ | :ballot_box_with_check: | :white_large_square:
 https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload)
-https://paste.imirhil.fr | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
 https://pastebin.aquilenet.fr | :ballot_box_with_check: | :white_large_square: | darkstrap theme
 https://paste.carrade.eu | :ballot_box_with_check: | :ballot_box_with_check: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
-https://paste.wiidatabase.de | :ballot_box_with_check: | :white_large_square: | German / Deutsch, modified darkstrap theme
 https://nopaste.xyz | :ballot_box_with_check: | :white_large_square: | uses Cloudflare
 https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 https://webapps.leutek.de/PrivateBin/ | :ballot_box_with_check: | :ballot_box_with_check:
-https://paste.nolsen.xyz | :ballot_box_with_check: | :white_large_square: | No IP Logs, Available Tor Hidden Service
-https://paste.mondedie.fr | :ballot_box_with_check: | :white_large_square: | French / Français, modified bootstrap theme
-https://paste.dd.zom.bi | :ballot_box_with_check: | :white_large_square: | darkstrap theme
-https://www.systemli.org/paste/ | :ballot_box_with_check: | :white_large_square:
-https://paste.tecff.de | :ballot_box_with_check: | :white_large_square:
-https://bin.acquia.com | :ballot_box_with_check: | :white_large_square:
-https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
-https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://share.cyberguerrilla.info | :ballot_box_with_check: | :ballot_box_with_check: | modified darkstrap theme
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
 
