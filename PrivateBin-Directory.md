@@ -4,6 +4,11 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
+https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
+https://vim.cx | :ballot_box_with_check: | :ballot_box_with_check: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
+https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB
+https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, multilanguage, at least A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://wtf.roflcopter.fr/paste/ | :ballot_box_with_check: | :white_large_square:
 https://paste.imirhil.fr | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
 https://paste.wiidatabase.de | :ballot_box_with_check: | :white_large_square: | German / Deutsch, modified darkstrap theme
@@ -13,37 +18,32 @@ https://paste.dd.zom.bi | :ballot_box_with_check: | :white_large_square: | darks
 https://www.systemli.org/paste/ | :ballot_box_with_check: | :white_large_square:
 https://paste.tecff.de | :ballot_box_with_check: | :white_large_square:
 https://bin.acquia.com | :ballot_box_with_check: | :white_large_square:
-https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
-https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://paste.tech-port.de | :ballot_box_with_check: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :ballot_box_with_check: | :white_large_square: | 
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :ballot_box_with_check: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
 https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) [.cx](https://pwnage.cx) | :ballot_box_with_check: | :white_large_square: | No IP logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=pwnage.pw), A+ rated on [securityheaders.io](https://securityheaders.com/?q=pwnage.pw&followRedirects=on), alternative domain extensions
-https://vim.cx | :ballot_box_with_check: | :ballot_box_with_check: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
-https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB
 https://paste.warth-hofer.de | :ballot_box_with_check: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
-https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, multilanguage, at least A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
 
 ## PrivateBin 1.1
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://www.zerobin.net | :ballot_box_with_check: | :white_large_square: | classic ZeroBin theme
-http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
-http://fresclan.free.fr/ | :white_large_square: | :ballot_box_with_check: | 
-http://valence.mikeofp.free.fr/ | :white_large_square: | :white_large_square: | 
-http://www.eliteclan.free.fr/ | :white_large_square: | :white_large_square: | 
-https://plexle.fi | :ballot_box_with_check: | :white_large_square: | DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
 https://paste.itworx-solutions.at/ | :ballot_box_with_check: | :ballot_box_with_check: |
 https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
-https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload)
-https://pastebin.aquilenet.fr | :ballot_box_with_check: | :white_large_square: | darkstrap theme
 https://paste.carrade.eu | :ballot_box_with_check: | :ballot_box_with_check: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
-https://nopaste.xyz | :ballot_box_with_check: | :white_large_square: | uses Cloudflare
-https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 https://webapps.leutek.de/PrivateBin/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://share.cyberguerrilla.info | :ballot_box_with_check: | :ballot_box_with_check: | modified darkstrap theme
+https://www.zerobin.net | :ballot_box_with_check: | :white_large_square: | classic ZeroBin theme
+https://plexle.fi | :ballot_box_with_check: | :white_large_square: | DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
+https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload)
+https://pastebin.aquilenet.fr | :ballot_box_with_check: | :white_large_square: | darkstrap theme
+https://nopaste.xyz | :ballot_box_with_check: | :white_large_square: | uses Cloudflare
+http://fresclan.free.fr/ | :white_large_square: | :ballot_box_with_check: | 
+http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
+http://valence.mikeofp.free.fr/ | :white_large_square: | :white_large_square: | 
+http://www.eliteclan.free.fr/ | :white_large_square: | :white_large_square: | 
+https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
 
 ## PrivateBin 1.0
@@ -88,4 +88,4 @@ http://0bin.net | Python rewrite | :white_large_square: | custom theme, file upl
 https://paste.scurvynet.com | 0.19 fork | :ballot_box_with_check: | bootstrap theme, file upload
 https://n.wzm.me | 0.19 fork | :ballot_box_with_check: | self-signed cert, custom theme
 
-Want to add your site here? Edit this wiki page or send a message to elrido@gmx.net.
+Want to add your instance to this list? Just edit this wiki page and add your site on top or send a message to elrido@gmx.net.
