@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://paste.tech-port.de | :ballot_box_with_check: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :ballot_box_with_check: | :white_large_square: | 
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :ballot_box_with_check: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
 https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) [.cx](https://pwnage.cx) | :ballot_box_with_check: | :white_large_square: | No IP logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=pwnage.pw), A+ rated on [securityheaders.io](https://securityheaders.com/?q=pwnage.pw&followRedirects=on), alternative domain extensions
@@ -17,6 +18,8 @@ https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Offici
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://www.zerobin.net | :ballot_box_with_check: | :white_large_square: | classic ZeroBin theme
+http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
 http://fresclan.free.fr/ | :white_large_square: | :ballot_box_with_check: | 
 http://valence.mikeofp.free.fr/ | :white_large_square: | :white_large_square: | 
 http://www.eliteclan.free.fr/ | :white_large_square: | :white_large_square: | 
@@ -54,7 +57,6 @@ http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://paste.tech-port.de | :ballot_box_with_check: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://paste.nikul.in | :ballot_box_with_check: | :white_large_square: | No IP Logs, modified darkstrap theme
 
 ## ZeroBin 0.22
@@ -71,13 +73,11 @@ URL | Version | forced HTTPS | other
 http://sebsauvage.net/paste/ | 0.19.2 | :white_large_square:
 https://paste.unit193.net | 0.19 | :ballot_box_with_check:
 https://paste.priva.si | 0.19 | :ballot_box_with_check:
-https://www.zerobin.net | 0.19 | :ballot_box_with_check:
 http://anadrark.com/zerobin/ | 0.19 | :white_large_square:
 http://paste.linuxundich.de | 0.19 | :white_large_square:
 http://danesjenovdan.si/djnbin/ | 0.19 | :white_large_square: | Slovene / Slovenščina
 http://zerobin.hbcom.info | 0.19 | :white_large_square:
 http://paste.piratux.com | 0.19 | :white_large_square:
-http://zerobin.thican.net | 0.19 | :white_large_square:
 http://zerobin.zertrin.org | 0.19 | :white_large_square:
 http://www.karinafolkmusic.altervista.org/zerobin/ | 0.19.5 | :white_large_square: | uses Altervista Toolbar
 
