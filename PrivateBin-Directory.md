@@ -35,11 +35,9 @@ https://paste.imirhil.fr | :ballot_box_with_check: | :white_large_square: | No I
 https://pastebin.aquilenet.fr | :ballot_box_with_check: | :white_large_square: | darkstrap theme
 https://paste.carrade.eu | :ballot_box_with_check: | :ballot_box_with_check: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
 https://paste.wiidatabase.de | :ballot_box_with_check: | :white_large_square: | German / Deutsch, modified darkstrap theme
-https://paste.debian-fr.xyz | :ballot_box_with_check: | :white_large_square: | modified darkstrap theme, uses Piwik
 https://nopaste.xyz | :ballot_box_with_check: | :white_large_square: | uses Cloudflare
 https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 https://webapps.leutek.de/PrivateBin/ | :ballot_box_with_check: | :ballot_box_with_check:
-https://p.0x0f.su | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs
 https://paste.nolsen.xyz | :ballot_box_with_check: | :white_large_square: | No IP Logs, Available Tor Hidden Service
 https://paste.mondedie.fr | :ballot_box_with_check: | :white_large_square: | French / Français, modified bootstrap theme
 https://paste.dd.zom.bi | :ballot_box_with_check: | :white_large_square: | darkstrap theme
@@ -47,8 +45,6 @@ https://www.systemli.org/paste/ | :ballot_box_with_check: | :white_large_square:
 https://paste.tecff.de | :ballot_box_with_check: | :white_large_square:
 https://bin.acquia.com | :ballot_box_with_check: | :white_large_square:
 https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
-https://pastebin.togart.de | :ballot_box_with_check: | :white_large_square: | A+ rated on SSL Labs, A rated on securityheaders.io
-https://privatebin.tk/ | :ballot_box_with_check: | :white_large_square: | No IP Logs
 https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://share.cyberguerrilla.info | :ballot_box_with_check: | :ballot_box_with_check: | modified darkstrap theme
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
