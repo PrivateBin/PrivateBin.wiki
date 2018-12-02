@@ -45,6 +45,7 @@ http://valence.mikeofp.free.fr/ | :white_large_square: | :white_large_square: |
 http://www.eliteclan.free.fr/ | :white_large_square: | :white_large_square: | 
 https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
+https://paste.chapril.org | :white_large_square: | :white_large_square:
 
 ## PrivateBin 1.0
 
