@@ -25,7 +25,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [How to make PrivateBin work when using Cloudflare for DDoS protection?](#user-content-how-to-make-privatebin-work-when-using-cloudflare-for-ddos-protection)
   * [How to make PrivateBin work when I have changed some JavaScript files?](#user-content-how-to-make-privatebin-work-when-i-have-changed-some-javascript-files)
   * [What are the recommended file and folder permissions for Privatebin?](#what-are-the-recommended-file-and-folder-permissions-for-privatebin)
-  * [How can I link to a 'real' RAW/read-only mode that strips create paste buttons etc.?](#how-can-i-link-to-a-real-raw-read-only-mode-that-strips-create-paste-buttons-etc)
+  * [How can I link to a 'real' RAW/read-only mode that strips create paste buttons etc.?](#how-can-i-link-to-a-real-rawread-only-mode-that-strips-create-paste-buttons-etc)
 
 ## General
 
@@ -308,5 +308,5 @@ PrivateBin does, however, offer a way to use different [Templates](Templates) fo
 * **Method 1:** In your PB instance, create a new template based on either the bootstrap or the page one, then strip it down as to only show the paste but no menu bar, logos, etc. – either strip out the HTML or introduce CSS to hide the elements that bother you. You can then use the [CLI client](https://github.com/PrivateBin/PrivateBin-Cli) to create paste on your instance and share the links it creates.
 * **Method 2:** Create a second PB instance on a different URL, by symlinking all folders of the first, except the cfg directory. You can also just copy the folders, but the data folder needs to be shared between the two instances. One instance you set up with the stripped down template as described in 1., the other may be protected with basic authentication (or just an obscure URL) and can be used to create the pastes. The created URLs then are just changed to point to the instance with the stripped down template and will work, if the data folders are shared.
 
-
+Note that even if the paste creation mode is not visible, it can still be triggered via manually crafted POST requests in both of these cases. Thus, **these modes do not prevent users from creating pastes**! To prevent this, you [need to setup your webserver to stop these requests](https://github.com/PrivateBin/PrivateBin/issues/136#issuecomment-261516434) or e.g. require authentication.
 
