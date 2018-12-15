@@ -25,6 +25,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [How to make PrivateBin work when using Cloudflare for DDoS protection?](#user-content-how-to-make-privatebin-work-when-using-cloudflare-for-ddos-protection)
   * [How to make PrivateBin work when I have changed some JavaScript files?](#user-content-how-to-make-privatebin-work-when-i-have-changed-some-javascript-files)
   * [What are the recommended file and folder permissions for Privatebin?](#what-are-the-recommended-file-and-folder-permissions-for-privatebin)
+  * [How can I link to a 'real' RAW/read-only mode that strips create paste buttons etc.?](#how-can-i-link-to-a-real-raw-read-only-mode-that-strips-create-paste-buttons-etc)
 
 ## General
 
@@ -256,8 +257,6 @@ When changing the JS files (or adding new ones) you need to [regenerate the SRI 
 
 If you didn't change the JS files intentionally, there might be someone/something interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
 
-
-
 ### What are the recommended file and folder permissions for Privatebin?
 
 Depending on your setup, the PHP process may run under a different user then the web server. Here are a few common setup scenarios:
@@ -296,3 +295,18 @@ echo "chown"
 chown -R ${rootuser}:${htgroup} "${pbpath}/"
 chown -R ${pbuser}:${rootuser} "${pbdata}/"
 ```
+
+### How can I link to a 'real' RAW/read-only mode that strips create paste buttons etc.?
+
+You seem to want a view-only/read-only mode that does not show "Create paste" buttons and others.
+PrivateBin does not offer such a mode built-in due to security reasons. Many of these [have been explained here](https://github.com/PrivateBin/PrivateBin/issues/386#issuecomment-446332183), but in short, keep in mind that:
+* This may enable phishing, e.g. an attacker could fake a login page.
+* There may be other security issues that are not obvious at the first sight.
+
+PrivateBin does, however, offer a way to use different [Templates](Templates) for it's design. You can just copy one and and adjust it to your needs. In detail you can e.g. do it like this:
+
+* **Method 1:** In your PB instance, create a new template based on either the bootstrap or the page one, then strip it down as to only show the paste but no menu bar, logos, etc. – either strip out the HTML or introduce CSS to hide the elements that bother you. You can then use the [CLI client](https://github.com/PrivateBin/PrivateBin-Cli) to create paste on your instance and share the links it creates.
+* **Method 2:** Create a second PB instance on a different URL, by symlinking all folders of the first, except the cfg directory. You can also just copy the folders, but the data folder needs to be shared between the two instances. One instance you set up with the stripped down template as described in 1., the other may be protected with basic authentication (or just an obscure URL) and can be used to create the pastes. The created URLs then are just changed to point to the instance with the stripped down template and will work, if the data folders are shared.
+
+
+
