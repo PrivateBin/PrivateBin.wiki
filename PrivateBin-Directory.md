@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://paste.itworx-solutions.at/ | :ballot_box_with_check: | :ballot_box_with_check: |
 https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
 https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://vim.cx | :ballot_box_with_check: | :ballot_box_with_check: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
@@ -29,7 +30,6 @@ https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Offici
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://paste.itworx-solutions.at/ | :ballot_box_with_check: | :ballot_box_with_check: |
 https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://paste.carrade.eu | :ballot_box_with_check: | :ballot_box_with_check: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
 https://webapps.leutek.de/PrivateBin/ | :ballot_box_with_check: | :ballot_box_with_check:
