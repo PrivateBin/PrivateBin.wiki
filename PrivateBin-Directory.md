@@ -24,6 +24,7 @@ https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :ballo
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :ballot_box_with_check: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
 https://pwnage.pw [.cc](https://pwnage.cc) [.ws](https://pwnage.ws) [.xyz](https://pwnage.xyz) [.wtf](https://pwnage.wtf) [.cx](https://pwnage.cx) | :ballot_box_with_check: | :white_large_square: | No IP logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=pwnage.pw), A+ rated on [securityheaders.io](https://securityheaders.com/?q=pwnage.pw&followRedirects=on), alternative domain extensions
 https://paste.warth-hofer.de | :ballot_box_with_check: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
+https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on)
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
 
 ## PrivateBin 1.1
@@ -36,7 +37,6 @@ https://webapps.leutek.de/PrivateBin/ | :ballot_box_with_check: | :ballot_box_wi
 https://share.cyberguerrilla.info | :ballot_box_with_check: | :ballot_box_with_check: | modified darkstrap theme
 https://www.zerobin.net | :ballot_box_with_check: | :white_large_square: | classic ZeroBin theme
 https://plexle.fi | :ballot_box_with_check: | :white_large_square: | DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
-https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload)
 https://pastebin.aquilenet.fr | :ballot_box_with_check: | :white_large_square: | darkstrap theme
 https://nopaste.xyz | :ballot_box_with_check: | :white_large_square: | uses Cloudflare
 http://fresclan.free.fr/ | :white_large_square: | :ballot_box_with_check: | 
