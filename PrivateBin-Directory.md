@@ -7,6 +7,7 @@ URL | forced HTTPS | file upload | other
 https://paste.itworx-solutions.at/ | :ballot_box_with_check: | :ballot_box_with_check: | Version 1.2.1
 https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
 https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
+https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://vim.cx | :ballot_box_with_check: | :ballot_box_with_check: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
 https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB
 https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, multilanguage, at least A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
@@ -30,7 +31,6 @@ https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Offici
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://paste.carrade.eu | :ballot_box_with_check: | :ballot_box_with_check: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
 https://webapps.leutek.de/PrivateBin/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://share.cyberguerrilla.info | :ballot_box_with_check: | :ballot_box_with_check: | modified darkstrap theme
