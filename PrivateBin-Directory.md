@@ -11,7 +11,7 @@ https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
 https://vim.cx | :ballot_box_with_check: | :ballot_box_with_check: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
 https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB
-https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, multilanguage, at least A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
+https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, multilanguage, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://pb.nwsec.de | :ballot_box_with_check: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
 https://wtf.roflcopter.fr/paste/ | :ballot_box_with_check: | :white_large_square:
 https://paste.imirhil.fr | :ballot_box_with_check: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
