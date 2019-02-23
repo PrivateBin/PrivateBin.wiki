@@ -6,7 +6,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [If I use PrivateBin and post the link in a forum, in social media, etc. is my content secure?](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)
   * [Which PrivateBin server should I use?](#which-privatebin-server-should-i-use)
   * [The URL is so long. Can't I just use an URL shortener?](#the-url-is-so-long-cant-i-just-use-an-url-shortener)
-  * [How can a delete a paste?](#how-can-a-delete-a-paste)
+  * [How can I delete a paste?](#how-can-i-delete-a-paste)
   * [Why should I use PrivateBin?](#why-should-i-use-privatebin)
     * [As a user...](#as-a-user)
     * [As a server admin...](#as-a-server-admin)
@@ -70,7 +70,7 @@ If these requirements are fulfilled, you may consider to use it. If you addition
 
 For server admins we do actually [provide a way](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#urlshortener) to integrate an URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance and with the same security considerations as the PrivateBin instance itself. Open-source software for this is available, e.g. [YOURLS](https://yourls.org/).
 
-### How can a delete a paste?
+### How can I delete a paste?
 
 If you are a user of PrivateBin: When you create a paste, apart from the link to the new paste, also a delete link is displayed that you can copy and store for later, in case you want to delete the paste again.
 
