@@ -18,7 +18,7 @@ paste_data_json = {
 paste_meta: UTF-8 string containing a JSON structure with the meta data of the paste
 paste_meta_json = {
     "expiredate": [unix timestamp of the expiration time],
-    "format": "plantext" or "syntaxhighlighting" or "markdown",
+    "format": "plaintext" or "syntaxhighlighting" or "markdown",
     "burnafterreading": true or false,
     "opendiscussion": true or false
 }
