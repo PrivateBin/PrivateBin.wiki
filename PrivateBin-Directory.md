@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+http://bin.moritz-fromm.de | :ballot_box_with_check: | :ballot_box_with_check: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://bin.privacytools.io | :ballot_box_with_check: | :white_large_square: | Version 1.2.1
 https://paste.dismail.de | :ballot_box_with_check: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A+ on securityheaders.io
 https://paste.x3n0s.xyz | :ballot_box_with_check: | :ballot_box_with_check: | Version 1.2.1, No Logs, 5MB File Uploads, A+ SSL & Headers
