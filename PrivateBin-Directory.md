@@ -32,6 +32,7 @@ https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :ballot_box_with_c
 https://paste.warth-hofer.de | :ballot_box_with_check: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on)
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
+https://verybin.com | :ballot_box_with_check: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
 
 ## PrivateBin 1.1
 
