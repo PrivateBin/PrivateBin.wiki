@@ -33,7 +33,7 @@ https://paste.warth-hofer.de | :ballot_box_with_check: | :white_large_square: | 
 https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on)
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
 https://verybin.com | :ballot_box_with_check: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
-https://paste.itefix.net | :ballot_box_with_check: | :white_large_square: | A+ on SSL Labs and securityheaders.io, max 1 week
+https://paste.itefix.net | :ballot_box_with_check: | :white_large_square: | No logging, A+ on SSL Labs and securityheaders.io, max 1 week
 
 ## PrivateBin 1.1
 
