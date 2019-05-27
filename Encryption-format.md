@@ -9,23 +9,44 @@ paste_data: UTF-8 string containing a JSON structure with the different componen
 paste_data_json = {
     "paste": "text content of the paste",
     "attachment": "[base64 of binary contents of the attachment file]",
-    "attachmentname": "filename.ext",
+    "attachment_name": "filename.ext",
     "children": [
         "paste_id#key",
         "https://example.com/"
     ]
 }
 paste_meta: UTF-8 string containing a JSON structure with the meta data of the paste
-paste_meta_json = {
-    "expiredate": [unix timestamp of the expiration time],
-    "format": "plaintext" or "syntaxhighlighting" or "markdown",
-    "burnafterreading": true or false,
-    "opendiscussion": true or false
-}
+paste_meta_json = [
+    [
+        base64(cipher_iv),
+        base64(kdf_salt),
+        kdf_iterations,
+        kdf_keysize,
+        cipher_tag_size,
+        cipher_algo,
+        cipher_mode,
+        compression type - "zlib" or "none" (the rawdeflate library used before PrivateBin version 1.3 is not quite zlib compatible)
+    ],
+    format of the paste - "plaintext" or "syntaxhighlighting" or "markdown",
+    burn-after-reading flag - 1 or 0,
+    open-discussion flag - 1 or 0
+]
+
+# comments have a simpler meta format:
+comment_meta_json = [
+    base64(cipher_iv),
+    base64(kdf_salt),
+    kdf_iterations,
+    kdf_keysize,
+    cipher_tag_size,
+    cipher_algo,
+    cipher_mode,
+    compression type - "zlib" or "none"
+]
 ```
 The children may contain external URLs (privatebin pastes or other websites) or just paste IDs followed by the key. Both don't include a password, so users have the option of linking to a new paste without giving access, if they change the password during the clone.
 
-Note that ECMA script strings are UTF-16 encoded (this includes contents of form fields retrieved via the DOM on a otherwise UTF-8 web page) and need to be converted to UTF-8 first.
+Note that ECMA script strings are UTF-16 encoded (this includes contents of form fields retrieved via the DOM on a otherwise UTF-8 encoded web page) and need to be converted to UTF-8 first.
 
 ### Process data
 If paste_password is an empty string:
@@ -47,7 +68,7 @@ Because of a bug [in the deflate algorithm used in PrivateBin](https://github.co
 Since passwords and keys are usually too short to be usable for encryption, it is common practice to use salted key derivation to turn such low entropy input into the actual key to use during en/decryption.
 
     kdf_salt = random(8) # 8 bytes
-    kdf_iterations = 10000
+    kdf_iterations = 100000 # was 10000 before PrivateBin version 1.3
     kdf_keysize = 256 # bits of resulting kdf_key
 
     kdf_key = PBKDF2_HMAC_SHA256(kdf_keysize, kdf_salt, paste_password)
@@ -73,33 +94,27 @@ Paste format:
 ```
 {
     "v": 2,
-    "iv": cipher_iv,
-    "iter": kdf_iterations,
-    "ks": kdf_key_size,
-    "ts": cipher_tag_size,
-    "mode": cipher_mode,
     "adata": paste_meta,
-    "cipher": cipher_algo,
-    "compression": "none" or "zlib",
-    "salt": base64(kdf_salt),
     "ct": base64(cipher_text),
     "meta": {
-        "postdate": unix_timestamp_created, # generated server side, only returned for comments
-        "remaining_time": [seconds] # generated server side, only returned for pastes
+        "expire": "5min" # generated client side on paste creation, not returned by server
+        "created": unix_timestamp_created, # generated server side, only returned for comments but not pastes
+        "time_to_live": [seconds], # generated server side based on creation minus expiration timestamps, only returned for pastes
+        "icon": [data URL] # generated on the server for every comment, returned only for comments
     }
 }
 ```
 
 The paste is JSON encoded and as such the order of properties doesn't matter. The order of list elements in arrays (i.e. the children or comments) is important and needs to be preserved.
 
-The "meta" block is appended by the server. When creating a paste it is not present (ignored by the server if present).
+The "meta" block is mostly filled in by the server on requests. When creating a paste it is not present for comments and or contains only the "expire" value for pastes. If missing a paste will be created with the servers configured default expiration setting. The server validates the format and will reject storing invalid formats if detected.
 
 The meta data in "adata" and "meta" isn't encrypted for the following reasons:
-- `postdate` - Needed for comments as these need to be sorted by date on the server side to allow for (future) pagination. Could be useful for sorting of pastes if we ever offer an administration interface. Not really a secret, as the server knows this anyway.
-- `expiredate` - Required server side to handle expiration of pastes. When responding the server calculates the `remaining time` based on this.
-- `remaining_time` - Calculated by the server based on the `expiredate` to check if the paste has expired and needs to be deleted. Since the server has it anyway, it is returned to the client so it doesn't need to do the same calculation, reducing the risk of incorrect display if the clients clock isn't set correctly.
+- `created` - Needed for comments as these need to be sorted by date on the server side to allow for (TBD) pagination. Could be useful for sorting of pastes if we ever offer an administration interface. Not really a secret, as the server knows this anyway.
+- `expire` - Required server side to handle expiration of pastes. When responding the server calculates the `time_to_live` based on this.
+- `time_to_live` - Calculated by the server based on the `expire` and `created` to check if the paste has expired and needs to be deleted. Since the server has it anyway, it is returned to the client so it doesn't need to do the same calculation, reducing the risk of incorrect display if the clients clock isn't set correctly.
 - `formatter` - Required by the server to check if it supports it's display (configurable option).
-- `burnafterreading` - Required to allow for deletion without deletetoken / alternative delete behaviour after first access.
+- `burnafterreading` - Required to allow for deletion after first access.
 - `opendiscussion` - Required server side to know if comments are accepted for a given paste or not. When responding it is used to avoid searching for non-existing comments when they are disabled in the paste.
 
 ## Format version 1 (PrivateBin <= 1.2.1)
