@@ -12,7 +12,7 @@ If you designed an awesome template, please consider sharing it with the project
 
 ## Configuring templates
 
-To enable the use of a template, configure its name (without the `.php` ending) in the [template property](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#template) in the configuration file at `cfg/conf.ini`.
+To enable the use of a template, configure its name (without the `.php` ending) in the [template property](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#template) in the configuration file at `cfg/conf.php`.
 
 ## Templates included in PrivateBin
 
