@@ -34,6 +34,7 @@ https://paste.biocrafting.net | :ballot_box_with_check: | :white_large_square: |
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
 https://verybin.com | :ballot_box_with_check: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
 https://paste.itefix.net | :ballot_box_with_check: | :white_large_square: | A+ on SSL Labs and securityheaders.io, max 1 month
+https://bin.infini.fr | :ballot_box_with_check: | :white_large_square: | Version 1.2.1
 
 ## PrivateBin 1.1
 
