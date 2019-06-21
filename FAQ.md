@@ -14,6 +14,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [But JavaScript encryption is not secure!](#but-javascript-encryption-is-not-secure)
   * [Can I upload/download the pastes with curl/wget/…?](#can-i-uploaddownload-the-pastes-with-curlwget)
   * [Why does not it load embedded images?](#why-does-not-it-load-embedded-images)
+  * [Why does it show me an error about an insecure connections?](#why-does-it-show-me-an-error-about-an-insecure-connection)
 * [Technical](#technical)
   * [What parts are or aren't encrypted in a paste?](#what-parts-are-or-arent-encrypted-in-a-paste)
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
@@ -119,6 +120,22 @@ You could, however, imitate this encryption process in your own tool/application
 The reason is PrivateBin uses a [Content Security Policy](https://content-security-policy.com/), which – by default – disallows the loading of images embedded in a HTML or Markdown paste in PrivateBin. This e.g. prevents someone from tracking users with images loaded from third-party resources.
 
 However, you can ask your server admin to change the CSP of the PrivateBin instance, so third-party images are allowed. The server admin has to change the `img-src` directive to include domains, where images are allowed to be loaded from. One can e.g. change it to `img-src 'self' data: https:` to allow images from all HTTPS sites (in addition to the defaults in PrivateBin).
+
+### Why does it show me an error about an insecure connections?
+
+You may have seen the following message:
+> This website is using an insecure connection! Please only use it for testing.
+
+If so, you accessed the PrivateBin instance over an insecure connections, such as plain HTTP. See the Readme [describing what PrivateBin cannot provide](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide) to understand why a secure connection (that ensures [integrity](https://en.wikipedia.org/wiki/Information_security#Integrity)) is required.
+
+In most scenarios, the server admin can fix this by [setting up HTTPS, which we have another FAQ entry for](#how-should-i-setup-https).
+Note that in some rare cases, a connection can be secure even if you use HTTP. (such as when using [onion services](https://en.wikipedia.org/wiki/Onion_services)) PrivateBin automatically tries to detect these and do not show this warning in such a case.
+
+However, even in these cases, you may have technical difficulties and PrivateBin may not work as expected, because some browsers limit [some features](https://developer.mozilla.org/docs/Web/Security/Secure_Contexts/features_restricted_to_secure_contexts) such as the Web Crypto API (which PrivateBin makes use of) to a [secure context](https://developer.mozilla.org/docs/Web/Security/Secure_Contexts). A browser known to do this [is Chrome/all Chromium-based browsers](https://github.com/PrivateBin/PrivateBin/issues/441) (since v60).
+This is a deliberate decision of the browser makers (for their reasoning, also see the previous links) and the inclusion of the WebCrypto API is based on [this decision by the W3C](https://github.com/w3c/webcrypto/issues/28).
+**There is nothing PrivateBin can do about this.** Either your browser trusts that is a secure connection and PrivateBin can use the features it needs, or it cannot.
+
+[TODO]
 
 ## Technical
 
