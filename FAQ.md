@@ -121,7 +121,7 @@ The reason is PrivateBin uses a [Content Security Policy](https://content-securi
 
 However, you can ask your server admin to change the CSP of the PrivateBin instance, so third-party images are allowed. The server admin has to change the `img-src` directive to include domains, where images are allowed to be loaded from. One can e.g. change it to `img-src 'self' data: https:` to allow images from all HTTPS sites (in addition to the defaults in PrivateBin).
 
-### Why does it show me an error about an insecure connections?
+### Why does it show me an error about an insecure connection?
 
 You may have seen the following message:
 > This website is using an insecure connection! Please only use it for testing.
