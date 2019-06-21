@@ -14,7 +14,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [But JavaScript encryption is not secure!](#but-javascript-encryption-is-not-secure)
   * [Can I upload/download the pastes with curl/wget/…?](#can-i-uploaddownload-the-pastes-with-curlwget)
   * [Why does not it load embedded images?](#why-does-not-it-load-embedded-images)
-  * [Why does it show me an error about an insecure connections?](#why-does-it-show-me-an-error-about-an-insecure-connection)
+  * [Why does it show me an error about an insecure connection?](#why-does-it-show-me-an-error-about-an-insecure-connection)
 * [Technical](#technical)
   * [What parts are or aren't encrypted in a paste?](#what-parts-are-or-arent-encrypted-in-a-paste)
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
