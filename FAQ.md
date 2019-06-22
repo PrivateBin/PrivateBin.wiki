@@ -135,7 +135,7 @@ However, even in these cases, you may have technical difficulties and PrivateBin
 This is a deliberate decision of the browser makers (for their reasoning, also see the previous links) and the inclusion of the WebCrypto API is based on [this decision by the W3C](https://github.com/w3c/webcrypto/issues/28).
 **There is nothing PrivateBin can do about this.** Either your browser trusts that is a secure connection and PrivateBin can use the features it needs, or it cannot.
 
-[TODO]
+We will not be adding potentially problematic libraries to work around such an edge-case issue. As a server admin, you could manually do so by adjusting the PrivateBin templates to include another library, but this is done on your own risk.
 
 ## Technical
 
