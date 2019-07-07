@@ -1,3 +1,12 @@
+## Data Types
+
+All of the used data types and JSON structures can be found in self-documenting [JSON-LD](https://json-ld.org/):
+* [types.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/types.jsonld)
+* [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld)
+* [pastemeta.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/pastemeta.jsonld)
+* [comment.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/comment.jsonld)
+* [commentmeta.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/commentmeta.jsonld)
+
 ## Preparation
 
 ### Data passed in
