@@ -26,8 +26,8 @@ We assume the following user types to use the software:
 
 These are the external dependencies that PrivateBin needs to function:
 - JavaScript capable web browser or command line client
-- PHP >= 5.4 with GD and mcrypt or PHP >= 7.0 with GD
-- web server with PHP and ideally TLS support and configured certificate
+- PHP >= 5.5 with GD and mcrypt or PHP >= 7.0 with GD
+- web server with PHP and ideally TLS support and a configured certificate
 - writeable data directory and temporary folder (for PHP and web server)
 - (optional) database with matching PHP module installed
 
