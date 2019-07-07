@@ -120,9 +120,13 @@ The `base64version` option in the `[main]` section found in version 0.20 to 0.22
 
 ### httpwarning
 
-By default, PrivateBin displays a warning when it is accessed over an insecure URL. Usually, this includes HTTP URLs, but we e.g. try to consider `.onion` URLs or local dev setups (`localhost` etc.) secure too. The exact behaviour however depends on your browser.
+By default, PrivateBin displays a warning when it is accessed over an insecure URL. Usually, this includes HTTP URLs, but we e.g. try to consider `.onion` URLs or local dev setups (`localhost` etc.) secure too. The exact behaviour, however, depends on your browser.
 
-Fore more information [see this FAQ entry](FAQ#why-does-it-show-me-an-error-about-an-insecure-connection). It is **not recommend** to disable this warning/setting, as a secure connection is required for a secure instance of PrivateBin.
+For more information [see this FAQ entry](FAQ#why-does-it-show-me-an-error-about-an-insecure-connection). It is **not recommend** to disable this warning/setting, as a secure connection is required for a secure instance of PrivateBin.
+
+### compression
+
+By default PrivateBin will compress pastes and comments using the deflate algorithm (using `zlib`) before encrypting them. Optionally this can be turned off, if you have security concern about this or if you intend to mostly store already compressed file attachments like PNG and JPEG images or office documents (using `none`).
 
 ### expiration
 
