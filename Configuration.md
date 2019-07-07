@@ -118,6 +118,12 @@ This option as introduced with the name switch of ZeroBin to PrivateBin. By defa
 
 The `base64version` option in the `[main]` section found in version 0.20 to 0.22 is deprecated and is replaced by the simpler `zerobincompatibility`.
 
+### httpwarning
+
+By default, PrivateBin displays a warning when it is accessed over an insecure URL. Usually, this includes HTTP URLs, but we e.g. try to consider `.onion` URLs or local dev setups (`localhost` etc.) secure too. The exact behaviour however depends on your browser.
+
+Fore more information [see this FAQ entry](FAQ#why-does-it-show-me-an-error-about-an-insecure-connection). It is **not recommend** to disable this warning/setting, as a secure connection is required for a secure instance of PrivateBin.
+
 ### expiration
 
 The `default` option in the `[expire]` section controls, which expire value is selected by default. Make sure the value exists in the section `[expire_options]`.
