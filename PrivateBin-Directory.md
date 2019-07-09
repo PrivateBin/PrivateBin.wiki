@@ -6,6 +6,7 @@ URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File uploads up to 2 MiB, darkstrap theme
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
+https://paste.fossdaily.xyz | :ballot_box_with_check: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme
 
 ## PrivateBin 1.2
 
