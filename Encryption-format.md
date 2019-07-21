@@ -37,8 +37,8 @@ paste_meta_json = [
         compression type - "zlib" or "none" (the rawdeflate library used before PrivateBin version 1.3 is not quite zlib compatible)
     ],
     format of the paste - "plaintext" or "syntaxhighlighting" or "markdown",
-    burn-after-reading flag - 1 or 0,
-    open-discussion flag - 1 or 0
+    open-discussion flag - 1 or 0,
+    burn-after-reading flag - 1 or 0
 ]
 
 # comments have a simpler meta format:
