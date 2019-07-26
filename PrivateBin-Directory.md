@@ -9,6 +9,8 @@ https://snip.dssr.ch | :ballot_box_with_check: | :ballot_box_with_check: | File 
 https://privatebin.net | :ballot_box_with_check: | :white_large_square: | Official release demo site, all settings on defaults
 https://paste.fossdaily.xyz | :ballot_box_with_check: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme
 https://privatebin.at | :ballot_box_with_check: | :ballot_box_with_check: | [A+ on Mozilla Observatory](https://observatory.mozilla.org/analyze/privatebin.at), [A+ on SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.at), Darkstrap theme
+https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
+
 
 ## PrivateBin 1.2
 
@@ -21,7 +23,6 @@ https://paste.dismail.de | :ballot_box_with_check: | :white_large_square: | Vers
 https://paste.x3n0s.xyz | :ballot_box_with_check: | :ballot_box_with_check: | Version 1.2.1, No Logs, 5MB File Uploads, A+ SSL & Headers
 https://coinscripts.online/c/ | :ballot_box_with_check: | :white_large_square: | Version 1.2.1
 https://paste.itworx-solutions.at/ | :ballot_box_with_check: | :ballot_box_with_check: | Version 1.2.1
-https://0.jaegers.net (and) https://paste.jaegers.net| :ballot_box_with_check: | :ballot_box_with_check: | Version 1.2.1, No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://paste.fizi.ca | :ballot_box_with_check: | :ballot_box_with_check: | darkstrap theme
 https://pastebin.grey.pw/ | :ballot_box_with_check: | :ballot_box_with_check:
 https://p.dousse.eu | :ballot_box_with_check: | :ballot_box_with_check: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
