@@ -44,6 +44,8 @@ https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No I
 https://verybin.com | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
 https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs and securityheaders.io, max 1 month
 https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1
+https://nopaste.xyz | :heavy_check_mark: | :white_large_square: | uses Cloudflare
+https://paste.chapril.org | :white_large_square: | :white_large_square:
 
 ## PrivateBin 1.1
 
@@ -51,18 +53,14 @@ URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 https://paste.carrade.eu | :heavy_check_mark: | :heavy_check_mark: | French / Français, A rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.carrade.eu&hideResults=on)
 https://webapps.leutek.de/PrivateBin/ | :heavy_check_mark: | :heavy_check_mark:
-https://share.cyberguerrilla.info | :heavy_check_mark: | :heavy_check_mark: | modified darkstrap theme
-https://www.zerobin.net | :heavy_check_mark: | :white_large_square: | classic ZeroBin theme
-https://plexle.fi | :heavy_check_mark: | :white_large_square: | DDoS Protection, TOR, No IP Logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=plexle.fi) and A rated on [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fplexle.fi&followRedirects=on)
+https://www.zerobin.net [.onion](http://zerobinqmdqd236y.onion/) | :heavy_check_mark: | :white_large_square: | classic ZeroBin theme
 https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | darkstrap theme
-https://nopaste.xyz | :heavy_check_mark: | :white_large_square: | uses Cloudflare
 http://fresclan.free.fr/ | :white_large_square: | :heavy_check_mark: | 
 http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
 http://valence.mikeofp.free.fr/ | :white_large_square: | :white_large_square: | 
 http://www.eliteclan.free.fr/ | :white_large_square: | :white_large_square: | 
 https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 http://gilles.wittezaele.fr/paste/ | :white_large_square: | :white_large_square:
-https://paste.chapril.org | :white_large_square: | :white_large_square:
 
 ## PrivateBin 1.0
 
@@ -83,14 +81,11 @@ URL | Version | forced HTTPS | other
 ----|---------|:------------:|------
 http://sebsauvage.net/paste/ | 0.19.2 | :white_large_square:
 https://paste.unit193.net | 0.19 | :heavy_check_mark:
-https://paste.priva.si | 0.19 | :heavy_check_mark:
 http://anadrark.com/zerobin/ | 0.19 | :white_large_square:
 http://paste.linuxundich.de | 0.19 | :white_large_square:
-http://danesjenovdan.si/djnbin/ | 0.19 | :white_large_square: | Slovene / Slovenščina
 http://zerobin.hbcom.info | 0.19 | :white_large_square:
 http://paste.piratux.com | 0.19 | :white_large_square:
 http://zerobin.zertrin.org | 0.19 | :white_large_square:
-http://www.karinafolkmusic.altervista.org/zerobin/ | 0.19.5 | :white_large_square: | uses Altervista Toolbar
 
 ## ZeroBin 0.18
 
