@@ -213,7 +213,7 @@ Currently, we usually sign releases with the "PrivateBin release" key and git co
 
 There are many guides and test tools, which may help you how to setup HTTPS. Here are some recommendations:
 * There is no need to buy a SSL certificate. You can get one for free from [Let's Encrypt](https://letsencrypt.org/).
-* Use [Mozilla's config generator](https://mozilla.github.io/server-side-tls/ssl-config-generator/) to create a strong configuration. (we recommend the "Modern" configuration)
+* Use [Mozilla's config generator](https://ssl-config.mozilla.org/) to create a strong configuration. (we recommend the "Modern" configuration)
 * Test your server configuration with [SSLLabs](https://www.ssllabs.com/ssltest/). You should try to achieve A+ (it's possible, really!).
 
 ### How can I change the "PrivateBin" name used on the website?
