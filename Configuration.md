@@ -111,21 +111,28 @@ Assume the value set in urlshortener looks like `https://example.com/rest/v1/sho
 - When external URL shortener doesn't support CORS or cannot be reached directly, it will open the link pointing to the URL shortener in new browser tab/window.
 
 1. For YOURLS, the configured value of urlshortener should be formated like following:
+
 `https://yourls.org/yourls-api.php?username=admin&password=pass&action=shorturl&format=json&url=`
+
 or
+
 `https://yourls.org/yourls-api.php?signature=1002a612b4&action=shorturl&format=json&url=`
 
 2. For Shlink, the configured value of urlshortener should be formated like following:
+
 `https://https://shlink.io/rest/v1/short-urls/shorten?apiKey=00000-0000-0000-0000000&format=txt&longUrl=`
 
 3. For Polr, the configured value of urlshortener should be formated like following:
+
 `https://polrproject.org/api/v2/action/shorten?key=12345&custom_ending=privatebin&is_secret=false&url=`
 
 4. For Bit.ly(API V3 will be deactivated on March 1, 2020), the configured value of urlshortener should be formated like following:
+
 `https://api-ssl.bitly.com/v3/shorten?access_token=12345&longUrl=`
 
 You _must_ enable CORS support if you choose self hosted solution.
-**The value of urlshortener will be accessible within PrivateBin users' browser, handle with caution**
+
+**The value of urlshortener will be accessible within PrivateBin users' browser, handle with caution.**
 
 ### icon
 
