@@ -106,7 +106,7 @@ The URL shortener integration now works in following way once you set the urlsho
 
 Assume the value set in urlshortener looks like `https://example.com/rest/v1/short-urls/shorten?apiKey=00000-0000-0000-0000000&format=txt&longUrl=`, a CORS GET request without referrer will be send from within browser when user click on url shortener button as `https://example.com/rest/v1/short-urls/shorten?apiKey=00000-0000-0000-0000000&format=txt&longUrl=https://privatebin.net/?2fd4f1f9d591a587#AHHhtSykTTTeLEsdeKoKsnwFzvnU7UPDLzjQGaoEene7`
 
-- When external URL shortener support CORS, the URL shortener is expected to immediately process the request and replace the URL displayed, this will allow seamless integration with bit.ly(before their V3 API deprecated on March 1, 2020) or self hosted solutions such as Polr or Shlink. The response doesn't have to be plain text, it can also be json, PrivateBin will automatically find url alike values and extract the shortest one.
+- When external URL shortener support CORS, the URL shortener is expected to immediately process the request and replace the URL displayed, this will allow seamless integration with bit.ly(before their V3 API deprecated on March 1, 2020) or self hosted solutions such as YOURLS, Polr or Shlink. The response doesn't have to be plain text, it can also be json, PrivateBin will automatically find url alike values and extract the shortest one.
 
 - When external URL shortener doesn't support CORS or cannot be reached directly, it will open the link pointing to the URL shortener in new browser tab/window.
 
