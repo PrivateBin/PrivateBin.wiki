@@ -17,7 +17,7 @@ paste_password: UTF-8 string
 paste_data: UTF-8 string containing a JSON structure with the different components of the paste
 paste_data_json = {
     "paste": "text content of the paste",
-    "attachment": "[base64 of binary contents of the attachment file]",
+    "attachment": "[data URI as per RFC 2397]",
     "attachment_name": "filename.ext",
     "children": [
         "paste_id#key",
