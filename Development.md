@@ -2,7 +2,7 @@ If you just want to contribute a small little change, fixing a typo or updating 
 
 ## Introduction
 
-This fork of the original ZeroBin of Sebsauvage was refactored into an object oriented structure, both in the PHP and JavaScript logic. Unit testing was introduced to ensure overall quality is maintened, even when core functionality is refactored or new features are introduced.
+This fork of the original ZeroBin of Sebsauvage was refactored into an object oriented structure, both in the PHP and JavaScript logic. Unit testing was introduced to ensure overall quality is maintained, even when core functionality is refactored or new features are introduced.
 
 Here below is some background on the principles that are used to ensure the project stays maintainable long term and the automation we have set up to keep and improve the quality of the project.
 
