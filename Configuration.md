@@ -142,7 +142,19 @@ The possible settings for this option are `identicon` (the default), `vizhash` a
 
 ### cspheader
 
-The default [Content Security Policy](https://scotthelme.co.uk/content-security-policy-an-introduction/) header set here restricts the loading of most resources to the same domain. If you want to allow access of third-party scripts it is best to allow explicit access to those domains here. To disable all protection (not advised), you would set the header to just `default-src *;`.
+The default [Content Security Policy](https://content-security-policy.com/) header set here restricts the loading of most additional resources to the same domain. If you want to allow access of third-party scripts it is best to allow explicit access to those domains here. To disable all protection (not advised), you would set the header to just `default-src *;`.
+
+Notes:
+- If you use a bootstrap theme, you can remove the `allow-popups` from the
+  sandbox restrictions.
+- By default this disallows to load images from third-party servers, e.g. when
+  they are embedded in pastes. If you wish to allow that, you can adjust the
+  policy here. See the [FAQ](FAQ#why-does-not-it-load-embedded-images)
+  for details.
+- The `unsafe-eval` is used in two cases; to check if the browser supports
+  async functions and display an error if not and for Chrome to enable
+  webassembly support (used for zlib compression). You can remove it if Chrome
+  doesn't need to be supported and old browsers don't need to be warned.
 
 ### zerobincompatibility
 
