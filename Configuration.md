@@ -60,7 +60,7 @@ The `syntaxhighlighting` option in the `[main]` section found in version 0.20 is
 
 ### sizelimit
 
-Size limit per paste and comment in bytes, defaults to 2 Mibibytes (2097152 bytes).
+Size limit per paste and comment in bytes, defaults to 10 Mibibytes (10485760 bytes).
 
 **Note:** Remember that also PHP must be configured, so uploads of the requested size are possible. Adjust [`upload_max_filesize`](https://secure.php.net/manual/en/ini.core.php#ini.upload-max-filesize) and [`post_max_size`](https://secure.php.net/manual/en/ini.core.php#ini.post-max-size) in the `php.ini` if needed.
 
