@@ -11,6 +11,7 @@ https://paste.fossdaily.xyz | :heavy_check_mark: | :white_large_square: | A+ on 
 https://privatebin.at | :heavy_check_mark: | :heavy_check_mark: | [A+ on Mozilla Observatory](https://observatory.mozilla.org/analyze/privatebin.at), [A+ on SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.at), Darkstrap theme
 https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :heavy_check_mark: | No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on)
+https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
 
 ## PrivateBin 1.2
 
@@ -29,7 +30,6 @@ https://p.dousse.eu | :heavy_check_mark: | :heavy_check_mark: | No IP Logs, A+ r
 https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
 https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square:
 https://paste.imirhil.fr | :heavy_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
-https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
 https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service
 https://paste.mondedie.fr | :heavy_check_mark: | :white_large_square: | French / Français, modified bootstrap theme
 https://paste.dd.zom.bi | :heavy_check_mark: | :white_large_square: | darkstrap theme
