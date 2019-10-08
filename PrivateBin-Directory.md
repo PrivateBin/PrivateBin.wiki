@@ -18,6 +18,7 @@ https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | Germa
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://privatebin.gittermann1.de | :heavy_check_mark: | :white_large_square: | pastes stored up to 1 year, Grade A on SSL Labs, Serverlocation: Germany
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
 http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
@@ -101,4 +102,4 @@ http://0bin.net | Python rewrite | :white_large_square: | custom theme, file upl
 https://paste.scurvynet.com | 0.19 fork | :heavy_check_mark: | bootstrap theme, file upload
 https://n.wzm.me | 0.19 fork | :heavy_check_mark: | self-signed cert, custom theme
 
-Want to add your instance to this list? Just edit this wiki page and add your site on top or send a message to elrido@gmx.net.
+Want to add your instance to this list? Just edit this wiki page and add your site on top or send a message to support@privatebin.org.
