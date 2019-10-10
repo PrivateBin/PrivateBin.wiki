@@ -18,7 +18,7 @@ https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | Germa
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://privatebin.gittermann1.de | :heavy_check_mark: | :white_large_square: | pastes stored up to 1 year, Grade A on SSL Labs, Serverlocation: Germany
+https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
 http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
