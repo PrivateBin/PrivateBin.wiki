@@ -8,6 +8,7 @@ https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fi
 https://vim.cx | :heavy_check_mark: | :heavy_check_mark: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
 https://snip.dssr.ch | :heavy_check_mark: | :heavy_check_mark: | File uploads up to 2 MiB, darkstrap theme
 https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults
+https://paste.dismail.de | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs & securityheaders.io & Mozilla Observatory
 https://paste.fossdaily.xyz | :heavy_check_mark: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme
 https://privatebin.at | :heavy_check_mark: | :heavy_check_mark: | [A+ on Mozilla Observatory](https://observatory.mozilla.org/analyze/privatebin.at), [A+ on SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.at), Darkstrap theme
 https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :heavy_check_mark: | No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
@@ -22,7 +23,6 @@ https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pa
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
 http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
-https://paste.dismail.de | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A+ on securityheaders.io
 https://paste.x3n0s.xyz | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, No Logs, 5MB File Uploads, A+ SSL & Headers
 https://coinscripts.online/c/ | :heavy_check_mark: | :white_large_square: | Version 1.2.1
 https://paste.itworx-solutions.at/ | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1
