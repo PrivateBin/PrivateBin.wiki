@@ -14,6 +14,7 @@ https://privatebin.at | :heavy_check_mark: | :heavy_check_mark: | [A+ on Mozilla
 https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :heavy_check_mark: | No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on)
 https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
+https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month
 
 ## PrivateBin 1.2
 
@@ -43,7 +44,6 @@ https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :heavy
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :heavy_check_mark: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
 https://paste.warth-hofer.de | :heavy_check_mark: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://verybin.com | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
-https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs and securityheaders.io, max 1 month
 https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1
 https://nopaste.xyz | :heavy_check_mark: | :white_large_square: | uses Cloudflare
 https://paste.chapril.org | :white_large_square: | :white_large_square:
