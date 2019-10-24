@@ -120,7 +120,7 @@ or
 
 2. For Shlink, the configured value of urlshortener should be formated like following:
 
-`https://https://shlink.io/rest/v1/short-urls/shorten?apiKey=00000-0000-0000-0000000&format=txt&longUrl=`
+`https://shlink.io/rest/v1/short-urls/shorten?apiKey=00000-0000-0000-0000000&format=txt&longUrl=`
 
 3. For Polr, the configured value of urlshortener should be formated like following:
 
