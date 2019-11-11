@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | German, No IP Logs, modified darkstrap theme
 https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fileuploads, pastes stored up to 1y, A+ on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.taiga-san.net&hideResults=on) and [Mozilla Observatory](https://observatory.mozilla.org/analyze/paste.taiga-san.net), A on [securityheaders](https://securityheaders.com/?q=paste.taiga-san.net&hide=on&followRedirects=on)
 https://vim.cx | :heavy_check_mark: | :heavy_check_mark: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
 https://snip.dssr.ch | :heavy_check_mark: | :heavy_check_mark: | File uploads up to 2 MiB, darkstrap theme
@@ -39,7 +40,6 @@ https://paste.dd.zom.bi | :heavy_check_mark: | :white_large_square: | darkstrap 
 https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square:
 https://paste.tecff.de | :heavy_check_mark: | :white_large_square:
 https://bin.acquia.com | :heavy_check_mark: | :white_large_square:
-https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | No IP Logs, modified darkstrap theme
 https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :heavy_check_mark: | :white_large_square: | 
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :heavy_check_mark: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
 https://paste.warth-hofer.de | :heavy_check_mark: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
