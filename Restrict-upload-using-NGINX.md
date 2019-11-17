@@ -21,7 +21,7 @@ server {
         if ($block = 1) {
             return 401;
         }
-        proxy_pass http://localhost:8080;
+        proxy_pass http://localhost:8080; # <-- what is this? why reverse proxy to 8080?
     }
 
     location /auth {
