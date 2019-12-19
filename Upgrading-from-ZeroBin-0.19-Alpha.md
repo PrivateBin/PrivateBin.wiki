@@ -1,5 +1,7 @@
 This upgrade guide is intended for installations of ZeroBin version 0.19 Alpha and has been tested with the [latest commit of Sébastien SAUVAGE](https://github.com/sebsauvage/ZeroBin/commit/8cae64d6eab99fb0d31868df77846285c0958ed0) as of the time of this writing.
 
+As was discovered in [#551](https://github.com/PrivateBin/PrivateBin/issues/551#issuecomment-567430364) the PrivateBin releases using the WebCrypto API instead of the SJCL library can't decrypt the 0.19 pastes anymore that used the AES-CCM mode. Therefore the latest PrivateBin release compatible with 0.19 pastes is [1.2.1](https://github.com/PrivateBin/PrivateBin/releases/tag/1.2.1).
+
 ## Preparations
 
 1. As always when upgrading or otherwise changing your files manually, please create a backup of your installation before proceeding.
