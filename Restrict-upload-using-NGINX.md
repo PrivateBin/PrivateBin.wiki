@@ -9,33 +9,44 @@ An authentication page is created using NGINX, which, if provided with the corre
 2. Use the following NGINX configuration, make sure you replace `server_name` and `SUPER_SECRET_KEY`, and setup HTTPS:
 ```nginx
 server {
-    server_name paste.website.com;
+    server_name paste.example.com;
+
+    # update this path
+    root /usr/local/www/privatebin;
+
+    location ~* \.(jpg|jpeg|gif|css|png|js|map|woff|woff2|ttf|svg|eot)$ {
+        expires 30d;
+        access_log off;
+    }
+
+    location ~ ^/(data|cfg|tmp) {                                        
+        deny all;                                                        
+    }                                                                    
+                                                                             
+    location ~* /(.*)\.(?:markdown|md|twig|yaml|yml|ht|htaccess|ini)$ {  
+        deny all;                                                        
+    } 
+    
+    location ~ /\. {
+        deny all;
+    }
 
     location / {
-        if ($request_method = POST) {
-            set $block 1;
+        limit_except GET HEAD {
+            auth_basic 'Restricted';
+            auth_basic_user_file /etc/nginx/.htpasswd;
         }
-        if ($cookie_secret = 'SUPER_SECRET_KEY') {
-            set $block 0;
-        }
-        if ($block = 1) {
-            return 401;
-        }
-        proxy_pass http://localhost:8080; # <-- what is this? why reverse proxy to 8080?
+
+        try_files $uri $uri/ /index.php;
     }
 
-    location /auth {
-        auth_basic "Restricted Content";
-        auth_basic_user_file /etc/nginx/.htpasswd;
-        # return is executed first, so extract it in its own location
-        try_files DUMMY @login;
+    # this should be whatever you use with PHP
+    # check your php-fpm.conf files for the correct fastcgi_pass value
+    location ~ \.php$ {
+        fastcgi_index index.php;
+        fastcgi_pass unix:/var/run/php-fpm.sock;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        include /usr/local/etc/nginx/fastcgi_params;
     }
-
-    location @login {
-        add_header Set-Cookie 'secret=SUPER_SECRET_KEY;Secure;SameSite=Strict';
-        return 302 $scheme://$host;
-    }
-
-    listen 443 ssl http2;
 }
 ```
