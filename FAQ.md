@@ -26,7 +26,8 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [How to make PrivateBin work when using Cloudflare for DDoS protection?](#user-content-how-to-make-privatebin-work-when-using-cloudflare-for-ddos-protection)
   * [How to make PrivateBin work when I have changed some JavaScript files?](#user-content-how-to-make-privatebin-work-when-i-have-changed-some-javascript-files)
   * [What are the recommended file and folder permissions for Privatebin?](#what-are-the-recommended-file-and-folder-permissions-for-privatebin)
-  * [How can I link to a 'real' RAW/read-only mode that strips create paste buttons etc.?](#how-can-i-link-to-a-real-rawread-only-mode-that-strips-create-paste-buttons-etc)
+  * [How can I link to RAW pastes instead of taking users to a web page?](#how-can-i-link-to-raw-pastes-instead-of-taking-users-to-a-web-page)
+  * [How can I link to a read-only mode where users can't submit pastes?](#how-can-i-link-to-a-read-only-mode-where-users-cant-submit-pastes)
 
 ## General
 
@@ -313,17 +314,20 @@ chown -R ${rootuser}:${htgroup} "${pbpath}/"
 chown -R ${pbuser}:${rootuser} "${pbdata}/"
 ```
 
-### How can I link to a 'real' RAW/read-only mode that strips create paste buttons etc.?
+### How can I link to RAW pastes instead of taking users to a web page?
 
-You seem to want a view-only/read-only mode that does not show "Create paste" buttons and others.
-PrivateBin does not offer such a mode built-in due to security reasons. Many of these [have been explained here](https://github.com/PrivateBin/PrivateBin/issues/386#issuecomment-446332183), but in short, keep in mind that:
+When a PrivateBin link is visited, the encrypted paste data is sent to the client, and the JavaScript on the page decrypts it. The PrivateBin hoster does not know the encryption key and thus cannot decrypt the paste preemptively, meaning that the raw paste cannot be downloaded directly from the server. A more detailed technical explanation is available [here](https://github.com/PrivateBin/PrivateBin/issues/386#issuecomment-446332183).
+
+If running JavaScript on the client side is feasible, you could create a [new template](Templates) based on either the bootstrap or the page one, then strip it down as to only show the paste but no menu bar, logos, etc. – either strip out the HTML or introduce CSS to hide the elements that are not relevant.
+
+### How can I link to a read-only mode where users can't submit pastes?
+
+PrivateBin does not have a concept of access control in itself, but a read-only mode can be achieved using some custom configuration. Keep in mind that:
 * This may enable phishing, e.g. an attacker could fake a login page.
 * There may be other security issues that are not obvious at the first sight.
 
-PrivateBin does, however, offer a way to use different [Templates](Templates) for it's design. You can just copy one and and adjust it to your needs. In detail you can e.g. do it like this:
+* **Method 1:** If you are only uploading pastes from the [CLI client](https://github.com/PrivateBin/PrivateBin-Cli), you can create a [custom template](Templates) which strips out the New/Send buttons. However this will not prevent smarter users crafting a POST request themselves.
+* **Method 2:** In your web server's virtual host config, you could require basic authentication for POST requests. This means anyone can read the pastes but in order to submit one you need to log in.
+* **Method 3:** This is the most secure method, but also the most complex. You could run 2 instances of PrivateBin, one which is protected behind some basic authentication or an obscure URL, and another which runs as a user which doesn't have filesystem/database write access. Both can use the same install files but you can use the `CONFIG_PATH` environment variable to configure each one as necessary. The rewriting of URLs would have to be done in your web server.
 
-* **Method 1:** In your PB instance, create a new template based on either the bootstrap or the page one, then strip it down as to only show the paste but no menu bar, logos, etc. – either strip out the HTML or introduce CSS to hide the elements that bother you. You can then use the [CLI client](https://github.com/PrivateBin/PrivateBin-Cli) to create paste on your instance and share the links it creates.
-* **Method 2:** Create a second PB instance on a different URL, by symlinking all folders of the first, except the cfg directory. You can also just copy the folders, but the data folder needs to be shared between the two instances. One instance you set up with the stripped down template as described in 1., the other may be protected with basic authentication (or just an obscure URL) and can be used to create the pastes. The created URLs then are just changed to point to the instance with the stripped down template and will work, if the data folders are shared.
-
-Note that even if the paste creation mode is not visible, it can still be triggered via manually crafted POST requests in both of these cases. Thus, **these modes do not prevent users from creating pastes**! To prevent this, you [need to setup your webserver to stop these requests](https://github.com/PrivateBin/PrivateBin/issues/136#issuecomment-261516434) or e.g. require authentication.
-
+See [here](https://github.com/PrivateBin/PrivateBin/issues/136#issuecomment-261516434) for a longer discussion around restricting users uploading pastes.
