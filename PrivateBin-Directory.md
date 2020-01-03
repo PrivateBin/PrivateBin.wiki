@@ -4,40 +4,40 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
+https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
+https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark: | 
+https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fileuploads, pastes stored up to 1y, A+ on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.taiga-san.net&hideResults=on) and [Mozilla Observatory](https://observatory.mozilla.org/analyze/paste.taiga-san.net), A on [securityheaders](https://securityheaders.com/?q=paste.taiga-san.net&hide=on&followRedirects=on)
+https://vim.cx | :heavy_check_mark: | :heavy_check_mark: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
+https://privatebin.at | :heavy_check_mark: | :heavy_check_mark: | [A+ on Mozilla Observatory](https://observatory.mozilla.org/analyze/privatebin.at), [A+ on SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.at), Darkstrap theme, not affiliated with the project developers
+https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :heavy_check_mark: | No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
+https://snip.dssr.ch | :heavy_check_mark: | :heavy_check_mark: | File uploads up to 2 MiB, darkstrap theme, Switzerland => logs have to be kept for 6 months and handed to police on request by law
 https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | darkstrap theme
 https://zerobin.farcy.me | :white_large_square: | :white_large_square:
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
-http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
-https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
-https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark:
 https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
 https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square:
 https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service
 https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square:
 https://bin.acquia.com | :heavy_check_mark: | :white_large_square:
 https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | German, No IP Logs, modified darkstrap theme
-https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fileuploads, pastes stored up to 1y, A+ on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.taiga-san.net&hideResults=on) and [Mozilla Observatory](https://observatory.mozilla.org/analyze/paste.taiga-san.net), A on [securityheaders](https://securityheaders.com/?q=paste.taiga-san.net&hide=on&followRedirects=on)
-https://vim.cx | :heavy_check_mark: | :heavy_check_mark: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
 https://paste.dismail.de | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs & securityheaders.io & Mozilla Observatory
 https://paste.fossdaily.xyz | :heavy_check_mark: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme
-https://privatebin.at | :heavy_check_mark: | :heavy_check_mark: | [A+ on Mozilla Observatory](https://observatory.mozilla.org/analyze/privatebin.at), [A+ on SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.at), Darkstrap theme, not affiliated with the project developers
-https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :heavy_check_mark: | No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on)
 https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
 https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month
 https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.3.1
-https://snip.dssr.ch | :heavy_check_mark: | :heavy_check_mark: | File uploads up to 2 MiB, darkstrap theme, Switzerland => logs have to be kept for 6 months and handed to police on request by law
 https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults, Switzerland => logs have to be kept for 6 months and handed to police on request by law
 
 ## PrivateBin 1.2
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready
+https://paste.itworx-solutions.at/ | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1
 http://zb.zerosgaming.de | :white_large_square: | :white_large_square: | 
 http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
-https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready
 https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
-https://paste.itworx-solutions.at/ | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1
 https://paste.imirhil.fr | :heavy_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
 https://paste.mondedie.fr | :heavy_check_mark: | :white_large_square: | French / Français, modified bootstrap theme
 https://paste.tecff.de | :heavy_check_mark: | :white_large_square:
@@ -87,8 +87,8 @@ http://zerobin.zertrin.org | 0.19 | :white_large_square:
 
 URL | Version | forced HTTPS | other
 ----|---------|:------------:|------
-http://0bin.net | Python rewrite | :white_large_square: | custom theme, file upload
 https://paste.scurvynet.com | 0.19 fork | :heavy_check_mark: | bootstrap theme, file upload
 https://n.wzm.me | 0.19 fork | :heavy_check_mark: | self-signed cert, custom theme
+http://0bin.net | Python rewrite | :white_large_square: | custom theme, file upload
 
 Want to add your instance to this list? Just edit this wiki page and add your site on top or send a message to support@privatebin.org.
