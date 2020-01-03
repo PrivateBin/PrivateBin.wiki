@@ -4,7 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
+https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
 https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark: | 
 https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fileuploads, pastes stored up to 1y, A+ on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.taiga-san.net&hideResults=on) and [Mozilla Observatory](https://observatory.mozilla.org/analyze/paste.taiga-san.net), A on [securityheaders](https://securityheaders.com/?q=paste.taiga-san.net&hide=on&followRedirects=on)
