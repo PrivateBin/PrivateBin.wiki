@@ -33,6 +33,7 @@ https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official re
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+http://zb.zerosgaming.de | :white_large_square: | :white_large_square: | 
 http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
 https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready
 https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
@@ -81,12 +82,6 @@ http://paste.linuxundich.de | 0.19 | :white_large_square:
 http://zerobin.hbcom.info | 0.19 | :white_large_square:
 http://paste.piratux.com | 0.19 | :white_large_square:
 http://zerobin.zertrin.org | 0.19 | :white_large_square:
-
-## ZeroBin 0.18
-
-URL | forced HTTPS
-----|:-----------:
-http://zb.zerosgaming.de | :white_large_square:
 
 ## Other
 
