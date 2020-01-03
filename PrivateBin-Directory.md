@@ -13,6 +13,7 @@ https://privatebin.at | :heavy_check_mark: | :heavy_check_mark: | [A+ on Mozilla
 https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :heavy_check_mark: | No IP Logs, multilanguage, File uploads up to 20 MB, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=0.jaegers.net) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2F0.jaegers.net&followRedirects=on)
 https://zerobin.farcy.me | :heavy_check_mark: | :heavy_check_mark: | 
 https://snip.dssr.ch | :heavy_check_mark: | :heavy_check_mark: | File uploads up to 2 MiB, darkstrap theme, Switzerland => logs have to be kept for 6 months and handed to police on request by law
+| https://paste.danielgorbe.com | :heavy_check_mark: | :white_large_square: | No log policy, Tor hidden service, see [/about.html](https://paste.danielgorbe.com/about.html) for more |
 https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | darkstrap theme
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
 https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
