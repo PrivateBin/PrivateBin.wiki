@@ -4,6 +4,15 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
+http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
+https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
+https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark:
+https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
+https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square:
+https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service
+https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square:
+https://bin.acquia.com | :heavy_check_mark: | :white_large_square:
 https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | German, No IP Logs, modified darkstrap theme
 https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fileuploads, pastes stored up to 1y, A+ on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.taiga-san.net&hideResults=on) and [Mozilla Observatory](https://observatory.mozilla.org/analyze/paste.taiga-san.net), A on [securityheaders](https://securityheaders.com/?q=paste.taiga-san.net&hide=on&followRedirects=on)
 https://vim.cx | :heavy_check_mark: | :heavy_check_mark: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
@@ -23,25 +32,11 @@ https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official re
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready
-https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
-http://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
-https://paste.x3n0s.xyz | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, No Logs, 5MB File Uploads, A+ SSL & Headers
-https://coinscripts.online/c/ | :heavy_check_mark: | :white_large_square: | Version 1.2.1
 https://paste.itworx-solutions.at/ | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1
-https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
-https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark:
-https://p.dousse.eu | :heavy_check_mark: | :heavy_check_mark: | No IP Logs, A+ rated on SSL Labs, A+ rated on securityheaders.io
-https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
-https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square:
 https://paste.imirhil.fr | :heavy_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
-https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service
 https://paste.mondedie.fr | :heavy_check_mark: | :white_large_square: | French / Français, modified bootstrap theme
-https://paste.dd.zom.bi | :heavy_check_mark: | :white_large_square: | darkstrap theme
-https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square:
 https://paste.tecff.de | :heavy_check_mark: | :white_large_square:
-https://bin.acquia.com | :heavy_check_mark: | :white_large_square:
-https://privatebin.secured.fi/ [.onion](http://ibu33iz3btdywjkk.onion/) | :heavy_check_mark: | :white_large_square: | 
 https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :heavy_check_mark: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
 https://paste.warth-hofer.de | :heavy_check_mark: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://verybin.com | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
