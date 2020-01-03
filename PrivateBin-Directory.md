@@ -35,8 +35,7 @@ URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready
 https://paste.itworx-solutions.at/ | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1
-http://zb.zerosgaming.de | :white_large_square: | :white_large_square: | 
-http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
+https://zb.zerosgaming.de | :heavy_check_mark: | :white_large_square: | 
 https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
 https://paste.imirhil.fr | :heavy_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
 https://paste.mondedie.fr | :heavy_check_mark: | :white_large_square: | French / Français, modified bootstrap theme
@@ -45,7 +44,8 @@ https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :heavy_check_mark:
 https://paste.warth-hofer.de | :heavy_check_mark: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://verybin.com | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
 https://nopaste.xyz | :heavy_check_mark: | :white_large_square: | uses Cloudflare
-https://paste.chapril.org | :white_large_square: | :white_large_square:
+http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
+https://paste.chapril.org | :white_large_square: | :white_large_square: | 
 
 ## PrivateBin 1.1
 
