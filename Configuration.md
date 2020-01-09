@@ -138,7 +138,9 @@ You _must_ enable CORS support if you choose self hosted solution.
 
 PrivateBin creates avatars for users commenting with a nickname on pastes. These avatars are generated from the IP of the user commenting, which is a potential vulnerability, which may allow an attacker to guess the IP of the user, who published the comment. This issue has been found in a [security audit](https://defuse.ca/audits/zerobin.htm) (2.4.). For maximum security you can therefore disable this feature.
 
-The possible settings for this option are `identicon` (the default), `vizhash` and `none`. Classic ZeroBin always used `vizhash`. With release 1.0 we switched to the better supported `identicon` library.
+The possible settings for this option are `"identicon"` (the default), `"vizhash"` and `"none"`. Classic ZeroBin always used `vizhash`. With release 1.0 we switched to the better supported `identicon` library.
+
+**Important:** When setting this option to `"none"`, make sure the string is quoted as otherwise it will be interpreted as `False` and therefore reset to the default value.
 
 ### cspheader
 
@@ -170,7 +172,9 @@ For more information [see this FAQ entry](FAQ#why-does-it-show-me-an-error-about
 
 ### compression
 
-By default PrivateBin will compress pastes and comments using the deflate algorithm (using `zlib`) before encrypting them. Optionally this can be turned off, if you have security concern about this or if you intend to mostly store already compressed file attachments like PNG and JPEG images or office documents (using `none`).
+By default PrivateBin will compress pastes and comments using the deflate algorithm (using `"zlib"`) before encrypting them. Optionally this can be turned off, if you have security concern about this or if you intend to mostly store already compressed file attachments like PNG and JPEG images or office documents (using `"none"`).
+
+**Important:** When setting this option to `"none"`, make sure the string is quoted as otherwise it will be interpreted as `False` and therefore reset to the default value.
 
 ### expiration
 
