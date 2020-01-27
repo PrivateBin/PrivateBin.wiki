@@ -141,10 +141,10 @@ We will not be adding potentially problematic libraries to work around such an e
 
 ### Why does it show me the error "PrivateBin requires a modern browser to work"?
 
-Usuaklly this does happen, when some internal process, usually a part of creation or reading of a paste (i.e. encryption, compression or decryption) fails.
+This error is displayed if the feature detection of PrivateBin discovers that your browser lacks a core feature, required for it to function (i.e. encryption, ECMAscript version 6, web assembly).
 
 In most cases, this happens, because [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) and/or the Web Crypto API has been disabled or is unavailable.  
-Internally, we use a WebAssembly library for compression, so when it is disabled you _cannot_ read compressed pastes (note that compression is used by default, so most pastes will likely be compressed). However, you can still _create_ pastes, as PrivateBin just does not compress them then.
+Internally, we use a WebAssembly library for compression, so when it is disabled you _cannot_ read compressed pastes (note that compression is used by default, so most pastes will likely be compressed). However, you can still _create_ pastes, as PrivateBin can store and read uncompressed pastes.
 
 When the Web Crypto API is unavailable, PrivateBin cannot decrypt or encrypt pastes and as that is the core of what PrivateBin does, it just cannot work. See [the FAQ entry "Why does it show me an error about an insecure connection?"](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
 
