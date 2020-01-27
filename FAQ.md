@@ -101,7 +101,7 @@ If you are running your own PrivateBin instance: The paste is stored in the data
 
 In short: Yes.
 
-The longer answer is: ZeroBin is not maintained anymore. Using software which is not maintained anymore is generally a bad idea, as it gets no security fixes. In this case you can have a look at the [closed security issues](https://github.com/PrivateBin/PrivateBin/issues?q=is%3Aissue+label%3Asecurity+is%3Aclosed) and you'll see that there were quite a lot. Among others we handled all issues [discovered by a security audit](https://github.com/PrivateBin/PrivateBin/issues/20) from 2014 and we enhanced the security further by implementing additional security features.
+The longer answer is: ZeroBin is not maintained anymore. Using software which is not maintained anymore is generally a bad idea, as it gets no security fixes. In this case you can have a look at the [closed security issues](https://github.com/PrivateBin/PrivateBin/issues?q=label%3Asecurity%2Fprivacy+is%3Aclosed) and you'll see that there were quite a lot. Among others we handled all issues [discovered by a security audit](https://github.com/PrivateBin/PrivateBin/issues/20) from 2014 and we enhanced the security further by implementing additional security features.
 
 You can also look at the release notes of PrivateBin to see what else changed.
 
