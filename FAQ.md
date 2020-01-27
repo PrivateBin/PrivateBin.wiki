@@ -141,16 +141,16 @@ We will not be adding potentially problematic libraries to work around such an e
 
 ### Why does it show me the error "PrivateBin requires a modern browser to work"?
 
-This error is displayed if the feature detection of PrivateBin discovers that your browser lacks a core feature, required for it to function (i.e. encryption, ECMAscript version 6, web assembly).
+This error is displayed if the feature detection of PrivateBin discovers that your browser lacks a core feature, required for it to function (i.e. encryption, ECMAscript version 6, WebAssembly).
 
 In most cases, this happens, because [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) and/or the Web Crypto API has been disabled or is unavailable.  
-Internally, we use a WebAssembly library for compression, so when it is disabled you _cannot_ read compressed pastes (note that compression is used by default, so most pastes will likely be compressed). However, you can still _create_ pastes, as PrivateBin can store and read uncompressed pastes.
+Internally, we use a WebAssembly library for compression, so when it is disabled you cannot _read_ compressed pastes (note that compression is used by default, so most pastes will likely be compressed). However, you can still _create_ pastes, as PrivateBin can store and read uncompressed pastes.
 
-When the Web Crypto API is unavailable, PrivateBin cannot decrypt or encrypt pastes and as that is the core of what PrivateBin does, it just cannot work. See [the FAQ entry "Why does it show me an error about an insecure connection?"](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
+If the Web Crypto API is unavailable, PrivateBin cannot decrypt or encrypt pastes. As that is the core of what PrivateBin does, it just cannot work. See [the FAQ entry "Why does it show me an error about an insecure connection?"](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
 
-Here are cases, that are affected by this the corresponding causes:
-* You use an outdated browser that does not support the WebAssembly and/or the Web Crypto API.
-* Edge [does not support the full Web Crypto API](https://github.com/PrivateBin/PrivateBin/issues/468#issuecomment-516299300) PrivateBin uses. To be exact, it misses PBKDF2 support. We recommend to switch to the new Chromium-based Edge instead.
+Here are cases, that are affected by this and the corresponding causes:
+* You use an outdated browser that does not support the WebAssembly, the Web Crypto API or another required feature.
+* (The legacy version of) Edge [does not support the full Web Crypto API](https://github.com/PrivateBin/PrivateBin/issues/468#issuecomment-516299300) PrivateBin uses. To be exact, it misses PBKDF2 support. We recommend to switch to the new Chromium-based Edge instead.
 * [Tor Browser does disable WebAssembly by default.](https://github.com/PrivateBin/PrivateBin/issues/454)
 * and other browsers such as Chrome/Chromium-based ones [disable the Web Crypto API when an insecure connection is used](https://github.com/PrivateBin/PrivateBin/issues/441), i.e. e.g. when you access it over the net via HTTP instead of HTTPS. See [the already referenced FAQ entry](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
 
