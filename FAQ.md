@@ -15,6 +15,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [Can I upload/download the pastes with curl/wget/…?](#can-i-uploaddownload-the-pastes-with-curlwget)
   * [Why does not it load embedded images?](#why-does-not-it-load-embedded-images)
   * [Why does it show me an error about an insecure connection?](#why-does-it-show-me-an-error-about-an-insecure-connection)
+  * [Why does it show me the error "PrivateBin requires a modern browser to work"?](#why-does-it-show-me-the-error-privatebin-requires-a-modern-browser-to-work)
 * [Technical](#technical)
   * [What parts are or aren't encrypted in a paste?](#what-parts-are-or-arent-encrypted-in-a-paste)
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
@@ -106,9 +107,9 @@ You can also look at the release notes of PrivateBin to see what else changed.
 
 ### But JavaScript encryption is not secure!
 
-First, this is a statement, not a question. Second, we acknowledge this and are well aware that JavaScript can't provide the same level of security as other methods do, because you still need to trust the server administrator not to deliver manipulated scripts. That is why we explicitly mention this conceptual issue [in our Readme](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide).
+First, this is a statement, not a question. Second, we acknowledge this and are well aware that JavaScript can't provide the same level of security as other methods can do, because you still need to trust the server administrator not to deliver manipulated scripts. That is why we explicitly mention this conceptual issue [in our Readme](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide).
 
-However people have different security requirements and sometimes a fast way to send someone an encrypted message is needed. If you want to be secure against any attacks, we strongly recommend you to **host your own PrivateBin instance** and use transport encryption (HTTPS) to prevent any modification of the data sent and received by PrivateBin.
+However, people have different security requirements and sometimes a fast way to send someone an encrypted message is needed. If you want to be secure against any attacks, we strongly recommend you to **host your own PrivateBin instance** and use transport encryption (HTTPS) to prevent any modification of the data sent and received by PrivateBin.
 
 ### Can I upload/download the pastes with curl/wget/…?
 
@@ -138,13 +139,30 @@ This is a deliberate decision of the browser makers (for their reasoning, also s
 
 We will not be adding potentially problematic libraries to work around such an edge-case issue. As a server admin, you could manually do so by adjusting the PrivateBin templates to include another library, but this is done on your own risk.
 
+### Why does it show me the error "PrivateBin requires a modern browser to work"?
+
+Usuaklly this does happen, when some internal process, usually a part of creation or reading of a paste (i.e. encryption, compression or decryption) fails.
+
+In most cases, this happens, because [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) and/or the Web Crypto API has been disabled or is unavailable.  
+Internally, we use a WebAssembly library for compression, so when it is disabled you _cannot_ read compressed pastes (note that compression is used by default, so most pastes will likely be compressed). However, you can still _create_ pastes, as PrivateBin just does not compress them then.
+
+When the Web Crypto API is unavailable, PrivateBin cannot decrypt or encrypt pastes and as that is the core of what PrivateBin does, it just cannot work. See [the FAQ entry "Why does it show me an error about an insecure connection?"](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
+
+Here are cases, that are affected by this the corresponding causes:
+* You use an outdated browser that does not support the WebAssembly and/or the Web Crypto API.
+* Edge [does not support the full Web Crypto API](https://github.com/PrivateBin/PrivateBin/issues/468#issuecomment-516299300) PrivateBin uses. To be exact, it misses PBKDF2 support. We recommend to switch to the new Chromium-based Edge instead.
+* [Tor Browser does disable WebAssembly by default.](https://github.com/PrivateBin/PrivateBin/issues/454)
+* and other browsers such as Chrome/Chromium-based ones [disable the Web Crypto API when an insecure connection is used](https://github.com/PrivateBin/PrivateBin/issues/441), i.e. e.g. when you access it over the net via HTTP instead of HTTPS. See [the already referenced FAQ entry](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
+
+If you know another not yet documented case, where this error happens, feel free to create a new issue, or - if you already know the reason for the error - edit this FAQ entry to add it to the list above to document it.
+
 ## Technical
 
 ### What parts are or aren't encrypted in a paste?
 
 The following things are encrypted end-to-end in the browser, before the up- and after the download:
 - paste text (without formatting, which is done after decryption)
-- files
+- files and file names
 - user names, if used in a discussion comment
 - discussion comments
 
