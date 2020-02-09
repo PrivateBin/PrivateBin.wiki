@@ -51,7 +51,7 @@ Generally it is recommend to host your own instance of PrivateBin. You can do th
 
 If you cannot do this, you need to find a server that you trust. On the one hand this means you have to trust the server operator. For this a relative or friend may help you or even set up an instance.
 
-If you decide to use one of the sites listed in the [public directory](https://github.com/PrivateBin/PrivateBin/wiki/PrivateBin-Directory) you should check the technical measures the server administrator used, to decide if you can trust the server. Here is a small checklist:
+If you decide to use one of the sites listed in the [public directory](PrivateBin-Instances-Directory) you should check the technical measures the server administrator used, to decide if you can trust the server. Here is a small checklist:
 
 * Check if the server uses HTTPS in the address bar of your browser. On `https://privatebin.net/` you can see that it does, because the address starts with `https:`.
 * Enter the web address into https://www.ssllabs.com/ssltest/ and let it check the server. The site checks the HTTPS configuration. We recommend that servers have at least an **A rating**. If they have less, you might look for a better server. If they have A+ you are on a good site!

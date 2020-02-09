@@ -2,7 +2,7 @@ Welcome to the PrivateBin wiki! Depending on who you are and what you want to do
 
 ## I want to use PrivateBin
 
-Have a look at [the list of public PrivateBin](PrivateBin-Directory).
+Have a look at [the list of public PrivateBin](PrivateBin-Instances-Directory).
 If you also want to use it on your desktop/mobile phone you may have a look at our [clients list](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients).
 
 ## I am a server administrator wanting to setup PrivateBin
@@ -12,7 +12,7 @@ If you use Red Hat [here is another guide](Installation-on-Red-Hat-with-SELinux)
 
 If you have any issues with PrivateBin please at first have a look into [our FAQ](https://github.com/PrivateBin/PrivateBin/wiki/FAQ).
 
-If you have finished setting up your PrivateBin instance, you can add it to the [directory](https://github.com/PrivateBin/PrivateBin/wiki/PrivateBin-Directory).
+If you have finished setting up your PrivateBin instance, you can add it to the [directory](PrivateBin-Instances-Directory).
 You can also adjust the [design of your instance](Templates).
 
 ## I want to contribute to your project
