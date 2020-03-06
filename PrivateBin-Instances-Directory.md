@@ -4,9 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://bin.nixnet.services | :white_large_square: | :white_large_square: |
-http://bin.sielc.com.ar | :white_large_square: | :white_large_square: |
-https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, A+ on SSL Labs, No Logs, IPv6 ready
+https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
 https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark: | 
 https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fileuploads, pastes stored up to 1y, A+ on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.taiga-san.net&hideResults=on) and [Mozilla Observatory](https://observatory.mozilla.org/analyze/paste.taiga-san.net), A on [securityheaders](https://securityheaders.com/?q=paste.taiga-san.net&hide=on&followRedirects=on)
@@ -16,6 +14,7 @@ https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :hea
 https://zerobin.farcy.me | :heavy_check_mark: | :heavy_check_mark: | 
 https://snip.dssr.ch | :heavy_check_mark: | :heavy_check_mark: | File uploads up to 2 MiB, darkstrap theme, Switzerland => logs have to be kept for 6 months and handed to police on request by law
 https://bin.snopyta.org | :heavy_check_mark: | :heavy_check_mark: |  IPv6 ready, No IP Logs ![Status](https://img.shields.io/website/https/bin.snopyta.org.svg) ![Security Headers](https://img.shields.io/security-headers?url=https%3A%2F%2Fbin.snopyta.org) ![Mozilla Observatory](https://img.shields.io/mozilla-observatory/grade/bin.snopyta.org.svg)
+https://codewolke.net | :heavy_check_mark: | :white_large_square: | v1.3.3, dark theme, hosted in Germany ![Mozilla Observatory](https://img.shields.io/mozilla-observatory/grade/codewolke.net.svg)
 | https://paste.danielgorbe.com | :heavy_check_mark: | :white_large_square: | No log policy, Tor hidden service, see [/about.html](https://paste.danielgorbe.com/about.html) for more |
 https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | darkstrap theme
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security | No Logs | multilanguage
@@ -31,6 +30,8 @@ https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No I
 https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
 https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month
 https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.3.1
+https://bin.nixnet.services | :white_large_square: | :white_large_square: |
+http://bin.sielc.com.ar | :white_large_square: | :white_large_square: |
 https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults, Switzerland => logs have to be kept for 6 months and handed to police on request by law
 
 ## PrivateBin 1.2
