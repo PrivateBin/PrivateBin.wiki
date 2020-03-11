@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://paste.louifox.house | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.3, A+ on SSL Labs, No Logs, IPv6 Only
 https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.1, A+ on SSL Labs, No Logs, IPv6 ready
 https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
 https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark: | 
