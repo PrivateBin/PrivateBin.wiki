@@ -19,8 +19,8 @@ https://paste.clttr.info | :heavy_check_mark: | :white_large_square: | comments,
 | https://paste.danielgorbe.com | :heavy_check_mark: | :white_large_square: | No log policy, Tor hidden service, see [/about.html](https://paste.danielgorbe.com/about.html) for more, Country: FI |
 https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | darkstrap theme, Country: FR
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security, No Logs, multilanguage, Country: BE
-https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io
-https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square:
+https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io, Country: DE
+https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square: | Country: DE
 https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service
 https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square:
 https://bin.acquia.com | :heavy_check_mark: | :white_large_square:
