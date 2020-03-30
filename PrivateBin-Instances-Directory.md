@@ -21,13 +21,13 @@ https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | dark
 https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security, No Logs, multilanguage, Country: BE
 https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io, Country: DE
 https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square: | Country: DE
-https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service
-https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square:
-https://bin.acquia.com | :heavy_check_mark: | :white_large_square:
-https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | German, No IP Logs, modified darkstrap theme
-https://paste.dismail.de | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs & securityheaders.io & Mozilla Observatory
-https://paste.fossdaily.xyz | :heavy_check_mark: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme
-https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on)
+https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service, Country: CA
+https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square: | Country: CY
+https://bin.acquia.com | :heavy_check_mark: | :white_large_square: | Country: US
+https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | German, No IP Logs, modified darkstrap theme, Country: DE
+https://paste.dismail.de | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs & securityheaders.io & Mozilla Observatory, Country: DE
+https://paste.fossdaily.xyz | :heavy_check_mark: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme, Country: LT
+https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on), Country: DE
 https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
 https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month
 https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.3.1
