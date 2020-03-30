@@ -4,10 +4,10 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://paste.louifox.house | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.3, A+ on SSL Labs, No Logs, IPv6 Only Country: FR
-https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.1, A+ on SSL Labs, No Logs, IPv6 ready
-https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme
-https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark: | 
+https://paste.louifox.house | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.3, A+ on SSL Labs, No Logs, IPv6 Only, Country: FR
+https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.1, A+ on SSL Labs, No Logs, IPv6 ready, Country: DE
+https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme, Country: CA
+https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark: | Country: DE
 https://paste.taiga-san.net | :heavy_check_mark: | :heavy_check_mark: | 2 MiB fileuploads, pastes stored up to 1y, A+ on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.taiga-san.net&hideResults=on) and [Mozilla Observatory](https://observatory.mozilla.org/analyze/paste.taiga-san.net), A on [securityheaders](https://securityheaders.com/?q=paste.taiga-san.net&hide=on&followRedirects=on)
 https://vim.cx | :heavy_check_mark: | :heavy_check_mark: | No IP logs, File uploads up to 4MiB, A+ on [securityheaders](https://securityheaders.com/?q=https%3A%2F%2Fvim.cx&hide=on), [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=vim.cx&hideResults=on), etc.
 https://privatebin.at | :heavy_check_mark: | :heavy_check_mark: | [A+ on Mozilla Observatory](https://observatory.mozilla.org/analyze/privatebin.at), [A+ on SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.at), Darkstrap theme, not affiliated with the project developers
