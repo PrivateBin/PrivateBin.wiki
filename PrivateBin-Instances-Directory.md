@@ -28,25 +28,25 @@ https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | German,
 https://paste.dismail.de | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs & securityheaders.io & Mozilla Observatory, Country: DE
 https://paste.fossdaily.xyz | :heavy_check_mark: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme, Country: LT
 https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on), Country: DE
-https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme
-https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month
-https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.3.1
-https://bin.nixnet.services | :white_large_square: | :white_large_square: |
-http://bin.sielc.com.ar | :white_large_square: | :white_large_square: |
-https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults, Switzerland => logs have to be kept for 6 months and handed to police on request by law
+https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme, Country: DE
+https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month, Country: DE
+https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.3.1, Country: FR
+https://bin.nixnet.services | :white_large_square: | :white_large_square: | Country: DE
+http://bin.sielc.com.ar | :white_large_square: | :white_large_square: | Country: US
+https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults, Switzerland => logs have to be kept for 6 months and handed to police on request by law, Country: CH
 
 ## PrivateBin 1.2
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
-https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready
-https://paste.itworx-solutions.at/ | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1
-https://zb.zerosgaming.de | :heavy_check_mark: | :white_large_square: | 
-https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1
-https://paste.imirhil.fr | :heavy_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA,…
-https://paste.mondedie.fr | :heavy_check_mark: | :white_large_square: | French / Français, modified bootstrap theme
-https://paste.tecff.de | :heavy_check_mark: | :white_large_square:
-https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :heavy_check_mark: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service
+https://privatebin.gittermann1.de | :heavy_check_mark: | :heavy_check_mark: | pastes stored up to 1 year, 2MB File Uploads, Grade A+ on SSL-Labs, Serverlocation: Germany, ipv6-ready, Country: DE
+https://paste.itworx-solutions.at/ | :heavy_check_mark: | :heavy_check_mark: | Version 1.2.1, Country: DE
+https://zb.zerosgaming.de | :heavy_check_mark: | :white_large_square: | Country: FI
+https://bin.privacytools.io | :heavy_check_mark: | :white_large_square: | Version 1.2.1, Country: IT
+https://paste.imirhil.fr | :heavy_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA, Country: FR
+https://paste.mondedie.fr | :heavy_check_mark: | :white_large_square: | French / Français, modified bootstrap theme, Country: FR
+https://paste.tecff.de | :heavy_check_mark: | :white_large_square: | Country: DE
+https://anonbin.ml [.onion](http://anonbin3jjh5uc63.onion/) | :heavy_check_mark: | :white_large_square: | No logs, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=anonbin.ml), A+ rated on [securityheaders.io](https://securityheaders.com/?q=anonbin.ml&followRedirects=on), TOR hidden service, Country: US
 https://paste.warth-hofer.de | :heavy_check_mark: | :white_large_square: |  No IP Logs, HPKP, HSTS, DANE/TLSA, A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.warth-hofer.de&s=37.120.174.18&hideResults=on) and [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://verybin.com | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
 https://nopaste.xyz | :heavy_check_mark: | :white_large_square: | uses Cloudflare
