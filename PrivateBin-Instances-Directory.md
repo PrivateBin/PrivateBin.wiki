@@ -97,4 +97,4 @@ https://paste.scurvynet.com | 0.19 fork | :heavy_check_mark: | bootstrap theme, 
 https://n.wzm.me | 0.19 fork | :heavy_check_mark: | self-signed cert, custom theme
 http://0bin.net | Python rewrite | :white_large_square: | custom theme, file upload
 
-Want to add your instance to this list? Just edit this wiki page and add your site on top or send a message to support@privatebin.org.
+Want to add your instance to this list? Just edit this wiki page and add your site on top. You can also add instances without registration at https://privatebin.info/directory/ .
