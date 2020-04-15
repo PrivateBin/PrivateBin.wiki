@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://pb.florian2833z.de | :heavy_check_mark: | :white_large_square: | Version 1.3.4, A on SSL Labs, **TLSv1.3 only**, IPv6 + IPv4, Country: Germany -> logs have to be kept and handed to police on request by law, so please always **USE A VPN**
 https://paste.louifox.house | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.3, A+ on SSL Labs, No Logs, IPv6 Only, Country: FR
 https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.1, A+ on SSL Labs, No Logs, IPv6 ready, Country: DE
 https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme, Country: CA
