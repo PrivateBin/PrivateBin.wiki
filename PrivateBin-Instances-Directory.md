@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://pastebin.hot-chilli.net | :heavy_check_mark: | :white_large_square: | Version 1.3.3, Country: DE
 https://pb.florian2833z.de | :heavy_check_mark: | :white_large_square: | Version 1.3.4, A on SSL Labs, **TLSv1.3 only**, IPv6 + IPv4, **Infinite lifetime** of uploads, Country: Germany, NO access logs as of 21/04/2020 but please always **USE A VPN**
 https://paste.louifox.house | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.3, A+ on SSL Labs, No Logs, IPv6 Only, Country: FR
 https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.1, A+ on SSL Labs, No Logs, IPv6 ready, Country: DE
