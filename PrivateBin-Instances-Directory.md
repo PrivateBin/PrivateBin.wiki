@@ -17,6 +17,7 @@ https://0.jaegers.net (and) https://paste.jaegers.net| :heavy_check_mark: | :hea
 https://zerobin.farcy.me | :heavy_check_mark: | :heavy_check_mark: | Country: FR
 https://snip.dssr.ch | :heavy_check_mark: | :heavy_check_mark: | File uploads up to 2 MiB, darkstrap theme, Switzerland => logs have to be kept for 6 months and handed to police on request by law, Country: CH
 https://bin.snopyta.org | :heavy_check_mark: | :heavy_check_mark: |  IPv6 ready, No IP Logs ![Status](https://img.shields.io/website/https/bin.snopyta.org.svg) ![Security Headers](https://img.shields.io/security-headers?url=https%3A%2F%2Fbin.snopyta.org) ![Mozilla Observatory](https://img.shields.io/mozilla-observatory/grade/bin.snopyta.org.svg), Country: DE
+https://privatebin.rxyz.rocks | ✔️ | ✔️ | IPv6, no logs, [HSTS-preloaded](https://hstspreload.org/?domain=privatebin.rxyz.rocks), country: SE
 https://paste.clttr.info | :heavy_check_mark: | :white_large_square: | comments, dark theme, hosted in Germany ![Mozilla Observatory](https://img.shields.io/mozilla-observatory/grade/paste.clttr.info.svg), Country: DE
 | https://paste.danielgorbe.com | :heavy_check_mark: | :heavy_check_mark: | 1.3.4, SSL Labs: A+, No log policy, Tor hidden service, see [/about.html](https://paste.danielgorbe.com/about.html) for more, Country: FI |
 https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | darkstrap theme, Country: FR
