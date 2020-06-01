@@ -1,2 +1,0 @@
-At Our hospital daily many patients comes with various ophthalmology problems and our team handle all the patients with utmost care. After initial diagnosis doctor handle all the patients and meet individually. So at our center patient can share their problem with doctor without any hustle and get treated. 
-During Lockdown You Can Consult Us Online - +91 9815709777 or Visit Our Website - https://www.ranahealthcare.com/
