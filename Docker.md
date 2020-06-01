@@ -1,6 +1,6 @@
 Docker is one of multiple methods to containerize Linux applications. Linux containers combine an application and its dependencies into a package format that can easily be deployed onto native Linux environments or Linux VMs running on MacOS or Windows. Containers are especially valuable in making complex application stacks (like the Linux/Webserver/PHP one that PrivateBin requires) really easy to deploy and maintain.
 
-For Kubernetes deployments we also offer a [Helm chart](https://github.com/PrivateBin/helm-chart/blob/master/README.md#privatebin-helm-chart) that deploys the official docker image.
+For Kubernetes deployments we also offer a [Helm chart](https://privatebin.github.io/helm-chart/) that deploys the official docker image.
 
 ## Official PrivateBin maintained Docker images
 
