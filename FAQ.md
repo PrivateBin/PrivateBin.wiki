@@ -153,6 +153,7 @@ Here are cases, that are affected by this and the corresponding causes:
 * (The legacy version of) Edge [does not support the full Web Crypto API](https://github.com/PrivateBin/PrivateBin/issues/468#issuecomment-516299300) PrivateBin uses. To be exact, it misses PBKDF2 support. We recommend to switch to the new Chromium-based Edge instead.
 * [Tor Browser does disable WebAssembly by default.](https://github.com/PrivateBin/PrivateBin/issues/454)
 * and other browsers such as Chrome/Chromium-based ones [disable the Web Crypto API when an insecure connection is used](https://github.com/PrivateBin/PrivateBin/issues/441), i.e. e.g. when you access it over the net via HTTP instead of HTTPS. See [the already referenced FAQ entry](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
+* You are disabling first-party XHR requests using an extension like [uMatrix](https://github.com/gorhill/uMatrix).
 
 If you know another not yet documented case, where this error happens, feel free to create a new issue, or - if you already know the reason for the error - edit this FAQ entry to add it to the list above to document it.
 
