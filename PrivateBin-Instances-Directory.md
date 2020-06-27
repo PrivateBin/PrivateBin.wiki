@@ -4,6 +4,7 @@ Need a server to paste your texts? Here is a list of URLs to choose from (in not
 
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
+https://securebin.howtohack.xyz | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.4, No IP logs, File uploads up to 10MiB, pastes stored up to 5years, A+ on [Mozilla Observatory](https://observatory.mozilla.org/analyze/securebin.howtohack.xyz) and [SSL labs](https://www.ssllabs.com/ssltest/analyze?d=securebin.howtohack.xyz), A on [securityheaders](https://securityheaders.com/?followRedirects=on&hide=on&q=securebin.howtohack.xyz) and [CryptCheck](https://tls.imirhil.fr/https/securebin.howtohack.xyz), IPv6 ready, Country: NL
 https://paste.i2pd.xyz, [I2P](http://privatebin.i2p/) ([b32](http://e7qy5kc7ivqtnrbdn5ymx5nmbdedlrjkdchqmmkhud4ockrime5a.b32.i2p/)), [Yggdrasil](http://privatebin.ygg/) | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.4, A+ on SSL Labs, A- on Mozilla Observatory, No Logs, IPv6 ready, Support I2P and Yggdrasil (use Wyrd!), Country: FR
 https://pastebin.hot-chilli.net | :heavy_check_mark: | :white_large_square: | Version 1.3.4, Country: DE
 https://pb.florian2833z.de | :heavy_check_mark: | :white_large_square: | Version 1.3.4, A on SSL Labs, **TLSv1.3 only**, IPv6 + IPv4, **Infinite lifetime** of uploads, Country: Germany, NO access logs as of 21/04/2020 but please always **USE A VPN**
