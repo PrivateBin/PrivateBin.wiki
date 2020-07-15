@@ -33,7 +33,7 @@ https://www.systemli.org/paste/ | :heavy_check_mark: | :white_large_square: | Co
 https://bin.acquia.com | :heavy_check_mark: | :white_large_square: | Country: US
 https://paste.tech-port.de | :heavy_check_mark: | :white_large_square: | German, No IP Logs, modified darkstrap theme, Country: DE
 https://paste.dismail.de | :heavy_check_mark: | :white_large_square: | A+ on SSL Labs & securityheaders.io & Mozilla Observatory, Country: DE
-https://paste.fossdaily.xyz | :heavy_check_mark: | :white_large_square: | A+ on Mozilla Observatory, Darkstrap theme, Country: LT
+https://privatebin.fossdaily.xyz | :heavy_check_mark: | :heavy_check_mark: | ![Status](https://img.shields.io/website/https/privatebin.fossdaily.xyz.svg?style=flat-square) ![Mozilla Observatory](https://img.shields.io/mozilla-observatory/grade/privatebin.fossdaily.xyz.svg?style=flat-square) No access logs, IPv6, Dark theme, Country: AU
 https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No IP Logs, HSTS (preload), A+ rated on [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=paste.biocrafting.net&s=2a0a%3a51c0%3a0%3a2b%3a0%3a0%3a0%3a120&hideResults=on&latest) and A [securityheaders.io](https://securityheaders.com/?q=paste.biocrafting.net&followRedirects=on), Country: DE
 https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme, Country: DE
 https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month, Country: DE
