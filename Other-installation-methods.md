@@ -18,7 +18,7 @@ PrivateBin can be installed from a [Helm chart](https://privatebin.github.io/hel
 
 ## openSUSE
 
-PrivateBin can be installed as an RPM from the [Open Build Service](https://build.opensuse.org/package/show/home:gladiac:apps/privatebin).
+PrivateBin can be installed as an RPM from the [Open Build Service](https://build.opensuse.org/package/show/home:gladiac:apps/privatebin). It has been designed to run with php-fpm and is apparmor protected.
 
 ## Red Hat / CentOS
 
