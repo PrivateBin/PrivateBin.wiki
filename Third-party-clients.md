@@ -4,3 +4,4 @@ Here is a list of clients, which implement the [PrivateBin API](https://github.c
 * [cpaste](https://git.cryptomilk.org/projects/cpaste.git/tree/cpaste) (Python 3)
 * [privatebin-cli](https://github.com/amine7536/privatebin-cli) (nodejs)
 * [PrivateBin-Groovy](https://github.com/kkingsley-BF/PrivateBin-Groovy/blob/master/Paste.groovy) (Groovy)
+* [privatebin](https://github.com/gearnode/privatebin) (Golang)
