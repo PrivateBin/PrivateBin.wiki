@@ -7,7 +7,7 @@ The translation concept follows similar concepts as GNU gettext:
 
 ## TL;DR: How to translate
 
-You can use the webinterface provided at [Crowdin](https://crowdin.com/project/privatebin).
+You can use the webinterface provided at [Crowdin](https://crowdin.com/project/privatebin). The changes will be synched back into a branch in this project and a merge request will be raised for review.
 
 If you prefer to use a text editor and git, follow this process:
 
@@ -42,7 +42,9 @@ Many languages use plural forms and some even more then one. For number dependen
     [...]
     }
 
-Some languages can have more then one plural forms. Which form to use depending on a given number is [decided based on a formula](http://localization-guide.readthedocs.org/en/latest/l10n/pluralforms.html).
+Some languages can have more then one plural forms. Which form to use, depending on a given number, is [decided based on a formula](http://localization-guide.readthedocs.org/en/latest/l10n/pluralforms.html).
+
+Due to the way the Crowdin webinterface works, you will find multiple plural cases in all translations. In languages that don't use the additional ones, they can be left untranslated or replaced with one of the existing plural cases. These translations well be marked with a bracket explaining which case is intended for context, i.e. `(singular)`, `(1st plural)` - Please remove these brackets in the translated string.
 
 ### Gotchas
 
