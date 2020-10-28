@@ -28,7 +28,6 @@ https://privatebin.rxyz.rocks | :heavy_check_mark: | :heavy_check_mark: | IPv6, 
 https://paste.clttr.info | :heavy_check_mark: | :white_large_square: | comments, dark theme, hosted in Germany ![Mozilla Observatory](https://img.shields.io/mozilla-observatory/grade/paste.clttr.info.svg), Country: DE
 | https://paste.danielgorbe.com | :heavy_check_mark: | :heavy_check_mark: | 1.3.4, SSL Labs: A+, No log policy, Tor hidden service, see [/about.html](https://paste.danielgorbe.com/about.html) for more, Country: FI |
 https://pastebin.aquilenet.fr | :heavy_check_mark: | :white_large_square: | darkstrap theme, Country: FR
-https://privatebin.johnnybegood.fr | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs (https://www.ssllabs.com/ssltest/analyze.html?d=privatebin.johnnybegood.fr) & HSTS Security, No Logs, multilanguage, Country: BE
 https://pb.nwsec.de | :heavy_check_mark: | :white_large_square: | Let's Encrypt SSL, A rated on SSL Labs, A rated on securityheaders.io, Country: DE
 https://wtf.roflcopter.fr/paste/ | :heavy_check_mark: | :white_large_square: | Country: DE
 https://paste.nolsen.xyz | :heavy_check_mark: | :white_large_square: | No IP Logs, Available Tor Hidden Service, Country: CA
@@ -41,6 +40,7 @@ https://paste.biocrafting.net | :heavy_check_mark: | :white_large_square: | No I
 https://paste.wiidatabase.de | :heavy_check_mark: | :white_large_square: | German / Deutsch, modified darkstrap theme, Country: DE
 https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs: A+, securityheaders.io: A, max 1 month, Country: DE
 https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.3.1, Country: FR
+https://privatebin.devol.it | :heavy_check_mark: | :white_large_square: | Country: DE
 https://bin.nixnet.services | :white_large_square: | :white_large_square: | Country: DE
 http://bin.sielc.com.ar | :white_large_square: | :white_large_square: | Country: US
 https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults, Switzerland => logs have to be kept for 6 months and handed to police on request by law, Country: CH
