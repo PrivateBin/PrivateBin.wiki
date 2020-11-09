@@ -6,3 +6,4 @@ Here is a list of clients, which implement the [PrivateBin API](https://github.c
 * [PrivateBin-Groovy](https://github.com/kkingsley-BF/PrivateBin-Groovy/blob/master/Paste.groovy) (Groovy)
 * [privatebin](https://github.com/gearnode/privatebin) (Golang)
 * [Privatebin_PHP](https://github.com/cyvax/Privatebin_PHP) (PHP)
+* [PBinPHPCLI](https://github.com/r4sas/PBinPHPCLI/) (PHP)
