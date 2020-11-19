@@ -61,6 +61,7 @@ https://verybin.com | :heavy_check_mark: | :white_large_square: | Version 1.2.1,
 https://nopaste.xyz | :heavy_check_mark: | :white_large_square: | uses Cloudflare
 http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
 https://paste.chapril.org | :white_large_square: | :white_large_square: | 
+https://paste.elyday.net/ | :heavy_check_mark: | :white_large_square: | Version 1.2.1, Country: DE
 
 ## PrivateBin 1.1
 
