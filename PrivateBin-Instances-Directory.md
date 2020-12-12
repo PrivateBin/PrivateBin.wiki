@@ -14,7 +14,7 @@ https://pastebin.hot-chilli.net | :heavy_check_mark: | :white_large_square: | Ve
 https://pb.florian2833z.de | :heavy_check_mark: | :white_large_square: | Version 1.3.4, A on SSL Labs, **TLSv1.3 only**, IPv6 + IPv4, **Infinite lifetime** of uploads, Country: Germany, NO access logs as of 21/04/2020 but please always **USE A VPN**
 https://pastemo.com | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.4, A+ on Mozilla Observatory, A+ on SSL Labs, Country: US
 https://paste.louifox.house | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.3, A+ on SSL Labs, No Logs, IPv6 Only, Country: FR
-https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.1, A+ on SSL Labs, No Logs, IPv6 ready, Country: DE
+https://bin.moritz-fromm.de | :heavy_check_mark: | :heavy_check_mark: | Version 1.3.4, A+ on SSL Labs, No Logs, IPv6 ready, Country: DE
 https://paste.fizi.ca | :heavy_check_mark: | :heavy_check_mark: | darkstrap theme, Country: CA
 https://pastebin.grey.pw/ | :heavy_check_mark: | :heavy_check_mark: | Country: DE
 https://paste.tuxcloud.net | :heavy_check_mark: | :white_large_square: | Version 1.3.3, No Logs, Country: CZ
