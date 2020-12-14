@@ -73,6 +73,8 @@ If these requirements are fulfilled, you may consider to use it. If you addition
 
 For server admins we do actually [provide a way](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#urlshortener) to integrate an URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance and with the same security considerations as the PrivateBin instance itself. Open-source software for this is available, e.g. [YOURLS](https://yourls.org/).
 
+For additional information on URL shortener security and usage, read issue [#725](https://github.com/PrivateBin/PrivateBin/issues/725). 
+
 ### How can I delete a paste?
 
 If you are a user of PrivateBin: When you create a paste, apart from the link to the new paste, also a delete link is displayed that you can copy and store for later, in case you want to delete the paste again.
