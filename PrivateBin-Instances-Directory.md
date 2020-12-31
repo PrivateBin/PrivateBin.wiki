@@ -43,7 +43,7 @@ https://paste.itefix.net | :heavy_check_mark: | :white_large_square: | SSL Labs:
 https://bin.infini.fr | :heavy_check_mark: | :white_large_square: | Version 1.3.1, Country: FR
 https://privatebin.devol.it | :heavy_check_mark: | :white_large_square: | Country: DE
 https://bin.nixnet.services | :white_large_square: | :white_large_square: | Country: DE
-http://bin.sielc.com.ar | :white_large_square: | :white_large_square: | Country: US
+https://bin.sielc.com.ar | :heavy_check_mark: | :heavy_check_mark: | Max 2 month, no file uploads, Country: US
 https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults, Switzerland => logs have to be kept for 6 months and handed to police on request by law, Country: CH
 
 ## PrivateBin 1.2
