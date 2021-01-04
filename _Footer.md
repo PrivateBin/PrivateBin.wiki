@@ -1,1 +1,1 @@
-Copyright 2020 by wiki contributors. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Copyright 2021 wiki contributors. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
