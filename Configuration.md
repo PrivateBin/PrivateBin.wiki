@@ -16,6 +16,12 @@ The `name` option allows you to replace the default "PrivateBin" title on the we
 
 If no `name` is set, the built in "PrivateBin" title will be used.
 
+### basepath
+
+The full URL, with the domain name and directories that point to the PrivateBin files. For example, if your instance is accessed at `https://privtebin.example.com/` or `https://example.com/privatebin/` that is what you'd have to set it to.
+
+The instance will work without this setting, but it is required to allow Opengraph images to be displayed on social networks, when a link is shared on such a site.
+
 ### discussion / opendiscussion
 
 The `discussion` option enables or disables the discussion feature, defaults to true.
