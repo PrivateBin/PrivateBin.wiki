@@ -43,6 +43,7 @@ https://privatebin.devol.it | :heavy_check_mark: | :white_large_square: | Countr
 https://bin.nixnet.services | :white_large_square: | :white_large_square: | Country: DE
 https://bin.sielc.com.ar | :heavy_check_mark: | :heavy_check_mark: | Max 2 month, no file uploads, Country: US
 https://privatebin.net | :heavy_check_mark: | :white_large_square: | Official release demo site, all settings on defaults, Switzerland => logs have to be kept for 6 months and handed to police on request by law, Country: CH
+https://short.cx | :white_large_square: | :white_large_square: | Country: DE / URL Shortener linked
 
 ## PrivateBin 1.2
 
