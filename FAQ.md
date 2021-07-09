@@ -71,7 +71,7 @@ If you use an URL shortener, we recommend that you set a password and/or use a s
 
 If these requirements are fulfilled, you may consider to use it. If you additionally selected to destroy the PrivateBin on the first visit (burn after reading) or you did set a strong password on your paste (see [this question](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)), you can be fairly sure that nobody intercepts your message.
 
-For server admins we do actually [provide a way](../Configuration#urlshortener) to integrate an URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance and with the same security considerations as the PrivateBin instance itself. Open-source software for this is available, e.g. [YOURLS](https://yourls.org/).
+For server admins we do actually [provide a way](./Configuration#urlshortener) to integrate an URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance and with the same security considerations as the PrivateBin instance itself. Open-source software for this is available, e.g. [YOURLS](https://yourls.org/).
 
 For additional information on URL shortener security and usage, read issue [#725](https://github.com/PrivateBin/PrivateBin/issues/725). 
 
@@ -117,7 +117,7 @@ However, people have different security requirements and sometimes a fast way to
 
 You cannot do it that easily, because the whole purpose of PrivateBin is to encrypt the pastes. And this is done in your browser using JavaScript.
 
-You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](../API). We do also provide a [A proof-of-concept CLI client](https://github.com/PrivateBin/PrivateBin-Cli) that does this.
+You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](./API). We do also provide a [A proof-of-concept CLI client](https://github.com/PrivateBin/PrivateBin-Cli) that does this.
 
 ### Why does not it load embedded images?
 
@@ -130,7 +130,7 @@ However, you can ask your server admin to change the CSP of the PrivateBin insta
 You may have seen the following message:
 > This website is using an insecure connection! Please only use it for testing.
 
-If so, you accessed the PrivateBin instance over an insecure connections, such as plain HTTP. See the Readme [describing what PrivateBin cannot provide](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide) to understand why a secure connection (that ensures [integrity](../Information_security#Integrity)) is required.
+If so, you accessed the PrivateBin instance over an insecure connections, such as plain HTTP. See the Readme [describing what PrivateBin cannot provide](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide) to understand why a secure connection (that ensures [integrity](./Information_security#Integrity)) is required.
 
 In most scenarios, the server admin can fix this by [setting up HTTPS, which we have another FAQ entry for](#how-should-i-setup-https).
 Note that in some rare cases, a connection can be secure even if you use HTTP. (such as when using [onion services](https://en.wikipedia.org/wiki/Onion_services)) PrivateBin automatically tries to detect these and do not show this warning in such a case.
@@ -240,13 +240,13 @@ There are many guides and test tools, which may help you how to setup HTTPS. Her
 
 ### How can I change the "PrivateBin" name used on the website?
 
-If you just want to change the name and it should be the same in all languages, just set the [option `name` in your configuration file](../Configuration#name).
+If you just want to change the name and it should be the same in all languages, just set the [option `name` in your configuration file](./Configuration#name).
 
-If you would also like to change other texts or links, you should change the [translation](../Translation) files in the `i18n/` folder. The title, the "Ignorance is bliss" motto and the message explaining about the project are right at the top of those files. This way you can have your very own English "FishBin", German "FischEimer" and Chinese "鱼缸" all on one site.
+If you would also like to change other texts or links, you should change the [translation](./Translation) files in the `i18n/` folder. The title, the "Ignorance is bliss" motto and the message explaining about the project are right at the top of those files. This way you can have your very own English "FishBin", German "FischEimer" and Chinese "鱼缸" all on one site.
 
 ### How to fix "There is no suitable CSPRNG installed on your system"?
 
-This error means you do not have a cryptographically secure random number generator available on your system. This is a [requirement](../Installation#requirements) of PrivateBin for security reasons.
+This error means you do not have a cryptographically secure random number generator available on your system. This is a [requirement](./Installation#requirements) of PrivateBin for security reasons.
 
 If you think you have at least one secure CSPRNG installed, you can use the following test script to check which secure PRNG you actually support:
 ```php
@@ -292,7 +292,7 @@ Similarly, if you encounter problems with `email-decode.min.js` you've enabled "
 
 ### How to make PrivateBin work when I have changed some JavaScript files?
 
-When changing the JS files (or adding new ones) you need to [regenerate the SRI hashes](../Development#subresource-integrity-for-javascript-resources) in your template, so that they match the updated files.
+When changing the JS files (or adding new ones) you need to [regenerate the SRI hashes](./Development#subresource-integrity-for-javascript-resources) in your template, so that they match the updated files.
 
 If you didn't change the JS files intentionally, there might be someone/something interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
 
@@ -352,4 +352,4 @@ PrivateBin does not have a concept of access control in itself, but a read-only 
 * **Method 3:** This is the most secure method, but also the most complex. You could run 2 instances of PrivateBin, one which is protected behind some basic authentication or an obscure URL, and another which runs as a user which doesn't have filesystem/database write access. Both can use the same install files but you can use the `CONFIG_PATH` environment variable to configure each one as necessary. The rewriting of URLs would have to be done in your web server.
 
 See [here](https://github.com/PrivateBin/PrivateBin/issues/136#issuecomment-261516434) for a longer discussion around restricting users uploading pastes.
-See the wiki page “[Restrict upload using NGINX](../Restrict-upload-using-NGINX)” for an exemplary explanation on how to achieve the method that is descried as “Method 2” above using cookies and nginx.
+See the wiki page “[Restrict upload using NGINX](./Restrict-upload-using-NGINX)” for an exemplary explanation on how to achieve the method that is descried as “Method 2” above using cookies and nginx.
