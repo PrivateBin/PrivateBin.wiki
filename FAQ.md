@@ -352,3 +352,4 @@ PrivateBin does not have a concept of access control in itself, but a read-only 
 * **Method 3:** This is the most secure method, but also the most complex. You could run 2 instances of PrivateBin, one which is protected behind some basic authentication or an obscure URL, and another which runs as a user which doesn't have filesystem/database write access. Both can use the same install files but you can use the `CONFIG_PATH` environment variable to configure each one as necessary. The rewriting of URLs would have to be done in your web server.
 
 See [here](https://github.com/PrivateBin/PrivateBin/issues/136#issuecomment-261516434) for a longer discussion around restricting users uploading pastes.
+See the wiki page “[Restrict upload using NGINX](https://github.com/PrivateBin/PrivateBin/wiki/Restrict-upload-using-NGINX)” for an exemplary explanation on how to achieve the method that is descried as “Method 2” above using cookies and nginx.
