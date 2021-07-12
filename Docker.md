@@ -6,12 +6,12 @@ For Kubernetes deployments we also offer a [Helm chart](https://privatebin.githu
 
 ### PrivateBin instance ([privatebin/nginx-fpm-alpine](https://hub.docker.com/r/privatebin/nginx-fpm-alpine/))
 
-This container images provides a secured, preconfigured nginx and php-fpm based PrivateBin installation of the latest stable release. It is based on the php/fpm-alpine image, using the latest stable PHP release.
+This container images provides a secured, preconfigured nginx and php-fpm based PrivateBin installation of the latest stable release. It is based on the Alpine image and it's packaged PHP and nginx versions.
 
 You can fetch and run the image from the docker hub like this:
 
 ```bash
-docker run -d --restart="always" --read-only -p 8080:8080 -v privatebin-data:/srv/data privatebin/nginx-fpm-alpine:1.3.1
+docker run -d --restart="always" --read-only -p 8080:8080 -v privatebin-data:/srv/data privatebin/nginx-fpm-alpine:1.3.5
 ```
 
 The parameters in detail:
@@ -25,7 +25,7 @@ The parameters in detail:
 In case you want to use a customized [conf.php](https://github.com/PrivateBin/PrivateBin/blob/master/cfg/conf.sample.php) file, for example one that has file uploads enabled or that uses a different template, add the file as a second volume:
 
 ```bash
-docker run -d --restart="always" --read-only -p 8080:8080 -v conf.php:/srv/cfg/conf.php:ro -v privatebin-data:/srv/data privatebin/nginx-fpm-alpine:1.3.1
+docker run -d --restart="always" --read-only -p 8080:8080 -v conf.php:/srv/cfg/conf.php:ro -v privatebin-data:/srv/data privatebin/nginx-fpm-alpine:1.3.5
 ```
 
 Note: The `Filesystem` data storage is supported out of the box. The image includes PDO modules for MySQL and SQLite, required for the `Database` one, but you still need to keep the /srv/data persisted for the server salt and the traffic limiter.
@@ -55,23 +55,6 @@ docker run --rm --read-only -v ~/PrivateBin:/srv:ro privatebin/unit-testing phpu
 docker run --rm --read-only -v ~/PrivateBin:/srv:ro privatebin/unit-testing mocha
 ```
 
-### Janitor image with Cloud9 and Theia WebIDE ([janitortechnology/privatebin](https://hub.docker.com/r/janitortechnology/privatebin/))
-
-[Janitor](https://janitor.technology/) offers a range of container images that let you easily start developing in a project. If you already have a Janitor account, you will now find the image in the project and can start it on the website and access the Cloud9 IDE. Check the menu "Run", "Run configurations" for important tasks like updating the checked out git repo, launching the unit tests (phpunit, mocha or all at once) and submit a merge request when done.
-
-You can also launch the container locally without needing any account at Janitor. You can fetch and run the image from the docker hub like this:
-
-```bash
-docker run -d -p 127.0.0.1:8080:80 -p 127.0.0.1:8089:8089 -p 127.0.0.1:8090:8090 janitortechnology/privatebin /usr/bin/supervisord
-```
-
-The parameters in detail:
-
-- `-p 127.0.0.1:8080:80` - This exposes the nginx webserver. You can access a live preview of your changes using any browser by accessing http://localhost:8080/
-- `-p 127.0.0.1:8089:8089` - This exposes the Cloud9 WebIDE. You can access the Cloud9 WebIDE to do your changes using any browser by accessing http://localhost:8089/
-- `-p 127.0.0.1:8090:8090` - This exposes the Theia WebIDE. You can access a live preview of your changes using any browser by accessing http://localhost:8090/
-- `-d` - Launch the image in the background. Use `docker ps` to list the image's name and `docker stop [insert name here]` to stop the container when done.
-
 ## Third-Party maintained Docker images
 
 If you want to add your own PrivateBin image, please feel free to add it to the list. We will occasionally check these if they got updated after releases or PHP security fixes and may remove them if we get the impression they are not maintained any more. It would be nice to have different options to choose from like Apache with mod-php, Debian Slim or CentOS based images.
@@ -80,8 +63,8 @@ You can find many more [PrivateBin images in the docker hub](https://hub.docker.
 
 ### Jeroen Geusebroek's PrivateBin ([jgeusebroek/privatebin](https://hub.docker.com/r/jgeusebroek/privatebin/))
 
-A very small (22 MiB) image, based on Alpine (latest) and Alpine's packaged PHP and nginx versions.
+A very small (22 MiB) image, based on Alpine and it's packaged PHP and nginx versions.
 
 ### Hoellen's PrivateBin ([hoellen/privatebin](https://hub.docker.com/r/hoellen/privatebin/))
 
-A still maintained fork of @Wonderfall's popular docker image collection. Based on Alpine (3.8) and it compiles it's own nginx and php-fpm binaries from source.
+A still maintained fork of @Wonderfall's popular docker image collection. Based on Alpine and it compiles it's own nginx and php-fpm binaries from source.
