@@ -97,21 +97,15 @@ These two CI tools can detect more complex patterns in code changes and they pre
 
 Amongst detected issues are known security risks, overly complex methods that may need refactoring, duplication in need of DRYing. Unit test coverage is also considered, so please consider including tests covering all new branches in any added logic. Simpler code is automatically higher scored.
 
-### TravisCI
+### Github Actions
 
-We use Travis to run PHP unit tests (using phpunit) on all supported PHP versions, ensuring no changes requiring raising the minimum version accidentally. In general we try to support even older PHP versions, as long as we don't absolutely need a certain versions feature for core functionality.
+We use Github Actions to run PHP unit tests (using phpunit) on all supported PHP versions, ensuring no changes requiring raising the minimum version accidentally. In general we try to support even older PHP versions, as long as we don't absolutely need a certain versions feature for core functionality.
 
-Travis also runs our JS unit tests (using mocha / jsVerify) in all of these environments. These focus on functional tests as they run in nodejs and an emulated DOM environment. At this time we don't run browser compatibility tests.
+Actions also runs our JS unit tests (using mocha / jsVerify). These focus on functional tests as they run in nodejs and an emulated DOM environment. At this time we don't run browser compatibility tests.
 
 ## Tools & workflow
 
-Of course every developer will use the tools he/she likes and knows best.
-
-### Cloud9 IDE
-
-We do offer a [Janitor](https://janitor.technology/) [Docker container](https://hub.docker.com/r/janitortechnology/privatebin/) for those that would like to use the Cloud9 IDE or just do a small change without having to set up a full development environment. This container can also be used offline in Docker, without a Janitor account.
-
-It includes the Cloud9 IDE, a webserver for a live preview of all changes and the full unit testing stack.
+Of course every developer will use the tools they like and know best.
 
 ### Unit Tests
 
@@ -181,6 +175,5 @@ If you do not have php runtime in your local development environment, there are 
 
 1. You may run `openssl dgst -sha512 -binary js/privatebin.js | openssl enc -base64` from the project main folder to generate SRI. This method is preferred when your development environment is Linux based. You may find this method does not work properly on Windows even if you have WSL installed, this is because your git configuration maybe converting line ending between windows style (CRLF) and Unix style (LF).
 2. You may run `fetch('/js/privatebin.js').then(r => r.blob()).then(b => b.arrayBuffer()).then(t => crypto.subtle.digest('SHA-512', t)).then(hab => console.log(btoa(String.fromCharCode(...new Uint8Array(hab)))))` directly from your browser web console to generate SRI, after you navigate to your server with modified code deployed. This method is guaranteed to work across the platforms but require your own valid deployment available.
-
 
 Of course you can also manually adjust the hashes in the template files. For more information how to do this [have a look at this article](https://scotthelme.co.uk/subresource-integrity/) or e.g. use [some online generator](https://www.srihash.org/).
