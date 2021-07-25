@@ -47,11 +47,12 @@ _____
 **_STIMS_** 
 
 EUTYLONE: 
-1G/$25 
-5G/$100 
-10G/$150 
++1G/$25 
++5G/$100 
++10G/$150 
 
-3MMC: $50/.5g 
+3MMC:
++$50/.5g 
 
 ASK ABOUT VIP MENU ITEMS. 
 
