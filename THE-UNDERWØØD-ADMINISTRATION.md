@@ -1,4 +1,4 @@
-
+## ### 
 
 ##WELCOME TO THE UNDERWØØD BIN
 ****
@@ -244,6 +244,8 @@ Nerds Ropes-
 500mg/$13
 600mg/$15
 Nerds Mini Bites 600mg: $10
-Stoner Patch Kids 
-Watermelon 500mg:
-Strawberry:$20 Stoner Patch- Tropical Flavor 350mg: $15 Gushers: $15 Sour Air Head Bites: 500mg: $20 #CBD PAIN RELIEF & RELAXING CREAM 300mg and 600mg 1 ounce $15/ $25 2 ounces $25/ $35 3 ounces $35/ $45 4 ounces $45/ $55 (Pricing available for larger amounts) #CBD OIL EXTRA STR Bath Bombs available in: 300mg $10 (small) $14 (medium) $18 (large) 500mg $12 (small) $16 (medium) $20(large) If you find yourself in a place where you may need help and are Unsure what to do, feel free reach out anytime. I have the resources and Relationships to push you in the right direction and get you the help you need Regardless where you're at, everything stays confidential and I recieve Zero referral or kickback fees.... please be careful who you choose to accept help From because the majority are motivated by money and your health is not something to Be considered. I'm not a medical professional and I'm not offering anything except the resources to get you help. All items listed are novelties for research purposes only. Not for human or animal consumption.
+Stoner Patch Kids: 500mg - $15
+Watermelon
+Strawberry
+Tropical Flavor 
+Gushers: $15 Sour Air Head Bites: 500mg: $20 #CBD PAIN RELIEF & RELAXING CREAM 300mg and 600mg 1 ounce $15/ $25 2 ounces $25/ $35 3 ounces $35/ $45 4 ounces $45/ $55 (Pricing available for larger amounts) #CBD OIL EXTRA STR Bath Bombs available in: 300mg $10 (small) $14 (medium) $18 (large) 500mg $12 (small) $16 (medium) $20(large) If you find yourself in a place where you may need help and are Unsure what to do, feel free reach out anytime. I have the resources and Relationships to push you in the right direction and get you the help you need Regardless where you're at, everything stays confidential and I recieve Zero referral or kickback fees.... please be careful who you choose to accept help From because the majority are motivated by money and your health is not something to Be considered. I'm not a medical professional and I'm not offering anything except the resources to get you help. All items listed are novelties for research purposes only. Not for human or animal consumption.
