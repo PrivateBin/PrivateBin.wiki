@@ -15,7 +15,7 @@ K S-ISO IS BACK IN STOCK FOR ALL MY DISSO GUYS!!!
 Free preroll with every first order upon request only.
 
 More offers below, so please read entire bin before ordering.
-
+____
 _**CONTACT**_:
 
 **WICKR**: drankunderwøød1
@@ -27,17 +27,17 @@ SEND ALL ORDERS TO DRANKUNDERWOOD@PROTONMAIL.COM
 ONLY FROM FROM PROTONMAIL ACCOUNT OR YOUR EMAIL WILL NOT BE VIEWED.
 
 $10 SHIPPING FEE FOR ORDERS UNDER $160
-
+_____
 PLEASE ONLY PUT TODAYS DATE and/or YOUR HANDLE IN THE SUBJECT LINE.
 
 ``**_PLEASE KEEP YOUR ORDER FORMAT AS FOLLOWS_**``
 
--Name: XXXXX
--Date: X/XX/XX
--Referred by: XXXXXX
--Mailing Address:XXXXXX
--Order: XXXXXX
--Total: XXXXXX
+* -Name: XXXXX
+* -Date: X/XX/XX
+* -Referred by: XXXXXX
+* -Mailing Address:XXXXXX
+* -Order: XXXXXX
+* -Total: XXXXXX
 
 I will respond with a btc address, packs are typically shipped the following day. Many times I can get it out same day and sometimes it takes a day or 2 longer but I will let you know at the time of ordering.
 
@@ -248,4 +248,12 @@ Stoner Patch Kids: 500mg - $15
 Watermelon
 Strawberry
 Tropical Flavor 
-Gushers: $15 Sour Air Head Bites: 500mg: $20 #CBD PAIN RELIEF & RELAXING CREAM 300mg and 600mg 1 ounce $15/ $25 2 ounces $25/ $35 3 ounces $35/ $45 4 ounces $45/ $55 (Pricing available for larger amounts) #CBD OIL EXTRA STR Bath Bombs available in: 300mg $10 (small) $14 (medium) $18 (large) 500mg $12 (small) $16 (medium) $20(large) If you find yourself in a place where you may need help and are Unsure what to do, feel free reach out anytime. I have the resources and Relationships to push you in the right direction and get you the help you need Regardless where you're at, everything stays confidential and I recieve Zero referral or kickback fees.... please be careful who you choose to accept help From because the majority are motivated by money and your health is not something to Be considered. I'm not a medical professional and I'm not offering anything except the resources to get you help. All items listed are novelties for research purposes only. Not for human or animal consumption.
+
+Gushers: $15 
+Sour Air Head Bites: 500mg: $20 
+
+#CBD PAIN RELIEF CREAM 300mg and 600mg 1 ounce $15/ $25 2 ounces $25/ $35 3 ounces $35/ $45 4 ounces $45/ $55 (Pricing available for larger amounts) 
+
+#CBD OIL EXTRA STR Bath Bombs available.
+
+If you find yourself in a place where you may need help and are Unsure what to do, feel free reach out anytime. I have the resources and Relationships to push you in the right direction and get you the help you need Regardless where you're at, everything stays confidential and I recieve Zero referral or kickback fees.... please be careful who you choose to accept help From because the majority are motivated by money and your health is not something to Be considered. I'm not a medical professional and I'm not offering anything except the resources to get you help. All items listed are novelties for research purposes only. Not for human or animal consumption.
