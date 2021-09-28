@@ -2,7 +2,7 @@ Welcome to the PrivateBin wiki! Depending on who you are and what you want to do
 
 ## I want to use PrivateBin
 
-Have a look at [the list of public PrivateBin](PrivateBin-Instances-Directory).
+Have a look at [the list of public PrivateBin](https://privatebin.info/directory/).
 If you also want to use it on your desktop/mobile phone you may have a look at our [clients list](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients).
 
 ## I am a server administrator wanting to setup PrivateBin
