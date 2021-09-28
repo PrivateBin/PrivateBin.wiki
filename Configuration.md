@@ -130,7 +130,7 @@ or
 
 3. For Polr, the configured value of urlshortener should be formated like following:
 
-`https://polrproject.org/api/v2/action/shorten?key=12345&custom_ending=privatebin&is_secret=false&url=`
+`https://polrproject.org/api/v2/action/shorten?key=12345&response_type=json&url=`
 
 4. For Bit.ly(API V3 will be deactivated on March 1, 2020), the configured value of urlshortener should be formated like following:
 
