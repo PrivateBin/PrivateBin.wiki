@@ -4,6 +4,8 @@ This is a neat and effective way to restrict paste uploading using NGINX without
 ## Approach
 An authentication page is created using NGINX, which, if provided with the correct credentials, will set a cookie with a secret key. All POST requests to the server are restricted using NGINX and only allowed if this secret key is provided. This allows viewing pastes by anyone but not uploading.
 
+Alternative methods/solutions [are described in this FAQ question](FAQ#how-can-i-link-to-a-read-only-mode-where-users-cant-submit-pastes).
+
 ## Setup
 1. Create your credentials file at: `/etc/nginx/.htpasswd`. You can use the [htpasswd](https://linux.die.net/man/1/htpasswd) tool, tutorial [here](https://www.cyberciti.biz/faq/create-update-user-authentication-files/).
 2. Use the following NGINX configuration, make sure you replace `server_name` and configure HTTPS:
