@@ -286,9 +286,19 @@ More details on Google Chromes Data Saver mode on Android can be found at [Googl
 
 ### How to make PrivateBin work when using Cloudflare for DDoS protection?
 
-Cloudflare works as a reverse proxy in front of your webserver. Apart from protecting your site against DDoS it acts as a man-in-the-middle even for HTTPS sites and by default tries to optimize your site for faster loading. Part of that optimization (currently) breaks our [SRI](https://scotthelme.co.uk/subresource-integrity/) used to ensure that your JS files don't get modified (actually it works as intended as Cloudflare _does_ modify them). It has been reported that **disabling the "rocket loader" feature** in Cloudflare solves this issue.  If you don't want to disable "Rocket Loader" site wide, then you can disable it on a per page basis by **adding the "Disable Performance" rule** to that page only, this will turn off "Minification, Rocket Loader, Mirage and Polish". Once done, **don't forget to purge Cloudflare's cache**.
+Cloudflare works as a reverse proxy in front of your webserver. Apart from protecting your site against DDoS it acts as a man-in-the-middle even for HTTPS sites and by default tries to optimize your site for faster loading. Part of that optimization (currently) breaks our [SRI](https://scotthelme.co.uk/subresource-integrity/) used to ensure that your JS files don't get modified (actually it works as intended as Cloudflare _does_ modify them).
 
-Similarly, if you encounter problems with `email-decode.min.js` you've enabled "email obfuscation" for your site in Cloudflare. In that case you will need to create a page rule for your PrivateBin URL to disable "email obfuscation". 
+To make PrivateBin work with Cloudflare you must explicitly tell it to not modify the javascript file by serving them with a specific header. Here an example of nginx configuration with the `no-transform` property in the `Cache-Control` header.
+
+```nginx
+    location ~ \.js$ {
+        # no-transform tells Cloudflare and others to not change the content of
+        # the file and thus breaking SRI.
+        # https://developers.cloudflare.com/cache/about/cache-control#other
+        add_header Cache-Control "public, max-age=3600, must-revalidate, no-transform";
+        try_files $uri $uri/ =404;
+    }
+```
 
 ### How to make PrivateBin work when I have changed some JavaScript files?
 
