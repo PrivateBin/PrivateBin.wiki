@@ -148,7 +148,7 @@ Before PrivateBin version 1.0 the `cipher_mode` was "ccm", from version 1.0 onwa
 
 This format uses 1000 iterations for key derivation when creating new messages, but it can read messages with a higher iteration count.
 
-```json
+```
 kdf_iterations = 1000
 cipher_data = {"iv": cipher_iv,
                "v": 1,
