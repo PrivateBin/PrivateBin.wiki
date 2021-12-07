@@ -148,17 +148,19 @@ Before PrivateBin version 1.0 the `cipher_mode` was "ccm", from version 1.0 onwa
 
 This format uses 1000 iterations for key derivation when creating new messages, but it can read messages with a higher iteration count.
 
-    kdf_iterations = 1000
-    cipher_data = {"iv": cipher_iv,
-                   "v": 1,
-                   "iter": kdf_iterations,
-                   "ks": kdf_key_size,
-                   "ts": cipher_tag_size,
-                   "mode": cipher_mode,
-                   "adata": cipher_associated_data,
-                   "cipher": cipher_algo,
-                   "salt": kdf_salt,
-                   "ct": cipher_text}
+```json
+kdf_iterations = 1000
+cipher_data = {"iv": cipher_iv,
+               "v": 1,
+               "iter": kdf_iterations,
+               "ks": kdf_key_size,
+               "ts": cipher_tag_size,
+               "mode": cipher_mode,
+               "adata": cipher_associated_data,
+               "cipher": cipher_algo,
+               "salt": kdf_salt,
+               "ct": cipher_text}
+```
 
 ## Legacy Format (ZeroBin)
 
