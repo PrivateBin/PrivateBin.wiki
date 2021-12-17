@@ -136,7 +136,13 @@ or
 
 `https://api-ssl.bitly.com/v3/shorten?access_token=12345&longUrl=`
 
-You _must_ enable CORS support if you choose self hosted solution.
+You _must_ enable CORS support if you choose self hosted solution. Taking Nginx as an example, this can be done by setting a header in PHP-related fields in YOURLS' Nginx conf, like this:
+
+```bash
+location ~ \.php$ {
+    add_header Access-Control-Allow-Origin "https://your.privatebin.domain" always;
+}
+```
 
 **The value of urlshortener will be accessible within PrivateBin users' browser, handle with caution.**
 
