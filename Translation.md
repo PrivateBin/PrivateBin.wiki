@@ -7,7 +7,7 @@ The translation concept follows similar concepts as GNU gettext:
 
 ## TL;DR: How to translate
 
-You can use the webinterface provided at [Crowdin](https://crowdin.com/project/privatebin). The changes will be synched back into a branch in this project and a merge request will be raised for review.
+**You can use the webinterface provided at [Crowdin](https://crowdin.com/project/privatebin).** The changes will be synched back into a branch in this project and a merge request will be raised for review.
 
 If you prefer to use a text editor and git, follow this process:
 
