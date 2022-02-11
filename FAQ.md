@@ -20,6 +20,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [What parts are or aren't encrypted in a paste?](#what-parts-are-or-arent-encrypted-in-a-paste)
   * [How can I securely clone/download your project?](#how-can-i-securely-clonedownload-your-project)
   * [How should I setup HTTPS?](#how-should-i-setup-https)
+  * [The dark syntax highlighting looks broken, how can I fix that?](#the-dark-syntax-highlighting-looks-broken-how-can-i-fix-that)
   * [How can I change the "PrivateBin" name used on the website?](#how-can-i-change-the-privatebin-name-used-on-the-website)
   * [How to fix "There is no suitable CSPRNG installed on your system"?](#how-to-fix-there-is-no-suitable-csprng-installed-on-your-system)
   * [Why does the "Loading…" message not go away?](#why-does-the-loading-message-not-go-away)
