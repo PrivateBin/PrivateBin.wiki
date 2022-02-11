@@ -238,6 +238,11 @@ There are many guides and test tools, which may help you how to setup HTTPS. Her
 * Use [Mozilla's config generator](https://ssl-config.mozilla.org/) to create a strong configuration. (we recommend the "Modern" configuration)
 * Test your server configuration with [SSLLabs](https://www.ssllabs.com/ssltest/). You should try to achieve A+ (it's possible, really!).
 
+### The dark syntax highlighting looks broken, how can I fix that?
+
+You are likely experiencing [issue #439](https://github.com/PrivateBin/PrivateBin/issues/439), i.e. you have set a light syntax highlighting style together with a dark PrivateBin website design.
+Try switching to [the `sons-of-obsidian` syntax highlighting theme](https://github.com/PrivateBin/PrivateBin/wiki/Configuration#syntaxhighlightingtheme).
+
 ### How can I change the "PrivateBin" name used on the website?
 
 If you just want to change the name and it should be the same in all languages, just set the [option `name` in your configuration file](./Configuration#name).
