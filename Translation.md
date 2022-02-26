@@ -15,9 +15,9 @@ If you prefer to use a text editor and git, follow this process:
 2. Copy `en.json` into your languages [two-letter ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes#Partial_ISO_639_table), i.e. to `jp.json` for a Japanese translation.
 3. Open the file in a text editor and change the messages after the English message ID.
 4. Save the file in UTF-8 character encoding.
-5. Add your new language code into the array called `supportedLanguages` in `js/privatebin.js` (around line 420).
+5. Add your new language code into the array called `supportedLanguages` in `js/privatebin.js` (around line 600).
 6. (optional) Since you modified the JavaScript file you have to update [the SRI hashes too](Development#subresource-integrity-for-javascript-resources). If you do not manage this, you may also just leave this task to the maintainers, who can do this for you when merging the PR in step 8.
-7. (depending on the language) By default it is assumed a language has a single plural form with anything except one being a plural (i.e. "0 day**s**", "2 day**s**", but "1 day". Many languages have more complex plural rules and/or more then one plural forms. You can [look up the rules](http://localization-guide.readthedocs.org/en/latest/l10n/pluralforms.html) for your language and if necessary add an exception with that formula to both the `I18n.getPluralForm()` method in `js/privatebin.js` (around line 570) and the `\PrivateBin\I18n\_getPluralForm()` method in `lib/I18n.php` (around line 300).
+7. (depending on the language) By default it is assumed a language has a single plural form with anything except one being a plural (i.e. "0 day**s**", "2 day**s**", but "1 day". Many languages have more complex plural rules and/or more then one plural forms. You can [look up the rules](http://localization-guide.readthedocs.org/en/latest/l10n/pluralforms.html) for your language and if necessary add an exception with that formula to both the `I18n.getPluralForm()` method in `js/privatebin.js` (around line 775) and the `\PrivateBin\I18n\_getPluralForm()` method in `lib/I18n.php` (around line 315).
 8. Done. Now you can create a pull requests to get your translation merged into the official PrivateBin.
 
 ## Technical Details
