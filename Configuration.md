@@ -202,11 +202,15 @@ Using a value of 0 for the seconds means to never expire this post. Remove this 
 
 In the section `[traffic]` you can add a rate `limit` in seconds. This is the time limit between creating pastes or comments from the same IP address in seconds. Set this to 0 to disable rate limiting.
 
+Viewing pastes is not affected by this limit. If you want to rate limit both views and paste creation and commenting, we recommend to use your webserver's features or the use of an application firewall solution.
+
+There are two optional settings that both accept a comma separated list of IP addresses (IPv4 or IPv6) or subnets in [CIDR notation](https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing#CIDR_notation). Both of these will ignore invalid IPs and when left unset, will remain disabled:
+- `exempted`: IPs and subnets which are exempted from the traffic limit and can create pastes and comments as quickly as they like. Other visitors are still subject to the `limit` in seconds.
+- `creators`: IPs and subnets that are the only ones allowed to create pastes or comments, without any rate limit. Other visitors are not allowed to create pastes or comment in discussions. When using this, the `limit` setting is ignored and no records of the creators need to be persisted.
+
 If your site runs behind a reverse proxy or a load balancer, the traffic limiter will see that systems IP instead of the visitors IP. Therefore the traffic limit would be global and not per IP. You can set the HTTP `header` to use instead. In most cases this is "X_FORWARDED_FOR", but check your proxy settings to be sure.
 
 Note that malicious visitors may set a different header in every request, so only enable this in a proxy installation and set it to the header you know your proxy overrides or such visitors could circumvent the traffic limiter.
-
-The option `dir` controls where the lock file is stored. Note that this directory needs to be writable for the process running PHP (i.e. your webserver, FPM or CGI process).
 
 ### purge
 
