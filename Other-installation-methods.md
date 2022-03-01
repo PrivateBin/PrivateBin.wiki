@@ -23,3 +23,9 @@ PrivateBin can be installed as an RPM from the [Open Build Service](https://buil
 ## Red Hat / CentOS
 
 While no dedicated RPM has been created yet, there is a [guide on how to handle the installation](https://github.com/PrivateBin/PrivateBin/wiki/Installation-on-Red-Hat-with-SELinux), particularly addressing how to set up the SElinux contexts correctly.
+
+## On a Cloud Provider
+
+Some hosting platforms provide easy setup, or specific documentation about PrivateBin:
+
+* alwaysdata: [1-click install](https://www.alwaysdata.com/en/marketplace/privatebin/) from Marketplace
