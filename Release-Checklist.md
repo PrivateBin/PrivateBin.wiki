@@ -18,6 +18,6 @@ This is an internal checklist of things not to forget before releasing a new Pri
 1. check that [configuration](Configuration) and [upgrade](Upgrading-from-ZeroBin-0.19-Alpha) wiki pages are still up to date
 1. update screenshots for all templates and replace those on the [template](Templates) wiki page
 1. Update frontpage of the [project site](https://privatebin.info/) based on README.md
-1. update the [stable demo](https://privatebin.net/) site
 1. update the docker container
+1. update the [stable demo](https://privatebin.net/) site
 1. announce the release
