@@ -64,7 +64,3 @@ You can find many more [PrivateBin images in the docker hub](https://hub.docker.
 ### Jeroen Geusebroek's PrivateBin ([jgeusebroek/privatebin](https://hub.docker.com/r/jgeusebroek/privatebin/))
 
 A very small (22 MiB) image, based on Alpine and it's packaged PHP and nginx versions.
-
-### Hoellen's PrivateBin ([hoellen/privatebin](https://hub.docker.com/r/hoellen/privatebin/))
-
-A still maintained fork of @Wonderfall's popular docker image collection. Based on Alpine and it compiles it's own nginx and php-fpm binaries from source.
