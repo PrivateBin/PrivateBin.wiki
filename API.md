@@ -7,12 +7,9 @@ All JSON-API requests need to be sent with the HTTP header `X-Requested-With: JS
  Action                           | Type | Query String | Data to send | Result
 ----------------------------------|------|--------------|--------------|-------------------
 retrieve paste (and its comments) | GET  | `[pasteID]`  | (no data)    | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld)
-create paste                      | PUT  | (empty query string) | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld), without the `[pasteID]` | `{"status":0, "id":"[pasteID]", "url":"[serverAddress?pasteID]", "deletetoken":"[deleteToken]"}`
-create paste                      | POST | (empty query string) | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld), without the `[pasteID]` | `{"status":0, "id":"[pasteID]", "url":"[serverAddress?pasteID]", "deletetoken":"[deleteToken]"}`
-create comment                    | PUT  | (empty query string) | [comment.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/comment.jsonld), without the `[commentID]` | `{"status":0, "id":"[commentID]", "url":"[serverAddress?commentID]"}`
-create comment                    | POST | (empty query string) | [comment.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/comment.jsonld), without the `[commentID]` | `{"status":0, "id":"[commentID]", "url":"[serverAddress?commentID]"}`
-delete paste                      | DELETE  | (empty query string) | `{"pasteid":"[pasteID]", "deletetoken":"[deletetoken]"}` | `{"status":0, "id":"[pasteID]"}`
-delete paste                      | POST  | (empty query string) | `{"pasteid":"[pasteID]", "deletetoken":"[deletetoken]"}` | `{"status":0, "id":"[pasteID]"}`
+create paste                      | PUT/POST  | (empty query string) | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld), without the `[pasteID]` | `{"status":0, "id":"[pasteID]", "url":"[serverAddress?pasteID]", "deletetoken":"[deleteToken]"}`
+create comment                    | PUT/POST  | (empty query string) | [comment.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/comment.jsonld), without the `[commentID]` | `{"status":0, "id":"[commentID]", "url":"[serverAddress?commentID]"}`
+delete paste                      | DELETE/POST  | (empty query string) | `{"pasteid":"[pasteID]", "deletetoken":"[deletetoken]"}` | `{"status":0, "id":"[pasteID]"}`
 Error during any of the above     | N/A | N/A | N/A | `{"status":1, "message":"[errormessage]"}`
 
 ## As of Version 0.22
