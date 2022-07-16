@@ -7,10 +7,10 @@ All JSON-API requests need to be sent with the HTTP header `X-Requested-With: JS
  Action                           | Type | Query String | Data to send | Result
 ----------------------------------|------|--------------|--------------|-------------------
 retrieve paste (and its comments) | GET  | `[pasteID]`  | (no data)    | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld)
-create paste                      | PUT/POST  | (empty query string) | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld), without the `[pasteID]` | `{"status":0, "id":"[pasteID]", "url":"[serverAddress?pasteID]", "deletetoken":"[deleteToken]"}`
-create comment                    | PUT/POST  | (empty query string) | [comment.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/comment.jsonld), without the `[commentID]` | `{"status":0, "id":"[commentID]", "url":"[serverAddress?commentID]"}`
-delete paste                      | DELETE/POST  | (empty query string) | `{"pasteid":"[pasteID]", "deletetoken":"[deletetoken]"}` | `{"status":0, "id":"[pasteID]"}`
-Error during any of the above     | N/A | N/A | N/A | `{"status":1, "message":"[errormessage]"}`
+create paste                      | PUT/POST  | (empty query string) | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld), without the `[pasteID]` | `{"status": 0, "id": "[pasteID]", "url": "[serverAddress?pasteID]", "deletetoken": "[deleteToken]"}`
+create comment                    | PUT/POST  | (empty query string) | [comment.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/comment.jsonld), without the `[commentID]` | `{"status": 0, "id": "[commentID]", "url": "[serverAddress?commentID]"}`
+delete paste                      | DELETE/POST  | (empty query string) | `{"pasteid": "[pasteID]", "deletetoken": "[deletetoken]"}` | `{"status":0, "id": "[pasteID]"}`
+Error during any of the above     | N/A | N/A | N/A | `{"status":1, "message": "[errormessage]"}`
 
 ## As of Version 0.22
 
@@ -19,10 +19,10 @@ All JSON-API requests need to be sent with the HTTP header `X-Requested-With: JS
  Action                           | Type | Query String | Data to send | Result ([JSON-LD](http://json-ld.org/)) 
 ----------------------------------|------|--------------|--------------|-------------------
 retrieve paste (and its comments) | GET  | `[pasteID]`  | (no data) | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld)
-create paste                      | PUT/POST  | `[pasteID]` | `data=[cipherdata]& expire=[expireID]& formatter=[formatID]& burnafterreading=[1/0]& opendiscussion=[1/0]` | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld) (including deletetoken)
-create comment                    | PUT/POST  | `[commentID]` | `data=[cipherdata]& parentid=[parentID]& pasteid=[pasteID]& nickname=[cipherdata]` | `{"status":0, "id":"[commentID]"}`
-delete paste | DELETE/POST  | (empty query string) | `pasteid=[pasteID]& deletetoken=[burnafterreading/deletetoken]` | `{"status":0, "id":"[pasteID]"}`
-Error on any of the above           | N/A | N/A | N/A | `{"status":1, "message":"[errormessage]"}`
+create paste                      | PUT/POST  | `[pasteID]` | `data=[cipherdata]&expire=[expireID]&formatter=[formatID]&burnafterreading=[1\|0]&opendiscussion=[1\|0]` | [paste.jsonld](https://raw.githubusercontent.com/PrivateBin/PrivateBin/master/js/paste.jsonld) (including deletetoken)
+create comment                    | PUT/POST  | `[commentID]` | `data=[cipherdata]&parentid=[parentID]&pasteid=[pasteID]&nickname=[cipherdata]` | `{"status": 0, "id": "[commentID]"}`
+delete paste | DELETE/POST  | (empty query string) | `pasteid=[pasteID]&deletetoken=[burnafterreading\|deletetoken]` | `{"status": 0, "id": "[pasteID]"}`
+Error on any of the above           | N/A | N/A | N/A | `{"status": 1, "message": "[errormessage]"}`
 
 ## Until Version 0.21.1
 
@@ -30,11 +30,11 @@ The query strings below would be appended after the `?` in the URL, i.e. query s
 
  Action                             | Type | Query String | Data to send (JSON) | Result (JSON) 
 ------------------------------------|------|--------------|---------------------|--------------
-retrieve paste (and its comments) | GET  | `[pasteID]&json` | (no data) | `{"status":0, "id":"[pasteID]", "messages": [array of one paste and its comments if any]}`
-create paste                      | POST | (empty query string) | `{"data":"[cipherdata]", "expire":"[expireID]", "burnafterreading":[1/0], "opendiscussion":[1/0]}` | `{"status":0, "id":"[pasteID]", "deletetoken":[token]}`
-create comment                    | POST | (empty query string) | `{"data":"[cipherdata]", "parentid":"[parentID]", "pasteid":[pasteID], "nickname":[cipherdata]}` | `{"status":0, "id":"[pasteID]"}`
-delete paste (only for burn after reading pastes) | GET  | `pasteid=[pasteID]&deletetoken=burnafterreading` | (no data) | `{"status":0, "id":"[pasteID]"}`
-Error on any of the above           | N/A | N/A | N/A | `{"status":1, "message":"[errormessage]"}`
+retrieve paste (and its comments) | GET  | `[pasteID]&json` | (no data) | `{"status":0, "id": "[pasteID]", "messages": [array of one paste and its comments if any]}`
+create paste                      | POST | (empty query string) | `{"data": "[cipherdata]", "expire": "[expireID]", "burnafterreading": [1\|0], "opendiscussion":[1\|0]}` | `{"status": 0, "id": "[pasteID]", "deletetoken": "[token]"}`
+create comment                    | POST | (empty query string) | `{"data": "[cipherdata]", "parentid": "[parentID]", "pasteid": "[pasteID]", "nickname": [cipherdata]}` | `{"status": 0, "id": "[pasteID]"}`
+delete paste (only for burn after reading pastes) | GET  | `pasteid=[pasteID]&deletetoken=burnafterreading` | (no data) | `{"status": 0, "id": "[pasteID]"}`
+Error on any of the above           | N/A | N/A | N/A | `{"status":1, "message": "[errormessage]"}`
 
 ## Legend
 
