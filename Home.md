@@ -28,7 +28,7 @@ PrivateBin offers you an [API](API), so feel free to integrate it into your appl
 
 ## I want to use PrivateBin with Cloudflare (Cache)
 
-You will need to bypass caching as **Cloudflare** modifies files causing PB not to work as intended. So follow below instructions to do that and you should be set on the domain where your **PrivateBin** instance is hosted.
+You will need to bypass caching as **Cloudflare** modifies files causing PB not to work as intended. So follow below instructions to do that and you should be set on the domain where your **PrivateBin** instance is hosted. Documentation --> **[CloudFlare Rules](https://developers.cloudflare.com/cache/best-practices/customize-cache/)**
 
 1. Login to your **CloudFlare** account and head to _Rules_ section.
 2. Click on the "Create Page Rule" button.
@@ -36,5 +36,3 @@ You will need to bypass caching as **Cloudflare** modifies files causing PB not 
 4. Select "Cache Level" and set to "Bypass"
 5. Save and apply.. 
 6. Profit !!!!
-
-Documentation --> **[CloudFlare Rules](https://developers.cloudflare.com/cache/best-practices/customize-cache/)**
