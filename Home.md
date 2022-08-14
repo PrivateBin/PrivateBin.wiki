@@ -30,9 +30,9 @@ PrivateBin offers you an [API](API), so feel free to integrate it into your appl
 
 You will need to bypass caching as **Cloudflare** modifies files causing PB not to work as intended. So follow below instructions to do that and you should be set on the domain where your **PrivateBin** instance is hosted.
 
-1- Login to your **CloudFlare** account and head to _Rules_ section.
-2- Click on the "Create Page Rule" button.
-3- Add the domain/subdomain where your **PrivateBin** is hosted e.g : _notes.yourdomain.com/*_
-4- Select "Cache Level" and set to "Bypass"
-5- Save and apply.. 
-6- Profit !!!!
+1. Login to your **CloudFlare** account and head to _Rules_ section.
+2. Click on the "Create Page Rule" button.
+3. Add the domain/subdomain where your **PrivateBin** is hosted e.g : _notes.yourdomain.com/*_
+4. Select "Cache Level" and set to "Bypass"
+5. Save and apply.. 
+6. Profit !!!!
