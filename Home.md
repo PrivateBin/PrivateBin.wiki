@@ -36,3 +36,5 @@ You will need to bypass caching as **Cloudflare** modifies files causing PB not 
 4. Select "Cache Level" and set to "Bypass"
 5. Save and apply.. 
 6. Profit !!!!
+
+Documentation --> **[CloudFlare Rules](https://developers.cloudflare.com/cache/best-practices/customize-cache/)**
