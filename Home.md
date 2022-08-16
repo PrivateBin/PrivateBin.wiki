@@ -25,14 +25,3 @@ Also by translating PrivateBin into another language you can help very much. In 
 ## I want to use PrivateBin in my application
 
 PrivateBin offers you an [API](API), so feel free to integrate it into your application. If you have a working prototype please let us know, so we can add you to [the clients list](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients). Of course you can also edit the wiki by yourself.
-
-## I want to use PrivateBin with Cloudflare (Cache)
-
-You will need to bypass caching as **Cloudflare** modifies files causing it not to work as intended. So follow below instructions to do that on the domain where your **PrivateBin** instance is hosted. Documentation --> **[CloudFlare Rules](https://developers.cloudflare.com/cache/best-practices/customize-cache/)**
-
-1. Login to your **CloudFlare** account and head to _Rules_ section.
-2. Click on the "Create Page Rule" button.
-3. Add the domain/subdomain where your **PrivateBin** is hosted e.g : _notes.yourdomain.com/*_
-4. Select "Cache Level" and set to "Bypass"
-5. Save and apply.. 
-6. Profit !!!!
