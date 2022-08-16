@@ -306,6 +306,15 @@ To make PrivateBin work with Cloudflare you must explicitly tell it to not modif
     }
 ```
 
+If your shared hosting provider didn't provide access to server side configuration of nginx, you can change CF configuration to bypass caching. Documentation can be found here: **[CloudFlare Rules](https://developers.cloudflare.com/cache/best-practices/customize-cache/)**
+
+1. Login to your **CloudFlare** account and head to _Rules_ section.
+2. Click on the "Create Page Rule" button.
+3. Add the domain/subdomain with path where your **PrivateBin**'s JavaScript files is hosted e.g : `notes.yourdomain.com/js/*`
+4. Select "Cache Level" and set to "Bypass"
+5. Save and apply...
+6. Profit !!!!
+
 ### How to make PrivateBin work when I have changed some JavaScript files?
 
 When changing the JS files (or adding new ones) you need to [regenerate the SRI hashes](./Development#subresource-integrity-for-javascript-resources) in your template, so that they match the updated files.
