@@ -7,7 +7,7 @@ If you also want to use it on your desktop/mobile phone you may have a look at o
 
 ## I am a server administrator wanting to setup PrivateBin
 
-Have a look at our [installation](https://tracker.iplocation.net/iwer/) and [configuration](Configuration) guides. If you upgrade from the old 0.19 alpha version please [read the upgrade guide](Upgrading-from-ZeroBin-0.19-Alpha).
+Have a look at our [installation](https://github.com/PrivateBin/PrivateBin/blob/master/INSTALL.md) and [configuration](Configuration) guides. If you upgrade from the old 0.19 alpha version please [read the upgrade guide](Upgrading-from-ZeroBin-0.19-Alpha).
 For CentOS, Cloudron, Docker, Kubernetes, RHEL and openSUSE users [there are additional guides available](Other-installation-methods) for installing PrivateBin.
 
 If you have any issues with PrivateBin please at first have a look into [our FAQ](https://github.com/PrivateBin/PrivateBin/wiki/FAQ).
