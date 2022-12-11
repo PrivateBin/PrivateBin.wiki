@@ -146,11 +146,24 @@ location ~ \.php$ {
 
 **The value of urlshortener will be accessible within PrivateBin users' browser, handle with caution.**
 
+### yourls
+
+When using YOURLS as a `"urlshortener"` config item:
+- By default, `"urlshortener"` will point to the YOURLS API URL, with or without
+  credentials, and will be visible in public on the PrivateBin web page.
+  Only use this if you allow short URL creation without credentials.
+- Alternatively, using the parameters in this section (`"signature"` and
+  `"apiurl"`), `"urlshortener"` needs to point to the base URL of your PrivateBin
+  instance with "shortenviayourls?link=" appended. For example:
+  urlshortener = "${basepath}shortenviayourls?link="
+  This URL will in turn call YOURLS on the server side, using the URL from
+  `"apiurl"` and the "access signature" from the "signature" parameters below.
+
 ### icon
 
 PrivateBin creates avatars for users commenting with a nickname on pastes. These avatars are generated from the IP of the user commenting, which is a potential vulnerability, which may allow an attacker to guess the IP of the user, who published the comment. This issue has been found in a [security audit](https://defuse.ca/audits/zerobin.htm) (2.4.). For maximum security you can therefore disable this feature.
 
-The possible settings for this option are `"identicon"` (the default), `"vizhash"` and `"none"`. Classic ZeroBin always used `vizhash`. With release 1.0 we switched to the better supported `identicon` library.
+The possible settings for this option are `"identicon"` (the default), `"jdenticon"`, `"vizhash"` and `"none"`. Classic ZeroBin always used `vizhash`. With release 1.0 we switched to the better supported `identicon` library.
 
 **Important:** When setting this option to `"none"`, make sure the string is quoted as otherwise it will be interpreted as `False` and therefore reset to the default value.
 
