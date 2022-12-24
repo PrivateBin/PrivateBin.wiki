@@ -6,7 +6,7 @@ You find an example configuration file at `cfg/conf.sample.php` with the default
 
 The file is in `ini` format, meaning that lines beginning with semicolons (`;`) are comments, configuration options are grouped in sections, marked by square brackets (`[` and `]`) and the option keys are separated by the values with equal signs (`=`).
 
-By default there are eight sections: `[main]`, `[expire]`, `[expire_options]`, `[formatter_options]`, `[traffic]`, `[purge]`, `[model]` and `[model_options]`.
+By default there are nine sections: `[main]`, `[expire]`, `[expire_options]`, `[formatter_options]`, `[traffic]`, `[purge]`, `[model]`, `[model_options]` and `[yourls]`.
 
 ## Options
 
