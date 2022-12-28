@@ -1,8 +1,8 @@
 Please have a look at these questions *before* opening an issue in this repo.
 
 * [General](#general)
-  * [Why have you changed your name?](#why-have-you-changed-your-name)
   * [Why is it named "PrivateBin"?](#why-is-it-named-privatebin)
+  * [Why have you changed your name?](#why-have-you-changed-your-name)
   * [If I use PrivateBin and post the link in a forum, in social media, etc. is my content secure?](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)
   * [Which PrivateBin server should I use?](#which-privatebin-server-should-i-use)
   * [The URL is so long. Can't I just use an URL shortener?](#the-url-is-so-long-cant-i-just-use-an-url-shortener)
@@ -13,7 +13,7 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [Should I switch from ZeroBin to PrivateBin?](#should-i-switch-from-zerobin-to-privatebin)
   * [But JavaScript encryption is not secure!](#but-javascript-encryption-is-not-secure)
   * [Can I upload/download the pastes with curl/wget/…?](#can-i-uploaddownload-the-pastes-with-curlwget)
-  * [Why does not it load embedded images?](#why-does-not-it-load-embedded-images)
+  * [Why does it not load embedded images?](#why-does-it-not-load-embedded-images)
   * [Why does it show me an error about an insecure connection?](#why-does-it-show-me-an-error-about-an-insecure-connection)
   * [Why does it show me the error "PrivateBin requires a modern browser to work"?](#why-does-it-show-me-the-error-privatebin-requires-a-modern-browser-to-work)
 * [Technical](#technical)
@@ -33,13 +33,13 @@ Please have a look at these questions *before* opening an issue in this repo.
 
 ## General
 
-### Why have you changed your name?
-
-PrivateBin started as a fork of [ZeroBin](https://github.com/sebsauvage/ZeroBin). The fork continued development after ZeroBin stopped being updated. Many new features were added, the general code structure improved and many security vulnerabilities fixed. Therefore it seemed appropriate to change the forks name, to reflect the huge development efforts which lead to the improved PrivateBin.
-
 ### Why is it named "PrivateBin"?
 
 We [asked the ZeroBin community](https://github.com/elrido/ZeroBin/issues/79) when we decided to switch to a new name and chose [the most popular name](https://github.com/elrido/ZeroBin/issues/79#issuecomment-242116386).
+
+### Why have you changed your name?
+
+PrivateBin started as a fork of [ZeroBin](https://github.com/sebsauvage/ZeroBin). The fork continued development after ZeroBin stopped being updated. Many new features were added, the general code structure improved and many security vulnerabilities fixed. Therefore it seemed appropriate to change the forks name, to reflect the huge development efforts which lead to the improved PrivateBin.
 
 ### If I use PrivateBin and post the link in a forum, in social media, etc. is my content secure?
 
@@ -120,7 +120,7 @@ You cannot do it that easily, because the whole purpose of PrivateBin is to encr
 
 You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](./API). We do also provide a [A proof-of-concept CLI client](https://github.com/PrivateBin/PrivateBin-Cli) that does this.
 
-### Why does not it load embedded images?
+### Why does it not load embedded images?
 
 The reason is PrivateBin uses a [Content Security Policy](https://content-security-policy.com/), which – by default – disallows the loading of images embedded in a HTML or Markdown paste in PrivateBin. This e.g. prevents someone from tracking users with images loaded from third-party resources.
 
