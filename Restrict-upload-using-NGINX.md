@@ -47,6 +47,11 @@ server {
     # this should be whatever you use with PHP
     # check your php-fpm.conf files for the correct fastcgi_pass value
     location ~ \.php$ {
+        limit_except GET HEAD {
+            auth_basic 'Restricted';
+            auth_basic_user_file /etc/nginx/.htpasswd;
+        }
+
         fastcgi_index index.php;
         fastcgi_pass unix:/var/run/php-fpm.sock;
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
