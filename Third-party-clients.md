@@ -8,3 +8,5 @@ Here is a list of clients, which implement the [PrivateBin API](https://github.c
 * [privatebin](https://github.com/gearnode/privatebin) (Golang)
 * [Privatebin_PHP](https://github.com/cyvax/Privatebin_PHP) (PHP)
 * [PBinPHPCLI](https://github.com/r4sas/PBinPHPCLI/) (PHP)
+* [Powershell integration](https://github.com/PrivateBin/PrivateBin/issues/827#issuecomment-1434837076)
+* [PrivateBin Java API](https://github.com/InstantlyMoist/privatebin-java-api/tree/master/src/main/java/nl/kyllian) (Java)
