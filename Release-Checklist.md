@@ -21,3 +21,4 @@ This is an internal checklist of things not to forget before releasing a new Pri
 1. update the docker container
 1. update the [stable demo](https://privatebin.net/) site
 1. announce the release
+1. update the version in [helm-chart/charts/privatebin/Chart.yaml](https://github.com/PrivateBin/helm-chart/blob/master/charts/privatebin/Chart.yaml#L3)
