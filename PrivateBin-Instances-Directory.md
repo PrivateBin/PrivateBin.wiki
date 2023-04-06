@@ -45,8 +45,7 @@ URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
 https://zb.zerosgaming.de | :heavy_check_mark: | :white_large_square: | Country: FI
 https://paste.imirhil.fr | :heavy_check_mark: | :white_large_square: | No IP Logs, HPKP, HSTS (preload), CAA, DNSSec, DANE/TLSA, Country: FR
-https://paste.tecff.de | :heavy_check_mark: | :white_large_square: | Country: DE
-(https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
+https://paste.tecff.de | :heavy_check_mark: | :white_large_square: | Country: DE [securityheaders.io](https://securityheaders.io/?q=https%3A%2F%2Fpaste.warth-hofer.de%2F&hide=on)
 https://verybin.com | :heavy_check_mark: | :white_large_square: | Version 1.2.1, A+ on SSL Labs & A on securityheaders.io
 http://zerobin.thican.net | :white_large_square: | :white_large_square: | 
 https://paste.chapril.org | :white_large_square: | :white_large_square: | 
