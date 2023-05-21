@@ -68,7 +68,32 @@ The `syntaxhighlighting` option in the `[main]` section found in version 0.20 is
 
 Size limit per paste and comment in bytes, defaults to 10 Mibibytes (10485760 bytes).
 
-**Note:** Remember that also PHP must be configured, so uploads of the requested size are possible. Adjust [`upload_max_filesize`](https://secure.php.net/manual/en/ini.core.php#ini.upload-max-filesize), [`post_max_size`](https://secure.php.net/manual/en/ini.core.php#ini.post-max-size) and [`memory_limit`](https://www.php.net/manual/en/ini.core.php#ini.memory-limit) (it should be set **2x** value of `upload_max_filesize` to process received data!) in the `php.ini` if needed.
+**Note:** Remember that both PHP and the webserver must be configured, so uploads of the requested size are possible. Adjust [`upload_max_filesize`](https://secure.php.net/manual/en/ini.core.php#ini.upload-max-filesize), [`post_max_size`](https://secure.php.net/manual/en/ini.core.php#ini.post-max-size) and [`memory_limit`](https://www.php.net/manual/en/ini.core.php#ini.memory-limit) (it should be set **2x** value of `upload_max_filesize` to process received data!) in the `php.ini` if needed. PrivateBin includes displaying an error message, when the size is too large, but when the size is larger than the limits configured in the PHP or the webserver it won't reach the PHP code and you get a generic error 500 from the webserver instead:
+
+```
+  ┌──────────────┐
+  │ POST request │
+  └──────┬───────┘
+         │
+   ┌─────▼──────┐
+   │ webserver  │
+   │ POST limit ├─────────────────┐
+   └─────┬──────┘      ┌──────────▼─────────────┐
+         │             │ HTTP response code 500 │
+   ┌─────▼───────┐     └──────────▲─────────────┘
+   │ PHP request ├────────────────┘
+   │    limit    │
+   └─────┬───────┘
+         │
+   ┌─────▼──────┐
+   │ PrivateBin │
+   │ size limit ├──────────────────┐
+   └─────┬──────┘      ┌───────────▼───────────────┐
+         │             │ message "Paste is limited │
+┌────────▼──────────┐  │ to %s of encrypted data." │
+│ upload successful │  └───────────────────────────┘
+└───────────────────┘
+```
 
 ### template
 
