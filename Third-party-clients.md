@@ -10,3 +10,4 @@ Here is a list of clients, which implement the [PrivateBin API](https://github.c
 * [PBinPHPCLI](https://github.com/r4sas/PBinPHPCLI/) (PHP)
 * [Powershell integration](https://github.com/PrivateBin/PrivateBin/issues/827#issuecomment-1434837076)
 * [PrivateBin Java API](https://github.com/InstantlyMoist/privatebin-java-api/tree/master/src/main/java/nl/kyllian) (Java)
+* [PrivateBinSharp](https://github.com/xXBuilderBXx/PrivateBinSharp) (C#)
