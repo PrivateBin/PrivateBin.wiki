@@ -319,7 +319,7 @@ If your shared hosting provider didn't provide access to server side configurati
 
 First of all, of course the best option would be no to change these files, as it eases updates. We deploy a mechanism called [SRI](https://developer.mozilla.org/docs/Web/Security/Subresource_Integrity) to make sure the `.js` files are not tampered with.
 Accidental changes to these files may be done on-transit (see the other FAQ questions) or by modifications to the saved files on your web server for various reasons. Some pointers:
-* Check the line endings. They should match the files as PrivateBin provides it.
+* Check the line endings and check for extra lines e.g. added to the end of the file with some text editor. They should match the files as PrivateBin provides it.
 * Check that any potential reverse proxy does not modify or cache (and optimize) the files. Flushing the cache by restarting your server may help.
 * If this does not help, there might be someone/something else interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
 
