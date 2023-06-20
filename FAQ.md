@@ -110,7 +110,7 @@ You can also look at the release notes of PrivateBin to see what else changed.
 
 ### But JavaScript encryption is not secure!
 
-First, this is a statement, not a question. Second, we acknowledge this and are well aware that JavaScript can't provide the same level of security as other methods can do, because you still need to trust the server administrator not to deliver manipulated scripts. That is why we explicitly mention this conceptual issue [in our Readme](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide).
+Firstly, this is a statement, not a question. Secondly, we acknowledge this and are well aware that JavaScript can't provide the same level of security as other methods can do, because you still need to trust the server administrator not to deliver manipulated scripts. That is why we explicitly mention this conceptual issue [in our Readme](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide).
 
 However, people have different security requirements and sometimes a fast way to send someone an encrypted message is needed. If you want to be secure against any attacks, we strongly recommend you to **host your own PrivateBin instance** and use transport encryption (HTTPS) to prevent any modification of the data sent and received by PrivateBin.
 
@@ -317,9 +317,13 @@ If your shared hosting provider didn't provide access to server side configurati
 
 ### How to make PrivateBin work when I have changed some JavaScript files?
 
-When changing the JS files (or adding new ones) you need to [regenerate the SRI hashes](./Development#subresource-integrity-for-javascript-resources) in your template, so that they match the updated files.
+First of all, of course the best option would be no to change these files, as it eases updates. We deploy a mechanism called [SRI](https://developer.mozilla.org/docs/Web/Security/Subresource_Integrity) to make sure the `.js` files are not tampered with.
+Accidental changes to these files may be done on-transit (see the other FAQ questions) or by modifications to the saved files on your web server for various reasons. Some pointers:
+* Check the line endings. They should match the files as PrivateBin provides it.
+* Check that any potential reverse proxy does not modify or cache (and optimize) the files. Flushing the cache by restarting your server may help.
+* If this does not help, there might be someone/something else interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
 
-If you didn't change the JS files intentionally, there might be someone/something interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
+When changing the JS files (or adding new ones) is deliberate, you need to [regenerate the SRI hashes](./Development#subresource-integrity-for-javascript-resources) in your template, so that they match the updated files.
 
 ### What are the recommended file and folder permissions for Privatebin?
 
