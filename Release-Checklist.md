@@ -6,7 +6,7 @@ This is an internal checklist of things not to forget before releasing a new Pri
 1. increment version number: `make increment VERSION=1.2.3`
 1. rerun a full phpunit test suite: `make test`
 1. manually retest key functions on a site with the latest code, especially looking for visual glitches.
-1. update SRI hashes if necessary
+1. update SRI hashes, which is necessary after incrementing the version number in the JS sources
 1. test `git archive` generation, it should not contain directories `tst` or `doc`. Things that should be ignored can be configured in [.gitattributes](https://github.com/PrivateBin/PrivateBin/blob/master/.gitattributes)
 
 ## Release
