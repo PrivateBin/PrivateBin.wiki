@@ -3,8 +3,8 @@ This is an internal checklist of things not to forget before releasing a new Pri
 ## Preparations
 
 1. update [README.md](https://github.com/PrivateBin/PrivateBin/blob/master/README.md), [INSTALL.md](https://github.com/PrivateBin/PrivateBin/blob/master/INSTALL.md), [CHANGELOG.md](https://github.com/PrivateBin/PrivateBin/blob/master/CHANGELOG.md) and [CREDITS.md](https://github.com/PrivateBin/PrivateBin/blob/master/CREDITS.md)
-1. increment version number (search and replace in all text files)
-1. rerun a full phpunit test suite
+1. increment version number: `make increment VERSION=1.2.3`
+1. rerun a full phpunit test suite: `make test`
 1. manually retest key functions on a site with the latest code, especially looking for visual glitches.
 1. update SRI hashes if necessary
 1. test `git archive` generation, it should not contain directories `tst` or `doc`. Things that should be ignored can be configured in [.gitattributes](https://github.com/PrivateBin/PrivateBin/blob/master/.gitattributes)
