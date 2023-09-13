@@ -15,6 +15,8 @@ If you have any issues with PrivateBin please at first have a look into [our FAQ
 If you have finished setting up your PrivateBin instance, you can add it to the [directory](https://privatebin.info/directory/add).
 You can also adjust the [design of your instance](Templates).
 
+For monitoring your PrivateBin instance, refer to the [monitoring wiki](https://github.com/PrivateBin/PrivateBin/wiki/Monitoring-PrivateBin)
+
 ## I want to contribute to your project
 
 At first, awesome you take the time to make PrivateBin better! :tada: :+1:
