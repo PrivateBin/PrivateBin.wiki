@@ -58,7 +58,9 @@ If you decide to use one of the sites listed in the [public directory](https://p
 * Enter the web address into https://www.ssllabs.com/ssltest/ and let it check the server. The site checks the HTTPS configuration. We recommend that servers have at least an **A rating**. If they have less, you might look for a better server. If they have A+ you are on a good site!
 * Enter the web address into https://securityheaders.io/. Here we also recommend an **A rating** or better.
 
-If a requirement is not fulfilled but you still want to use that server, you may contact the server administrator and ask them to improve it.
+You [can also use our convenient PrivateBin server directory](https://privatebin.info/directory/), which has included many of such basic security checks to help you choose a server that fits you. Note, however, ideally, you should always choose a server of a server operator you trust.
+
+If a requirement is not fulfilled but you still want to use a server, it is a good idea to contact the server administrator and ask them to improve it.
 
 ### The URL is so long. Can't I just use an URL shortener?
 
