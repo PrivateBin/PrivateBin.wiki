@@ -6,6 +6,15 @@ This fork of the original ZeroBin of Sebsauvage was refactored into an object or
 
 Here below is some background on the principles that are used to ensure the project stays maintainable long term and the automation we have set up to keep and improve the quality of the project.
 
+## Getting started
+
+An easy way to get started developing PrivateBin is using [devcontainers](https://containers.dev/), which are containers having everything installed you usually need for developing **directly in your browser**.
+
+* You can e.g. go to https://github.dev/PrivateBin/PrivateBin to have a simple web IDE. From there, you can seamlessly switch to GitHub Codespaces.
+* Or you [directly start editing in a Codespace](https://docs.github.com/en/codespaces/getting-started/quickstart).
+
+More information [on how the IDE works, here](https://code.visualstudio.com/docs/remote/codespaces).
+
 ## Design Goals
 
 ### Basic Features
