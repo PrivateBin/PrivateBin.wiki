@@ -100,9 +100,9 @@ As all projects, we do have some specific styles that we follow. The most import
 
 StyleCI checks the code style, from indentation (4 spaces in PHP & JS, 8 character sized tabs in HTML parts of the template files) to PHP (PSR-4) and Javascript syntax. Some semantics we try to keep the same in both languages, like spaces between formula elements and the bracket style.
 
-### Codacy & Scrutinizer - Code Review
+### Scrutinizer - Code Review
 
-These two CI tools can detect more complex patterns in code changes and they present these in a quality score per file over time.
+This CI tool can detect more complex patterns in code changes and they present these in a quality score per file over time.
 
 Amongst detected issues are known security risks, overly complex methods that may need refactoring, duplication in need of DRYing. Unit test coverage is also considered, so please consider including tests covering all new branches in any added logic. Simpler code is automatically higher scored.
 
@@ -118,7 +118,7 @@ Of course every developer will use the tools they like and know best.
 
 ### Unit Tests
 
-Details on the unit testing frameworks for PHP and JavaScript can be found in the projects [unit testing README](https://github.com/PrivateBin/PrivateBin/blob/master/tst/README.md).
+Details on the unit testing frameworks for PHP and JavaScript can be found in the projects [unit testing document](https://github.com/PrivateBin/PrivateBin/blob/master/doc/Running%20Unit%20Tests.md).
 
 We also provide a [Docker container](https://hub.docker.com/r/privatebin/unit-testing/) including all the tools.
 
