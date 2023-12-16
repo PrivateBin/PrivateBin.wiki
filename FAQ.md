@@ -206,12 +206,13 @@ If you get a message that the signature is untrusted you may have skipped the pr
 * You can verify the stable releases. If you go to the [releases page](https://github.com/PrivateBin/PrivateBin/releases) you can find `.asc` signature files attached for recent PrivateBin releases. 
     You can use them with a GUI tool or the CLI to verify the downloaded ZIP or TAR.GZ archives:
     ```
-	$ gpg2 --verify PrivateBin-1.2.1.tar.gz.asc
-	gpg: assuming signed data in 'PrivateBin-1.2.1.tar.gz'
-	gpg: Signature made Sat Aug 11 22:38:29 2018 CEST
-	gpg:                using RSA key 0xE11B7950E9E183DB
-	gpg: Good signature from "PrivateBin release (solely used for signing releases)" [<trust level here>]
-	gpg:                 aka "PrivateBin code-sign (solely used for code signing) <git@privatebin.net>" [<trust level here>]
+	$ gpg2 --verify 1.6.2.tar.gz.asc
+	gpg: assuming signed data in '1.6.2.tar.gz'
+	gpg: Signature made Fri Dec 15 06:21:08 2023 UTC
+	gpg:                using RSA key 28CA7C964938EA5C1481D42AE11B7950E9E183DB
+	gpg: Good signature from "PrivateBin release (solely used for signing releases)" [unknown]
+	gpg: WARNING: This key is not certified with a trusted signature!
+	gpg:          There is no indication that the signature belongs to the owner.
 	Primary key fingerprint: 28CA 7C96 4938 EA5C 1481  D42A E11B 7950 E9E1 83DB
     ```
 
