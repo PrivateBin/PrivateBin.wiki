@@ -169,20 +169,30 @@ location ~ \.php$ {
 }
 ```
 
+The equivalent for Apache, in `.htaccess`, is:
+
+```
+<IfModule mod_headers.c>
+   <FilesMatch "\.php$">
+      Header set Access-Control-Allow-Origin "https://your.privatebin.domain"
+   </FilesMatch>
+</IfModule>
+```
+
 **The value of urlshortener will be accessible within PrivateBin users' browser, handle with caution.**
 
 ### yourls
 
 When using YOURLS as a `"urlshortener"` config item:
-- By default, `"urlshortener"` will point to the YOURLS API URL, with or without
+- By default, `urlshortener` will point to the YOURLS API URL, with or without
   credentials, and will be visible in public on the PrivateBin web page.
   Only use this if you allow short URL creation without credentials.
-- Alternatively, using the parameters in this section (`"signature"` and
-  `"apiurl"`), `"urlshortener"` needs to point to the base URL of your PrivateBin
-  instance with "shortenviayourls?link=" appended. For example:
-  urlshortener = "${basepath}shortenviayourls?link="
+- Alternatively, using the parameters in this section (`signature` and
+  `apiurl`), `urlshortener` needs to point to the base URL of your PrivateBin
+  instance with `?shortenviayourls&link=` appended. For example:
+  `urlshortener = "${basepath}?shortenviayourls&link="`
   This URL will in turn call YOURLS on the server side, using the URL from
-  `"apiurl"` and the "access signature" from the "signature" parameters below.
+  `apiurl` and the "access signature" from the `signature` parameters below.
 
 ### icon
 
