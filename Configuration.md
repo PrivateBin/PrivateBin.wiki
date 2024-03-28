@@ -224,6 +224,8 @@ This option as introduced with the name switch of ZeroBin to PrivateBin. By defa
 
 The `base64version` option in the `[main]` section found in version 0.20 to 0.22 is deprecated and is replaced by the simpler `zerobincompatibility`.
 
+**NOTE:** the community has developed patches for old [ZeroBin to turn it into readonly mode](https://github.com/sebsauvage/ZeroBin/issues/119). This is a better alternative to enabling this option, as you then can start a new fresh instance of PrivateBin.
+
 ### httpwarning
 
 By default, PrivateBin displays a warning when it is accessed over an insecure URL. Usually, this includes HTTP URLs, but we e.g. try to consider `.onion` URLs or local dev setups (`localhost` etc.) secure too. The exact behaviour, however, depends on your browser.
