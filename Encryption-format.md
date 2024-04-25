@@ -11,7 +11,7 @@ All of the used data types and JSON structures can be found in self-documenting 
 
 ### Data passed in
 
-User created paste content. This is to be encrypted.
+User created paste content. This is to be encrypted. [[ref](https://github.com/PrivateBin/PrivateBin/blob/master/js/types.jsonld#L13)]
 ```
 paste_data: UTF-8 string containing a JSON structure with the different components of the paste
 paste_data_json = {
@@ -25,9 +25,9 @@ paste_data_json = {
 }
 ```
 
-User set options and encryption params. This is authenticated, but not encrypted.  
+User set options and encryption params. This is authenticated, but not encrypted. [[ref](https://github.com/PrivateBin/PrivateBin/blob/master/js/pastemeta.jsonld#L6)] 
 ```
-paste_meta: UTF-8 string containing a JSON structure with the meta data of the paste
+paste_meta: UTF-8 string containing a JSON structure with the authenticated meta data of the paste
 paste_meta_json = [
     [
         base64(cipher_iv),
@@ -44,7 +44,7 @@ paste_meta_json = [
     burn-after-reading flag - 1 or 0
 ]
 ```
-Comments are similar, but slightly different.
+Comments are similar, but slightly different. [[ref](https://github.com/PrivateBin/PrivateBin/blob/master/js/types.jsonld#L24)]  [[ref2](https://github.com/PrivateBin/PrivateBin/blob/master/js/comment.jsonld#L28)]
 ```
 comment_data_json = {
     "comment": "text content of the comment",
