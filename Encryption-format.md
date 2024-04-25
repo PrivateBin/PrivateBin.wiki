@@ -120,7 +120,7 @@ Paste format:
 ```
 {
     "v": 2,
-    "adata": paste_meta,
+    "adata": paste_aadata,
     "ct": base64(cipher_text),
     "meta": {
         "expire": "5min" # generated client side on paste creation, not returned by server
