@@ -83,6 +83,8 @@ if a paste_password has been specified:
 
     paste_passphrase = random(32) + paste_password
 
+**Note**: These *`random(32)`* bytes are important. You may want to temporarily store this in a variable. These bytes encoded in base58 form the fragment part (characters after `#`) of paste url. 
+
 Processing of the paste_data, if compression is enabled (the default):
 
     paste_blob = zlib.compress(paste_data)
