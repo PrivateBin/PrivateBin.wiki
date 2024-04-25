@@ -10,7 +10,7 @@ All of the used data types and JSON structures can be found in self-documenting 
 ## Preparation
 
 ### Data passed in
-The following data is what we pass in:
+The following data is what we pass in. For details see
 
 ```
 paste_password: UTF-8 string
@@ -40,6 +40,13 @@ paste_meta_json = [
     open-discussion flag - 1 or 0,
     burn-after-reading flag - 1 or 0
 ]
+```
+
+```
+comment_data_json = {
+    "comment": "text content of the comment",
+    "nickname": "comment_maker_nick"
+}
 
 # comments have a simpler meta format:
 comment_meta_json = [
