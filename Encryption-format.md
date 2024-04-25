@@ -25,10 +25,10 @@ paste_data_json = {
 }
 ```
 
-User set options and encryption params. This is authenticated, but not encrypted. [[ref](https://github.com/PrivateBin/PrivateBin/blob/master/js/pastemeta.jsonld#L6)] 
+User set options and encryption params. This is authenticated, but ***not*** encrypted. [[ref](https://github.com/PrivateBin/PrivateBin/blob/master/js/pastemeta.jsonld#L6)] 
 ```
-paste_meta: UTF-8 string containing a JSON structure with the authenticated meta data of the paste
-paste_meta_json = [
+paste_aadata: UTF-8 string containing a JSON structure with the additional authenticated [meta] data of the paste
+paste_aadata_json = [
     [
         base64(cipher_iv),
         base64(kdf_salt),
@@ -51,8 +51,8 @@ comment_data_json = {
     "nickname": "comment_maker_nick"
 }
 
-# comments have a simpler meta format too
-comment_meta_json = [
+# comments have a simpler aadata format too
+comment_aadata_json = [
     base64(cipher_iv),
     base64(kdf_salt),
     kdf_iterations,
