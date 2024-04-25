@@ -10,10 +10,9 @@ All of the used data types and JSON structures can be found in self-documenting 
 ## Preparation
 
 ### Data passed in
-The following data is what we pass in. For details see
 
+User created paste content. This is to be encrypted.
 ```
-paste_password: UTF-8 string
 paste_data: UTF-8 string containing a JSON structure with the different components of the paste
 paste_data_json = {
     "paste": "text content of the paste",
@@ -24,6 +23,10 @@ paste_data_json = {
         "https://example.com/"
     ]
 }
+```
+
+User set options and encryption params. This is authenticated, but not encrypted.  
+```
 paste_meta: UTF-8 string containing a JSON structure with the meta data of the paste
 paste_meta_json = [
     [
@@ -41,14 +44,14 @@ paste_meta_json = [
     burn-after-reading flag - 1 or 0
 ]
 ```
-
+Comments are similar, but slightly different.
 ```
 comment_data_json = {
     "comment": "text content of the comment",
     "nickname": "comment_maker_nick"
 }
 
-# comments have a simpler meta format:
+# comments have a simpler meta format too
 comment_meta_json = [
     base64(cipher_iv),
     base64(kdf_salt),
@@ -60,9 +63,16 @@ comment_meta_json = [
     compression type - "zlib" or "none"
 ]
 ```
-The children may contain external URLs (privatebin pastes or other websites) or just paste IDs followed by the key. Both don't include a password, so users have the option of linking to a new paste without giving access, if they change the password during the clone.
 
-Note that ECMA script strings are UTF-16 encoded (this includes contents of form fields retrieved via the DOM on a otherwise UTF-8 encoded web page) and need to be converted to UTF-8 first.
+Paste password, if provided, is used in deriving encryption key. 
+The key encrypts the paste and all its comments.
+```
+paste_password: UTF-8 string
+```
+
+**Note**: Paste children may contain external URLs (privatebin pastes or other websites) or just paste IDs followed by the key. Both don't include a password, so users have the option of linking to a new paste without giving access, if they change the password during the clone.
+
+**Note**: ECMA script strings are UTF-16 encoded (this includes contents of form fields retrieved via the DOM on a otherwise UTF-8 encoded web page) and need to be converted to UTF-8 first.
 
 ### Process data
 If paste_password is an empty string:
