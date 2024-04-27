@@ -77,13 +77,15 @@ paste_password: UTF-8 string
 ### Process data
 If paste_password is an empty string:
 
-    paste_passphrase = random(32) # 32 bytes
+    paste_key = random(32) # 32 bytes
+    paste_passphrase = paste_key
 
 if a paste_password has been specified:
 
-    paste_passphrase = random(32) + paste_password
+    paste_key = random(32) # 32 bytes
+    paste_passphrase = paste_key + paste_password # string/byte concatenation
 
-**Note**: These *`random(32)`* bytes are important. You may want to temporarily store this in a variable. These bytes encoded in base58 form the fragment part (characters after `#`) of paste url. 
+**Note**: These *`random(32)`* bytes in the paste_key are important to keep around till the end. Use a [cryptographically secure random number generator](https://en.wikipedia.org/wiki/Cryptographically_secure_pseudorandom_number_generator) to generate them. These bytes encoded in base58 form the fragment part (characters after `#`) of paste url.
 
 Processing of the paste_data, if compression is enabled (the default):
 
@@ -109,6 +111,21 @@ Since passwords and keys are usually too short to be usable for encryption, it i
     cipher_tag_size = 128
 
     cipher_text = cipher(AES(kdf_key), GCM(iv, paste_meta), paste_blob)
+
+## URL format of the paste
+
+After submitting the paste (see format below) via POST request, the API will reply with a JSON string containing a status of the operation and either an error message or the id of the stored paste. You can use this to concatenate the final URL string, as follows:
+
+    privatebin_url = "https://example.com/?"
+    paste_id = ... # received from the API
+    encoded_key = base58(paste_key) # for paste_key, see above
+    paste_url = privatebin_url + paste_id + "#" + encoded_key
+
+Alternatively, as of PrivateBin > 1.7, to create a URL that upon opening, asks the user for confirmation to load the paste, adds a dash after the fragment:
+
+    paste_url = privatebin_url + paste_id + "#-" + encoded_key
+
+This second URL type is intended to be used with burn-after-reading pastes, so that URL-scanners used in email- or chat-security systems, that execute the JavaScript, don't trigger the deletion of the paste. But you can choose to generate burn-after-reading pastes and not use this URL type or use this type for regular pastes.
 
 ## Format version 2 (PrivateBin >= 1.3)
 
