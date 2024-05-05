@@ -22,13 +22,15 @@ The full URL, with the domain name and directories that point to the PrivateBin 
 
 The instance will work without this setting, but it is required to allow Opengraph images to be displayed on social networks, when a link is shared on such a site.
 
-### discussion / opendiscussion
+### discussion / opendiscussion / discussiondatedisplay
 
 The `discussion` option enables or disables the discussion feature, defaults to true.
 
 If disabled users can't create new pastes with discussions or post replies to existing pastes with discussions. Already existing discussions will remain visible.
 
 The `opendiscussion` flag allows to preselect the discussion option, defaults to false.
+
+The `discussiondatedisplay` flag allows to disable the display of dates & times in the comments of discussions, defaults to false. Note that internally the creation time will still get tracked in order to sort the comments by creation time, but you can choose not to display them to allow your commenters some additional privacy.
 
 ### password
 
