@@ -2,7 +2,7 @@ This is an internal checklist of things not to forget before releasing a new Pri
 
 ## Preparations
 
-1. update [README.md](https://github.com/PrivateBin/PrivateBin/blob/master/README.md), [INSTALL.md](https://github.com/PrivateBin/PrivateBin/blob/master/INSTALL.md), [CHANGELOG.md](https://github.com/PrivateBin/PrivateBin/blob/master/CHANGELOG.md) and [CREDITS.md](https://github.com/PrivateBin/PrivateBin/blob/master/CREDITS.md)
+1. update [README.md](https://github.com/PrivateBin/PrivateBin/blob/master/README.md), [CHANGELOG.md](https://github.com/PrivateBin/PrivateBin/blob/master/CHANGELOG.md), [CREDITS.md](https://github.com/PrivateBin/PrivateBin/blob/master/CREDITS.md) and [doc/Installation.md](https://github.com/PrivateBin/PrivateBin/blob/master/doc/Installation.md)
 1. increment version number: `make increment VERSION=1.2.3`
 1. rerun a full phpunit test suite: `make test`
 1. manually retest key functions on a site with the latest code, especially looking for visual glitches.
