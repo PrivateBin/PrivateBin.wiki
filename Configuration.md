@@ -110,6 +110,10 @@ Currently supported templates are ([Preview](./Templates#templates-included-in-p
 * bootstrap-compact-page
 * page
 
+### info
+The text displayed at the bottom right can be customized respectively replaced here. Disabled by default.
+You can e.g. use this [to link legal texts](https://github.com/orgs/PrivateBin/discussions/1374) such as a privacy policy or an imprint without needing to customize and maintain a whole new [template](#template).
+
 ### notice
 
 This is an optional notice message displayed above the text input. Disabled by default.
