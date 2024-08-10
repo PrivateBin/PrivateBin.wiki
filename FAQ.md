@@ -22,7 +22,6 @@ Please have a look at these questions *before* opening an issue in this repo.
   * [How should I setup HTTPS?](#how-should-i-setup-https)
   * [The dark syntax highlighting looks broken, how can I fix that?](#the-dark-syntax-highlighting-looks-broken-how-can-i-fix-that)
   * [How can I change the "PrivateBin" name used on the website?](#how-can-i-change-the-privatebin-name-used-on-the-website)
-  * [How to fix "There is no suitable CSPRNG installed on your system"?](#how-to-fix-there-is-no-suitable-csprng-installed-on-your-system)
   * [Why does the "Loading…" message not go away?](#why-does-the-loading-message-not-go-away)
   * [How to make PrivateBin work on my Android phone with data saver mode?](#user-content-how-to-make-privatebin-work-on-my-android-phone-with-data-saver-mode)
   * [How to make PrivateBin work when using Cloudflare for DDoS protection?](#user-content-how-to-make-privatebin-work-when-using-cloudflare-for-ddos-protection)
@@ -252,28 +251,6 @@ Try switching to [the `sons-of-obsidian` syntax highlighting theme](https://gith
 If you just want to change the name and it should be the same in all languages, just set the [option `name` in your configuration file](./Configuration#name).
 
 If you would also like to change other texts or links, you should change the [translation](./Translation) files in the `i18n/` folder. The title, the "Ignorance is bliss" motto and the message explaining about the project are right at the top of those files. This way you can have your very own English "FishBin", German "FischEimer" and Chinese "鱼缸" all on one site.
-
-### How to fix "There is no suitable CSPRNG installed on your system"?
-
-This error means you do not have a cryptographically secure random number generator available on your system. This is a [requirement](./Installation#requirements) of PrivateBin for security reasons.
-
-If you think you have at least one secure CSPRNG installed, you can use the following test script to check which secure PRNG you actually support:
-```php
-<?php
-echo '<pre>PHP version used: ', PHP_VERSION, PHP_EOL,
-    'extension libsodium is loaded: ',
-    (extension_loaded('libsodium') ? 'true' : 'false'), PHP_EOL,
-    '/dev/urandom exists and is readable: ',
-    (is_readable('/dev/urandom') ? 'true' : 'false'), PHP_EOL,
-    'extension mcrypt is loaded: ',
-    (extension_loaded('mcrypt') ? 'true' : 'false'), PHP_EOL,
-    'function mcrypt_create_iv exists: ',
-    (function_exists('mcrypt_create_iv') ? 'true' : 'false'), PHP_EOL,
-    'extension com_dotnet is loaded: ',
-    (extension_loaded('com_dotnet') ? 'true' : 'false'), '</pre>';
-```
-
-If all these checks fail, you need to either: upgrade to PHP 7, [install libsodium](https://paragonie.com/book/pecl-libsodium/read/00-intro.md#installing-libsodium), add `/dev/urandom` to your `open_basedir` setting, install mcrypt (which also needs access to `dev/urandom`, so `open_basedir` must also be set) or install com_dotnet.
 
 ### Why does the "Loading…" message not go away?
 
