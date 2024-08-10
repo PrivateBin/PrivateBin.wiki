@@ -118,7 +118,7 @@ However, people have different security requirements and sometimes a fast way to
 
 You cannot do it that easily, because the whole purpose of PrivateBin is to encrypt the pastes. And this is done in your browser using JavaScript.
 
-You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](./API). We do also provide a [A proof-of-concept CLI client](https://github.com/PrivateBin/PrivateBin-Cli) that does this.
+You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](./API). There are [several community implementations of CLI clients](https://github.com/PrivateBin/PrivateBin-Cli) that do this.
 
 ### Why does it not load embedded images?
 
@@ -346,7 +346,7 @@ PrivateBin does not have a concept of access control in itself, but a read-only 
 * This may enable phishing, e.g. an attacker could fake a login page.
 * There may be other security issues that are not obvious at the first sight.
 
-* **Method 1:** If you are only uploading pastes from the [CLI client](https://github.com/PrivateBin/PrivateBin-Cli), you can create a [custom template](Templates) which strips out the New/Send buttons. However this will not prevent smarter users crafting a POST request themselves.
+* **Method 1:** If you are only uploading pastes from a [CLI client](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients), you can create a [custom template](Templates) which strips out the New/Send buttons. However this will not prevent smarter users crafting a POST request themselves.
 * **Method 2:** In your web server's virtual host config, you could require basic authentication for POST requests. This means anyone can read the pastes but in order to submit one you need to log in.
 * **Method 3:** This is the most secure method, but also the most complex. You could run 2 instances of PrivateBin, one which is protected behind some basic authentication or an obscure URL, and another which runs as a user which doesn't have filesystem/database write access. Both can use the same install files but you can use the `CONFIG_PATH` environment variable to configure each one as necessary. The rewriting of URLs would have to be done in your web server.
 
