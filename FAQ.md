@@ -118,7 +118,7 @@ However, people have different security requirements and sometimes a fast way to
 
 You cannot do it that easily, because the whole purpose of PrivateBin is to encrypt the pastes. And this is done in your browser using JavaScript.
 
-You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](./API). There are [several community implementations of CLI clients](https://github.com/PrivateBin/PrivateBin-Cli) that do this.
+You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](./API). There are [several community implementations of CLI clients](./Third-party-clients) that do this.
 
 ### Why does it not load embedded images?
 
