@@ -1,5 +1,7 @@
 Need a server to paste your texts? Here is a list of instances to choose from (in not necessarily objective order).
 
+Want to add your instance to this list? Just edit this wiki page and add your site on top. You can also add instances without registration at https://privatebin.info/directory/
+
 ## PrivateBin 1.5
 URL | forced HTTPS | file upload | other
 ----|:------------:|:-----------:|------
@@ -86,5 +88,3 @@ URL | Version | forced HTTPS | other
 https://paste.scurvynet.com | 0.19 fork | :heavy_check_mark: | bootstrap theme, file upload
 https://n.wzm.me | 0.19 fork | :heavy_check_mark: | self-signed cert, custom theme
 http://0bin.net | Python rewrite | :white_large_square: | custom theme, file upload
-
-Want to add your instance to this list? Just edit this wiki page and add your site on top. You can also add instances without registration at https://privatebin.info/directory/ .
