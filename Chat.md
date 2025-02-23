@@ -1,0 +1,1 @@
+Welcome to #linux! New community Code of Conduct and Staff Application form: https://linux.chat/news -- Forum: https://linux.forum -- Pastebin: https://paste.linux.chat/ -- Mastodon: https://linux.social/invite/zc2Gj5r8 -- Need an op? !ops <reason> or join #linux-ops
