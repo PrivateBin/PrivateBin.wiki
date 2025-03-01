@@ -26,7 +26,7 @@ While no dedicated RPM has been created yet, there is a [guide on how to handle 
 
 ## NixOS
 
-There's a proper module support in NixOS. For an up-to-date info about available options please visit [official options search](https://search.nixos.org/options?query=services.privatebin). Simple configuration would look somewhat like this:
+There's a proper module support in NixOS. For up-to-date info about available options, please visit [the official options search](https://search.nixos.org/options?query=services.privatebin). Simple configuration would look somewhat like this:
 ```nix
 services.privatebin = {
   enable = true;
