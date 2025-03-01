@@ -23,3 +23,17 @@ PrivateBin can be installed as an RPM from the [Open Build Service](https://buil
 ## Red Hat / CentOS / Fedora / AlmaLinux / Rocky / Oracle / Amazon Linux
 
 While no dedicated RPM has been created yet, there is a [guide on how to handle the installation](https://github.com/PrivateBin/PrivateBin/wiki/Installation-on-Red-Hat-with-SELinux), particularly addressing how to set up the SElinux contexts correctly.
+
+## NixOS
+
+There's a proper module support in NixOS. For an up-to-date info about available options please visit [official options search](https://search.nixos.org/options?query=services.privatebin). Simple configuration would look somewhat like this:
+```nix
+services.privatebin = {
+  enable = true;
+  enableNginx = true;
+  virtualHost = "privatebin.example.com";
+  settings = {
+    main.name = "My own PrivateBin running on NixOS.";
+  };
+};
+```
