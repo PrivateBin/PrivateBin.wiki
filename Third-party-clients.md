@@ -1,6 +1,7 @@
 Here is a list of clients, which implement the [PrivateBin API](https://github.com/PrivateBin/PrivateBin/wiki/API) which you can use with any PrivateBin instance of your choice:
 
 * [PBinCLI](https://github.com/r4sas/PBinCLI) (Python 3)
+* [privatebin](https://github.com/Ravencentric/privatebin) (Python 3)
 * [cpaste](https://git.cryptomilk.org/projects/cpaste.git/tree/cpaste) (Python 3)
 * [privatebin-cli](https://github.com/amine7536/privatebin-cli) (nodejs)
 * [PrivateBin-Groovy](https://github.com/kkingsley-BF/PrivateBin-Groovy/blob/master/Paste.groovy) (Groovy)
