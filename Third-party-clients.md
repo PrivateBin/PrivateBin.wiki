@@ -13,3 +13,4 @@ Here is a list of clients, which implement the [PrivateBin API](https://github.c
 * [PrivateBinSharp](https://github.com/xXBuilderBXx/PrivateBinSharp) (C#)
 * [PBCLI](https://github.com/Mydayyy/pbcli) (Rust)
 * [Share Paste O₂](https://github.com/nain-F49FF806/sharepaste.oo) (Android: Kotlin + Rust)
+* [Send-ToPrivateBin](https://github.com/AlastorVance/Send-ToPrivateBin) (PowerShell)
