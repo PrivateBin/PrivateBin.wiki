@@ -12,12 +12,11 @@ This is an internal checklist of things not to forget before releasing a new Pri
 ## Release
 
 1. tag latest release as a signed tag, push it to github, sign the release archives and update the release page with the latest CHANGELOG.md entry: `make sign VERSION=1.2.3`
-1. generate and publish [phpunit coverage report](https://privatebin.info/coverage/)
-1. generate and publish [php source code documentation](https://privatebin.info/codedoc/)
+1. generate coverage reports & API docs using `make coverage doc` and publish into the [pelican repository](https://github.com/PrivateBin/privatebin.info-pelican)
 1. check that [configuration](Configuration) wiki page is still up to date
 1. update screenshots for all templates and replace those on the [template](Templates) wiki page
-1. Update frontpage of the [project site](https://privatebin.info/) based on README.md
-1. update the docker container
+1. Update frontpage of the [project site](https://privatebin.info/) based on README.md in the [pelican repository](https://github.com/PrivateBin/privatebin.info-pelican)
+1. update the docker containers
 1. update the [stable demo](https://privatebin.net/) site
 1. announce the release
 1. update the version in [helm-chart/charts/privatebin/Chart.yaml](https://github.com/PrivateBin/helm-chart/blob/master/charts/privatebin/Chart.yaml#L3)
