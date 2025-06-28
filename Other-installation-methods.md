@@ -10,7 +10,7 @@ Several cloud providers offer one-click-installations for PrivateBin in their Ma
 
 ## Docker
 
-PrivateBin can be installed from the [Docker hub](https://hub.docker.com/r/privatebin/nginx-fpm-alpine/). There are also [images provided by third-parties](https://github.com/PrivateBin/PrivateBin/wiki/Docker#third-party-maintained-docker-images).
+PrivateBin can be installed from the [Docker hub](https://hub.docker.com/r/privatebin/nginx-fpm-alpine/), see [details](https://github.com/PrivateBin/PrivateBin/wiki/Docker).
 
 ## Kubernetes
 
