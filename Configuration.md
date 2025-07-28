@@ -99,18 +99,19 @@ Size limit per paste and comment in bytes, defaults to 10 Mibibytes (10485760 by
 
 ### template
 
-PrivateBin template to use, the default one is `bootstrap`. The templates can be found in the folder `tpl/` and are saved as `php` files, i.e. `tpl/bootstrap.php`.
+PrivateBin template to use, the default one is `bootstrap`. The templates can be found in the folder `tpl/` and are saved as `php` files, i.e. `tpl/bootstrap5.php`.
 
 Currently supported templates are ([Preview](./Templates#templates-included-in-privatebin)):
+* bootstrap5
 * bootstrap
 * bootstrap-page
 * bootstrap-dark
 * bootstrap-dark-page
 * bootstrap-compact
 * bootstrap-compact-page
-* page
 
 ### info
+
 The text displayed at the bottom right can be customized respectively replaced here. Disabled by default.
 You can e.g. use this [to link legal texts](https://github.com/orgs/PrivateBin/discussions/1374) such as a privacy policy or an imprint without needing to customize and maintain a whole new [template](#template).
 
@@ -202,9 +203,9 @@ When using YOURLS as a `"urlshortener"` config item:
 
 ### icon
 
-PrivateBin creates avatars for users commenting with a nickname on pastes. These avatars are generated from the IP of the user commenting, which is a potential vulnerability, which may allow an attacker to guess the IP of the user, who published the comment. This issue has been found in a [security audit](https://defuse.ca/audits/zerobin.htm) (2.4.). For maximum security you can therefore disable this feature.
+PrivateBin creates avatars for users commenting with a nickname on pastes. These avatars are generated from the IP of the user commenting, which is a potential vulnerability, which may allow an attacker to guess the IP of the user, who published the comment. This issue has been found in a [security audit (section 2.4.)](https://defuse.ca/audits/zerobin.htm). For maximum security you can therefore disable this feature.
 
-The possible settings for this option are `"identicon"` (the default), `"jdenticon"`, `"vizhash"` and `"none"`. Classic ZeroBin always used `vizhash`. With release 1.0 we switched to the better supported `identicon` library.
+The possible settings for this option are `"jdenticon"` (the default), `"identicon"`, `"vizhash"` and `"none"`. Classic ZeroBin always used `vizhash`. With release 1.0 we switched to the better supported `identicon` library and with release 2.0.0 to the `jdenticon` library, which doesn't use the GD library.
 
 **Important:** When setting this option to `"none"`, make sure the string is quoted as otherwise it will be interpreted as `False` and therefore reset to the default value.
 
@@ -226,9 +227,7 @@ Notes:
 
 ### zerobincompatibility
 
-This option as introduced with the name switch of ZeroBin to PrivateBin. By default it is disabled and therefore prevents the use of some deprecated, outdated features of PrivateBin, which were used in ZeroBin. For full compatibility with ZeroBin and to be able to decrypt old pastes, you would enable this option. However this is not recommend for new installations as it weakens the security of your PrivateBin instance.
-
-The `base64version` option in the `[main]` section found in version 0.20 to 0.22 is deprecated and is replaced by the simpler `zerobincompatibility`.
+This option is no longer used as of version 2.0.0. The `base64version` option in the `[main]` section found in version 0.20 to 0.22 is deprecated and was replaced by the simpler `zerobincompatibility`.
 
 **NOTE:** the community has developed patches for old [ZeroBin to turn it into readonly mode](https://github.com/sebsauvage/ZeroBin/issues/119). This is a better alternative to enabling this option, as you then can start a new fresh instance of PrivateBin.
 
@@ -282,4 +281,6 @@ It is suggested to only adjust the `limit` down if your installation has many us
 
 The sections `[model]` and `[model_options]` control how your pastes are stored. Currently PrivateBin stores its pastes as flat files by default (`[model]` section, `class = Filesystem`) and the option `dir` in the section `[model_options]` tells it in what folder to store them. Note that this directory needs to be writable for the process running PHP (i.e. your webserver, FPM or CGI process).
 
-Alternatively you can store the pastes in a relational database (`[model]` section, `class = Database`). This is tested with MySQL, PostgreSQL and SQLite and examples for these MySQL and SQLite databases are provided in commented form. A more detailed explanation of the database feature can be found in the [installation instructions](Installation#using-a-database-instead-of-flat-files).
+Alternatively you can store the pastes in a relational database (`[model]` section, `class = Database`). This was tested with MySQL, PostgreSQL and SQLite and examples for these databases are provided in commented form. A more detailed explanation of the database feature can be found in the [installation instructions](https://github.com/PrivateBin/PrivateBin/blob/master/doc/Installation.md#using-a-database-instead-of-flat-files).
+
+Finally, several [cloud storage backends](https://github.com/PrivateBin/PrivateBin/blob/master/doc/Installation.md#cloud-storage-backends) are supported, such as S3 with Ceph or AWS and Google Cloud Storage.
