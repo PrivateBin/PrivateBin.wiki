@@ -16,12 +16,17 @@ To enable the use of a template, configure its name (without the `.php` ending) 
 
 ## Templates included in PrivateBin
 
+### bootstrap5
+
+This is a [bootstrap 5 CSS](http://getbootstrap.com/) based PrivateBin template and the default as of 2.0.0:
+
+![bootstrap5 PrivateBin template](https://privatebin.info/img/1.7.3/bootstrap5.png)
+
 ### bootstrap
 
-This is a [bootstrap CSS](http://getbootstrap.com/) based PrivateBin template and the default as of 0.20:
+This is a [bootstrap 3 CSS](http://getbootstrap.com/) based PrivateBin template and was the default as of 0.20 until 1.7.8:
 
 ![bootstrap PrivateBin template](https://privatebin.info/img/1.0/bootstrap.png)
-
 
 ### bootstrap-compact
 
@@ -49,10 +54,3 @@ Based on the [darkstrap](https://github.com/danneu/darkstrap) bootstrap CSS them
 Not everybody liked the order of the "New" and "Send" buttons so they were switched for usability reasons. For those preferring the order as in the classic "page"-template there is this [darkstrap](https://github.com/danneu/darkstrap) based theme:
 
 ![bootstrap PrivateBin template](https://privatebin.info/img/1.0/bootstrap-dark-page.png)
-
-
-### page
-
-This is the classic ZeroBin template as used until 0.19 Alpha:
-
-![page PrivateBin template](https://privatebin.info/img/1.0/page.png)
