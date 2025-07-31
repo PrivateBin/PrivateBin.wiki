@@ -180,9 +180,9 @@ Because we implemented [Subresource Integrity (SRI)](https://www.w3.org/TR/SRI/)
 1. Run the PHP unit tests, as described above
 2. Deploy the updated JavaScript file(s) _and_ the updated templates to your webserver
 
-If you do not have php runtime in your local development environment, there are 2 other ways to generate SRI:
+If you do not have PHP runtime in your local development environment, there are 2 other ways to generate SRI:
 
 1. You may run `openssl dgst -sha512 -binary js/privatebin.js | openssl enc -base64` from the project main folder to generate SRI. This method is preferred when your development environment is Linux based. You may find this method does not work properly on Windows even if you have WSL installed, this is because your git configuration maybe converting line ending between windows style (CRLF) and Unix style (LF).
 2. You may run `await fetch('/js/privatebin.js').then(r => r.blob()).then(b => b.arrayBuffer()).then(t => crypto.subtle.digest('SHA-512', t)).then(hab => console.log(btoa(String.fromCharCode(...new Uint8Array(hab)))))` directly from your browser web console to generate SRI, after you navigate to your server with modified code deployed. This method is guaranteed to work across the platforms but require your own valid deployment available.
 
-Of course you can also manually adjust the hashes in the template files. For more information how to do this [have a look at this article](https://scotthelme.co.uk/subresource-integrity/) or e.g. use [some online generator](https://www.srihash.org/).
+Of course you can also manually adjust the hashes in [`lib/Configuration.php`](https://github.com/PrivateBin/PrivateBin/blob/743509773122a5bbefb9eb5e9086662d43e0c955/lib/Configuration.php#L109). For more information how to do this [have a look at this article](https://scotthelme.co.uk/subresource-integrity/) or e.g. use [some online generator](https://www.srihash.org/).
