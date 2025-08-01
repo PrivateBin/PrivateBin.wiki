@@ -37,28 +37,29 @@ We [asked the ZeroBin community](https://github.com/elrido/ZeroBin/issues/79) wh
 
 ### Why have you changed your name?
 
-PrivateBin started as a fork of [ZeroBin](https://github.com/sebsauvage/ZeroBin). The fork continued development after ZeroBin stopped being updated. Many new features were added, the general code structure improved and many security vulnerabilities fixed. Therefore it seemed appropriate to change the forks name, to reflect the huge development efforts which lead to the improved PrivateBin.
+PrivateBin started as a fork of [ZeroBin](https://github.com/sebsauvage/ZeroBin). The fork continued development after ZeroBin stopped getting updated. Many new features got added, the general code structure improved and security vulnerabilities addressed. It therefore seemed appropriate to change the forks' name, reflecting these development efforts.
 
 ### If I use PrivateBin and post the link in a forum, in social media, etc. is my content secure?
 
-As long as you set no password, **everyone who has the link can decrypt the content of a PrivateBin**!
-The only way to prevent this is to set a long, secure password when posting. You can find many tips on how to create secure password online, one of the most famous ones is shown in [this xkcd comic](https://www.xkcd.com/936/) ([explanation](https://www.explainxkcd.com/wiki/index.php/936:_Password_Strength)).
+As long as you do not set a password, **everyone who gets the link can decrypt the contents of a PrivateBin document**!
+The only way to prevent this is to set a long, secure password when creating a new document. You can find many hints on how to create secure password online, such as the method outlined in [this xkcd comic](https://www.xkcd.com/936/) ([explanation](https://www.explainxkcd.com/wiki/index.php/936:_Password_Strength)).
 
 ### Which PrivateBin server should I use?
 
-Generally it is recommend to host your own instance of PrivateBin. You can do this with cheap equipment directly at home, if you do not fear setting up a server.
+It is recommended to host your own instance of PrivateBin. You can do this on cheap equipment directly at home, if you are not afraid of setting up a server or can use containers, on a NAS device or similar.
 
-If you cannot do this, you need to find a server that you trust. On the one hand this means you have to trust the server operator. For this a relative or friend may help you or even set up an instance.
+Alternatively, find a server that you can trust. Ideally this means you can trust in the server operator. For this a relative or friend may help you or might even set up an instance for you.
 
-If you decide to use one of the sites listed in the [public directory](https://privatebin.info/directory/) you should check the technical measures the server administrator used, to decide if you can trust the server. Here is a small checklist:
+If you decide to use someone else's instance, you should check the technical protection measures used, to decide if you trust the setup. Here is a small checklist:
 
 * Check if the server uses HTTPS in the address bar of your browser. On `https://privatebin.net/` you can see that it does, because the address starts with `https:`.
-* Enter the web address into https://www.ssllabs.com/ssltest/ and let it check the server. The site checks the HTTPS configuration. We recommend that servers have at least an **A rating**. If they have less, you might look for a better server. If they have A+ you are on a good site!
-* Enter the web address into https://securityheaders.io/. Here we also recommend an **A rating** or better.
+* Enter the web address into https://www.ssllabs.com/ssltest/ and let it check the server. This service checks the HTTPS configuration. Look for at least an **A rating**.
+* Enter the web address into https://securityheaders.io/ and look for at least an **A rating**.
+* Enter the web address into https://developer.mozilla.org/en-US/observatory and look for at least an **A rating**.
 
-You [can also use our convenient PrivateBin server directory](https://privatebin.info/directory/), which has included many of such basic security checks to help you choose a server that fits you. Note, however, ideally, you should always choose a server of a server operator you trust.
+You [can also use the PrivateBin instance directory](https://privatebin.info/directory/), which includes several basic security checks to help you choose a server that fits your needs. Though if you can, you should prefer an instance by a server operator you personally trust.
 
-If a requirement is not fulfilled but you still want to use a server, it is a good idea to contact the server administrator and ask them to improve it.
+If a requirement is not fulfilled, but you still want to use a server, it is a good idea to contact the server administrator and ask them to improve it.
 
 ### The URL is so long. Can't I just use an URL shortener?
 
@@ -72,22 +73,23 @@ If you use an URL shortener, we recommend that you set a password and/or use a s
 
 If these requirements are fulfilled, you may consider to use it. If you additionally selected to destroy the PrivateBin on the first visit (burn after reading) or you did set a strong password on your paste (see [this question](#if-i-use-privatebin-and-post-the-link-in-a-forum-in-social-media-etc-is-my-content-secure)), you can be fairly sure that nobody intercepts your message.
 
-For server admins we do actually [provide a way](./Configuration#urlshortener) to integrate an URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance and with the same security considerations as the PrivateBin instance itself. Open-source software for this is available, e.g. [YOURLS](https://yourls.org/).
+For server admins we do actually [provide ways](./Configuration#urlshortener) to integrate a URL shortener into PrivateBin. It is strongly suggested to set up that shortener alongside on the same server instance and with the same security considerations as the PrivateBin instance itself. Open-source software for this is available, e.g. [YOURLS](https://yourls.org/).
 
 For additional information on URL shortener security and usage, read issue [#725](https://github.com/PrivateBin/PrivateBin/issues/725). 
 
 ### How can I delete a paste?
 
-If you are a user of PrivateBin: When you create a paste, apart from the link to the new paste, also a delete link is displayed that you can copy and store for later, in case you want to delete the paste again.
+If you are a user of PrivateBin: When you create a paste, apart from the link to the new paste, a delete link is also displayed, that you can copy and store for later, in case you want to delete the paste again.
 
-Without the delete token, you have to wait until the paste has expired. Visiting the paste after the expiration will guarantee that it is deleted. Otherwise it will get deleted eventually during a purge cycle.
+Without the delete token, you have to wait until the paste has expired. Visiting the paste after the expiration will guarantee that it gets deleted if not already done. Otherwise it will get deleted eventually during a purge cycle.
 
-If you are running your own PrivateBin instance: The paste is stored in the data folder and you can find it (for example using the find or locate commands on Linux) easily, as it is named like the paste ID. This is the part or the URL of the paste between the question mark ("?") and the hash ("#"). With a configured a database, its the row with that value in the ID column.
+If you are running your own PrivateBin instance: The paste is stored in the data folder and you can find it (for example using the find or locate commands on Linux) easily, as it is named like the paste ID. This is the part or the URL of the paste between the question mark ("?") and the hash ("#"). With a configured a database, its the row with that value in the ID column. You can also use the provided administration script to delete documents.
 
 ### Why should I use PrivateBin?
 
 #### As a user...
-* you can keep secrets such as passwords out of chats and share them with others
+
+* you can keep secrets such as passwords, logs, or other personal data out of public chats and share them with others
 * you can choose a trusted provider (maybe a friend or even yourself when self hosting the service)
 * you can share files*
 * and set a limited life time*
@@ -96,29 +98,29 @@ If you are running your own PrivateBin instance: The paste is stored in the data
 \* Only available if the server admin has enabled this feature.
 
 #### As a server admin...
+
 * you are protected against legal orders forcing you to scan the content you receive from your users (which is not possible with PrivateBin, as you don't have the keys of the pastes)
 * you provide a service for [those who need it](https://www.schneier.com/blog/archives/2015/06/why_we_encrypt.html)
 * you can customize the template and code of PrivateBin, everything is open-source
+* you can tweak the configuration and enable or disable features to make the instance fit your needs
 
 ### Should I switch from ZeroBin to PrivateBin?
 
 In short: Yes.
 
-The longer answer is: ZeroBin is not maintained anymore. Using software which is not maintained anymore is generally a bad idea, as it gets no security fixes. In this case you can have a look at the [closed security issues](https://github.com/PrivateBin/PrivateBin/issues?q=label%3Asecurity%2Fprivacy+is%3Aclosed) and you'll see that there were quite a lot. Among others we handled all issues [discovered by a security audit](https://github.com/PrivateBin/PrivateBin/issues/20) from 2014 and we enhanced the security further by implementing additional security features.
-
-You can also look at the release notes of PrivateBin to see what else changed.
+ZeroBin is not maintained anymore and unmaintained software gets no security fixes. If you review the list of [closed security issues](https://github.com/PrivateBin/PrivateBin/issues?q=label%3Asecurity%2Fprivacy+is%3Aclosed), you'll find there have been many over the years. Among others we addressed all issues [reported by a security audit in 2014](https://github.com/PrivateBin/PrivateBin/issues/20) and have since kept implementing additional security features. You can find more details in the [change log](https://github.com/PrivateBin/PrivateBin/blob/master/CHANGELOG.md) and the release notes.
 
 ### But JavaScript encryption is not secure!
 
-Firstly, this is a statement, not a question. Secondly, we acknowledge this and are well aware that JavaScript can't provide the same level of security as other methods can do, because you still need to trust the server administrator not to deliver manipulated scripts. That is why we explicitly mention this conceptual issue [in our Readme](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide).
+We acknowledge this and are well aware that JavaScript can't provide the same level of security as a native client would do, because you still need to trust the server administrator not to deliver manipulated scripts. That is why we explicitly mention this conceptual issue [in our Readme](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide).
 
-However, people have different security requirements and sometimes a fast way to send someone an encrypted message is needed. If you want to be secure against any attacks, we strongly recommend you to **host your own PrivateBin instance** and use transport encryption (HTTPS) to prevent any modification of the data sent and received by PrivateBin.
+However, people do have different security requirements and sometimes a quick way to send someone an encrypted message is needed. If you want to be secure against any attacks, we strongly recommend you to **host your own PrivateBin instance** and use transport encryption (HTTPS) to prevent any modification of the data sent and received by PrivateBin, or use one of the [3rd party clients](./Third-party-clients).
 
 ### Can I upload/download the pastes with curl/wget/…?
 
-You cannot do it that easily, because the whole purpose of PrivateBin is to encrypt the pastes. And this is done in your browser using JavaScript.
+You cannot do it that directly, because the whole purpose of PrivateBin is to encrypt the data on the client side before sending it, such as in your browser using JavaScript.
 
-You could, however, imitate this encryption process in your own tool/application locally and only upload or download the ciphertext. For more information on how to do this, please have a look at our [API docs](./API). There are [several community implementations of CLI clients](./Third-party-clients) that do this.
+You can, however, replicate this encryption process locally and only upload or download this ciphertext. For more information on how to do this, have a look at our [API docs](./API). There are [several community implementations of command line clients](./Third-party-clients) that use this method, letting you create and upload documents from the command line.
 
 ### Why does it not load embedded images?
 
@@ -138,9 +140,9 @@ Note that in some rare cases, a connection can be secure even if you use HTTP. (
 
 However, even in these cases, you may have technical difficulties and PrivateBin may not work as expected, because some browsers limit [some features](https://developer.mozilla.org/docs/Web/Security/Secure_Contexts/features_restricted_to_secure_contexts) such as the Web Crypto API (which PrivateBin makes use of) to a [secure context](https://developer.mozilla.org/docs/Web/Security/Secure_Contexts). A browser known to do this [is Chrome/all Chromium-based browsers](https://github.com/PrivateBin/PrivateBin/issues/441) (since v60).
 This is a deliberate decision of the browser makers (for their reasoning, also see the previous links) and the inclusion of the WebCrypto API is based on [this decision by the W3C](https://github.com/w3c/webcrypto/issues/28).
-**There is nothing PrivateBin can do about this.** Either your browser trusts that is a secure connection and PrivateBin can use the features it needs, or it cannot.
+**There is nothing PrivateBin can do about this.** Either your browser regards a connection as secure and PrivateBin can use the necessary features, or it cannot function.
 
-We will not be adding potentially problematic libraries to work around such an edge-case issue. As a server admin, you could manually do so by adjusting the PrivateBin templates to include another library, but this is done on your own risk.
+We will not be adding potentially problematic libraries to work around such edge-case issues. As a server admin, you could do so by adjusting the PrivateBin templates to include another library, but this is done at your own risk.
 
 ### Why does it show me the error "PrivateBin requires a modern browser to work"?
 
@@ -149,13 +151,13 @@ This error is displayed if the feature detection of PrivateBin discovers that yo
 In most cases, this happens, because [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) and/or the Web Crypto API has been disabled or is unavailable.  
 Internally, we use a WebAssembly library for compression, so when it is disabled you cannot _read_ compressed pastes (note that compression is used by default, so most pastes will likely be compressed). However, you can still _create_ pastes, as PrivateBin can store and read uncompressed pastes.
 
-If the Web Crypto API is unavailable, PrivateBin cannot decrypt or encrypt pastes. As that is the core of what PrivateBin does, it just cannot work. See [the FAQ entry "Why does it show me an error about an insecure connection?"](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
+If the Web Crypto API is unavailable, PrivateBin cannot decrypt or encrypt pastes. As that is the core functionality of PrivateBin, it wont work without it. See [the FAQ entry "Why does it show me an error about an insecure connection?"](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
 
 Here are cases, that are affected by this and the corresponding causes:
 * You use an outdated browser that does not support the WebAssembly, the Web Crypto API or another required feature.
 * (The legacy version of) Edge [does not support the full Web Crypto API](https://github.com/PrivateBin/PrivateBin/issues/468#issuecomment-516299300) PrivateBin uses. To be exact, it misses PBKDF2 support. We recommend to switch to the new Chromium-based Edge instead.
-* [Tor Browser does disable WebAssembly by default.](https://github.com/PrivateBin/PrivateBin/issues/454)
-* and other browsers such as Chrome/Chromium-based ones [disable the Web Crypto API when an insecure connection is used](https://github.com/PrivateBin/PrivateBin/issues/441), i.e. e.g. when you access it over the net via HTTP instead of HTTPS. See [the already referenced FAQ entry](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
+* [Tor Browser disables WebAssembly by default.](https://github.com/PrivateBin/PrivateBin/issues/454)
+* Other browsers such as Chromium-based ones [disable the Web Crypto API when an insecure connection is used](https://github.com/PrivateBin/PrivateBin/issues/441), i.e. when you access it over the net via HTTP instead of HTTPS. See [the already referenced FAQ entry](#why-does-it-show-me-an-error-about-an-insecure-connection) for more details.
 * You are disabling first-party XHR requests using an extension like [uMatrix](https://github.com/gorhill/uMatrix).
 
 If you know another not yet documented case, where this error happens, feel free to create a new issue, or - if you already know the reason for the error - edit this FAQ entry to add it to the list above to document it.
@@ -167,8 +169,8 @@ If you know another not yet documented case, where this error happens, feel free
 The following things are encrypted end-to-end in the browser, before the up- and after the download:
 - paste text (without formatting, which is done after decryption)
 - files and file names
-- user names, if used in a discussion comment
 - discussion comments
+- user names, used in a discussions
 
 What is not encrypted is certain meta data of a paste, in particular:
 - timestamp of the paste or discussion post creation (can be looked up on the filesystem per paste/discussion file or deduced from the server logs)
@@ -193,7 +195,7 @@ Here is the workflow you should use for verifying commits or tags:
 2. Verify the keys. Here are our fingerprints:  
     [@elrido](https://github.com/elrido/): `1C2A 890A F113 5CEC 3681 666A 0F5C 940A 6BD8 1F92`  
     [@rugk](https://github.com/rugk): `ABA9 B8F6 F448 B07F D7EA 4A1A 05D4 0A63 6AFA B34D`    
-    [common git signing key](https://privatebin.info/key/release.asc): `28CA 7C96 4938 EA5C 1481  D42A E11B 7950 E9E1 83DB`  
+    [common git signing key](https://privatebin.info/key/release.asc): `28CA 7C96 4938 EA5C 1481 D42A E11B 7950 E9E1 83DB`  
     You can use `gpg --list-public-keys --fingerprint` to view the fingerprints of all public keys or `gpg --with-fingerprint <keyfile.asc>` to print the fingerprint before you actually import the key.
 3. (Optional) Import the keys [and adjust the trust level](https://www.gnupg.org/gph/en/manual/x334.html). You can either sign the keys with your own or manually set the trust level to the highest one.  
     **Note:** If you only update PrivateBin manually and do not automate the setup you can skip this step.
