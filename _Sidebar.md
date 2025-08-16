@@ -1,0 +1,21 @@
+* [Project Home](https://privatebin.info/)
+* [Demo Instance](https://privatebin.net/)
+* [Instance Directory](https://privatebin.info/directory/)
+* [Third Party Clients](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients)
+* Overview:
+  * [Configuration](https://github.com/PrivateBin/PrivateBin/wiki/Configuration)
+  * [FAQ](https://github.com/PrivateBin/PrivateBin/wiki/FAQ)
+  * [Monitoring](https://github.com/PrivateBin/PrivateBin/wiki/Monitoring-PrivateBin)
+* [Development](https://github.com/PrivateBin/PrivateBin/wiki/Development):
+  * [API](https://github.com/PrivateBin/PrivateBin/wiki/API)
+  * [Encryption format](https://github.com/PrivateBin/PrivateBin/wiki/Encryption-format)
+  * [Templates](https://github.com/PrivateBin/PrivateBin/wiki/Templates)
+  * [Translation](https://github.com/PrivateBin/PrivateBin/wiki/Translation)
+  * [Threat Model](https://github.com/PrivateBin/PrivateBin/wiki/Threat-Model)
+  * [Release Checklist](https://github.com/PrivateBin/PrivateBin/wiki/Release-Checklist)
+* Installation Methods:
+  * [Docker](https://github.com/PrivateBin/PrivateBin/wiki/Docker)
+  * [MS IIS](https://github.com/PrivateBin/PrivateBin/wiki/IIS-Configuration-(Required))
+  * [RedHat with SELinux](https://github.com/PrivateBin/PrivateBin/wiki/Installation-on-Red-Hat-with-SELinux)
+  * [Restrict upload using NGINX](https://github.com/PrivateBin/PrivateBin/wiki/Restrict-upload-using-NGINX)
+  * [Other installation methods](https://github.com/PrivateBin/PrivateBin/wiki/Other-installation-methods)
