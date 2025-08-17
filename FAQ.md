@@ -230,6 +230,9 @@ If you get a message that the signature is untrusted you may have skipped the pr
     ````
 * When using the git verification method, you can also easily verify the new changes, when updating PrivateBin by "pulling" the new changes from this repo. It is enough to just run `git pull --verify-signatures`. It will check the signatures automatically and will notify you if a commit is not signed by a trusted PGP key.
     Note that if you skipped step 3 the imported key is not trusted and the command may fail too. In this case you can just do a usual `git pull` and then use the steps explained above to verify the signature.
+* You can verify the supply-chain integrity by verifying the [SLSA (_Supply-chain Levels for Software Artifacts_)](https://slsa.dev/) signature.
+   To do so manually, you can use the SLSA verifier to verify it with the `multiple.intoto.jsonl` file attached to the GitHub release. See the official guide for details: https://github.com/slsa-framework/slsa-verifier?tab=readme-ov-file#verification-for-github-builders
+   See the issue https://github.com/PrivateBin/PrivateBin/issues/1169 for details on why we introduced this and the official website for [their design goals](https://slsa.dev/).
 
 Currently, we usually sign releases with the "PrivateBin release" key and git commits with individual keys by the developer, who committed them. 
 
