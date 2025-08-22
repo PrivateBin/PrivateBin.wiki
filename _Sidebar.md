@@ -1,5 +1,4 @@
 * [Project Home](https://privatebin.info/)
-* [Demo Instance](https://privatebin.net/)
 * [Instance Directory](https://privatebin.info/directory/)
 * [Third Party Clients](https://github.com/PrivateBin/PrivateBin/wiki/Third-party-clients)
 * Overview:
