@@ -277,6 +277,8 @@ To further reduce the delay caused by the purge, not more then `batchsize` paste
 
 It is suggested to only adjust the `limit` down if your installation has many users and the automatic purge isn't able to keep up with the expiration, when only a maximum of 10 pastes per 5 minutes are purged. On systems storing their data in a database instead of the filesystem (see `model` section below) the `batchsize` can safely be increased to 100 or more. The filesystem data structure is not optimized for searching, hence in that case even finding up to 10 pastes to delete can take a couple of seconds, as it needs to randomly open pastes to check their expiration time. In the database this is done with a single, simple query.
 
+Alternatively, if a frequently triggered background purge is preferred, the automatic purge can be disabled by setting the `limit` to 0 and instead calling the administrative script found in the bin directory with the purge flag via a scheduler, such as `crond` in the desired frequency: `administration --purge` - this will purge all expired pastes incl. comments immediately.
+
 ### model
 
 The sections `[model]` and `[model_options]` control how your pastes are stored. Currently PrivateBin stores its pastes as flat files by default (`[model]` section, `class = Filesystem`) and the option `dir` in the section `[model_options]` tells it in what folder to store them. Note that this directory needs to be writable for the process running PHP (i.e. your webserver, FPM or CGI process).
