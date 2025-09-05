@@ -45,7 +45,7 @@ To make it simple to adopt the projects code style, we provide configurations fo
 
 The `index.php` only loads an autoloader (`lib/auto.php`) and starts the application by instancing the `PrivateBin` singleton.
 
-The main code or **controller** is found in `lib/PrivateBin.php`.
+The main code or **controller** is found in `lib/Controller.php`.
 
 The **data storage abstractions** are found in the `lib/Data/` folder.
 
@@ -126,7 +126,7 @@ We also provide a [Docker container](https://hub.docker.com/r/privatebin/unit-te
 
 1. Add your config option to `cfg/conf.sample.php`.
 2. Add the default value for that config option to `lib/Configuration.php` in the `$_defaults` array.
-3. If you want to use the config option in a template, you have to add it to the `_view` function in `lib/PrivateBin.php`. You can then just use the variable in the template file to conditionally include or exclude HTML code.
+3. If you want to use the config option in a template, you have to add it to the `_view` function in `lib/Controller.php`. You can then just use the variable in the template file to conditionally include or exclude HTML code.
 4. If you want to use it in other parts of the PHP code, you can usually query the config option via the `getKey` method of the `Configuration` object.
 
 A good example of a change, where an option was added is [this one](https://github.com/PrivateBin/PrivateBin/commit/f54036976a486d3f7c83e52fd37ea357fd4e7a62).
