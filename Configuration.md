@@ -188,9 +188,26 @@ The equivalent for Apache, in `.htaccess`, is:
 
 **The value of urlshortener will be accessible within PrivateBin users' browser, handle with caution.**
 
+### shortenbydefault
+
+Optionally, when using a URL shortener and the option `urlshortener` is set, whether to shorten the URL by default when a new document is created, defaults to false.
+
+### shlink
+
+Shlink requires you to make a post call with a generated API key.
+use this section to setup the API key and URL. In order to use this section,
+`urlshortener` needs to point to the base URL of your PrivateBin
+instance with "?shortenviashlink&link=" appended. For example:
+```
+urlshortener = "${basepath}?shortenviashlink&link="
+```
+
+This URL will in turn call YOURLS on the server side, using the URL from
+`apiurl` and the API Key from the `apikey` parameters below.
+
 ### yourls
 
-When using YOURLS as a `"urlshortener"` config item:
+When using YOURLS as a `urlshortener` config item:
 - By default, `urlshortener` will point to the YOURLS API URL, with or without
   credentials, and will be visible in public on the PrivateBin web page.
   Only use this if you allow short URL creation without credentials.
