@@ -99,7 +99,7 @@ Size limit per paste and comment in bytes, defaults to 10 Mibibytes (10485760 by
 
 ### template
 
-PrivateBin template to use, the default one is `bootstrap`. The templates can be found in the folder `tpl/` and are saved as `php` files, i.e. `tpl/bootstrap5.php`.
+PrivateBin template to use, the default one is `bootstrap5`. The templates can be found in the folder `tpl/` and are saved as `php` files, i.e. `tpl/bootstrap5.php`.
 
 Currently supported templates are ([Preview](./Templates#templates-included-in-privatebin)):
 * bootstrap5
@@ -109,6 +109,11 @@ Currently supported templates are ([Preview](./Templates#templates-included-in-p
 * bootstrap-dark-page
 * bootstrap-compact
 * bootstrap-compact-page
+
+### templateselection / availabletemplates
+Optionally `templateselection` enables drop down can be enabled. It is disabled by default, as it makes use of a session cookie named "template" to persist the selected template between calls. It is deleted when the browser is closed. The drop down contains templates from the `availabletemplates` list.
+
+If the template selected by the user does not exist, the default template will be used.
 
 ### info
 
