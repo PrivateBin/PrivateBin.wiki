@@ -61,6 +61,6 @@ If you want to add your own PrivateBin image, please feel free to add it to the 
 
 You can find many more [PrivateBin images in the docker hub](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=privatebin&starCount=0).
 
-### Jeroen Geusebroek's PrivateBin ([jgeusebroek/privatebin](https://hub.docker.com/r/jgeusebroek/privatebin/))
+### Sample image (add link here)
 
-A very small (22 MiB) image, based on Alpine and it's packaged PHP and nginx versions.
+Sample description
