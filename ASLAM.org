@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيد ميلادكِ - احتفال كوني</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Noto Naskh Arabic', serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #000000 0%, #0a0a2a 30%, #1a0033 70%, #33001a 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        .galaxy {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(120, 0, 200, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(0, 150, 255, 0.1) 0%, transparent 50%);
+        }
+        
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .particle {
+            position: absolute;
+            background: radial-gradient(circle, #ffd700 0%, transparent 70%);
+            border-radius: 50%;
+            opacity: 0.7;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 30px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .crown {
+            text-align: center;
+            font-size: 4rem;
+            color: #ffd700;
+            margin-bottom: 20px;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.7);
+            animation: crownGlow 3s infinite alternate;
+        }
+        
+        @keyframes crownGlow {
+            0% { text-shadow: 0 0 20px rgba(255, 215, 0, 0.5); }
+            100% { text-shadow: 0 0 40px rgba(255, 215, 0, 0.9), 0 0 60px rgba(255, 100, 100, 0.5); }
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+        }
+        
+        .title {
+            font-size: 4.5rem;
+            background: linear-gradient(to right, #ffd700, #ff6b6b, #c77dff, #4cc9f0);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 20px;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+            letter-spacing: 3px;
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 10%;
+            width: 80%;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ffd700, #ff6b6b, #c77dff, transparent);
+            border-radius: 2px;
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            color: #ffd700;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            font-weight: 500;
+            line-height: 1.6;
+        }
+        
+        .celestial {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            margin: 60px auto;
+        }
+        
+        .orb {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #ffd700 0%, #ff8e53 30%, transparent 70%);
+            box-shadow: 
+                inset 0 0 50px rgba(255, 215, 0, 0.5),
+                0 0 80px rgba(255, 215, 0, 0.3);
+            animation: orbit 20s linear infinite;
+        }
+        
+        .orb-inner {
+            position: absolute;
+            width: 70%;
+            height: 70%;
+            top: 15%;
+            left: 15%;
+            border-radius: 50%;
+            background: radial-gradient(circle at 40% 40%, rgba(255, 255, 255, 0.9) 0%, rgba(255, 215, 0, 0.3) 40%, transparent 70%);
+            filter: blur(5px);
+        }
+        
+        @keyframes orbit {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .orbit-ring {
+            position: absolute;
+            width: 120%;
+            height: 120%;
+            top: -10%;
+            left: -10%;
+            border: 2px dashed rgba(255, 215, 0, 0.3);
+            border-radius: 50%;
+            animation: ringRotate 15s linear infinite reverse;
+        }
+        
+        @keyframes ringRotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .message-container {
+            background: rgba(10, 10, 40, 0.7);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            padding: 60px;
+            margin: 60px auto;
+            max-width: 900px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            box-shadow: 
+                0 20px 50px rgba(0, 0, 0, 0.7),
+                inset 0 0 30px rgba(255, 215, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .message-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 215, 0, 0.03) 50%, transparent 70%);
+            animation: shine 8s infinite linear;
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        
+        .birthday-message {
+            font-size: 2rem;
+            line-height: 2;
+            text-align: center;
+            color: #f5f5f5;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .gold-text {
+            color: #ffd700;
+            font-weight: 700;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .gold-text::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #ffd700, transparent);
+            transform: scaleX(0);
+            transition: transform 0.5s;
+        }
+        
+        .gold-text:hover::after {
+            transform: scaleX(1);
+        }
+        
+        .elegant-signature {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #c77dff;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 215, 0, 0.2);
+            font-weight: 700;
+            text-shadow: 0 0 20px rgba(199, 125, 255, 0.5);
+            position: relative;
+        }
+        
+        .elegant-signature::before {
+            content: '❀';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2rem;
+            color: #ffd700;
+        }
+        
+        .royal-gift {
+            width: 180px;
+            height: 180px;
+            margin: 50px auto;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.5s;
+            filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.5));
+        }
+        
+        .royal-gift:hover {
+            transform: scale(1.1) rotate(5deg);
+            filter: drop-shadow(0 0 30px rgba(255, 215, 0, 0.8));
+        }
+        
+        .gift-lid {
+            width: 180px;
+            height: 50px;
+            background: linear-gradient(45deg, #ffd700 0%, #ff8e53 100%);
+            border-radius: 15px 15px 0 0;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            z-index: 2;
+        }
+        
+        .gift-lid::before {
+            content: '';
+            position: absolute;
+            top: 25px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.5), transparent);
+        }
+        
+        .gift-box {
+            width: 180px;
+            height: 130px;
+            background: linear-gradient(45deg, #ff8e53 0%, #c77dff 100%);
+            border-radius: 0 0 15px 15px;
+            position: relative;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+        }
+        
+        .ribbon-vertical {
+            position: absolute;
+            width: 25px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.4);
+            left: 77.5px;
+            top: 0;
+            border-radius: 5px;
+        }
+        
+        .ribbon-horizontal {
+            position: absolute;
+            width: 100%;
+            height: 25px;
+            background: rgba(255, 255, 255, 0.4);
+            top: 52.5px;
+            border-radius: 5px;
+        }
+        
+        .bow {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.6);
+            top: -20px;
+            left: 70px;
+            border-radius: 50%;
+            z-index: 3;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+        
+        .gift-message {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 1.3rem;
+            color: #ffd700;
+            font-weight: 500;
+        }
+        
+        .constellation {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin: 60px 0;
+            flex-wrap: wrap;
+        }
+        
+        .star-point {
+            width: 80px;
+            height: 80px;
+            position: relative;
+        }
+        
+        .star-center {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, #ffd700 0%, transparent 70%);
+            border-radius: 50%;
+            animation: pulse 4s infinite;
+            animation-delay: calc(var(--i) * 0.8s);
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(0.8); opacity: 0.7; }
+            50% { transform: scale(1.2); opacity: 1; }
+        }
+        
+        .star-ray {
+            position: absolute;
+            width: 2px;
+            height: 40px;
+            background: linear-gradient(to top, #ffd700 0%, transparent 100%);
+            top: 20px;
+            left: 39px;
+            transform-origin: bottom center;
+        }
+        
+        .star-ray:nth-child(1) { transform: rotate(0deg); }
+        .star-ray:nth-child(2) { transform: rotate(45deg); }
+        .star-ray:nth-child(3) { transform: rotate(90deg); }
+        .star-ray:nth-child(4) { transform: rotate(135deg); }
+        .star-ray:nth-child(5) { transform: rotate(180deg); }
+        .star-ray:nth-child(6) { transform: rotate(225deg); }
+        .star-ray:nth-child(7) { transform: rotate(270deg); }
+        .star-ray:nth-child(8) { transform: rotate(315deg); }
+        
+        .floating-message {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: rgba(10, 10, 40, 0.8);
+            border: 1px solid rgba(255, 215, 0, 0.4);
+            border-radius: 15px;
+            padding: 20px;
+            width: 280px;
+            backdrop-filter: blur(10px);
+            animation: float 8s infinite ease-in-out;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            z-index: 10;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(1deg); }
+            50% { transform: translateY(-20px) rotate(-1deg); }
+        }
+        
+        .floating-text {
+            font-size: 1.1rem;
+            color: #ffd700;
+            text-align: center;
+            line-height: 1.6;
+        }
+        
+        .music-control {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            background: rgba(10, 10, 40, 0.8);
+            border: 1px solid rgba(255, 215, 0, 0.4);
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        .music-control:hover {
+            transform: scale(1.1);
+            border-color: #ffd700;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+        }
+        
+        .music-control i {
+            font-size: 1.8rem;
+            color: #ffd700;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px;
+            margin-top: 60px;
+            color: #aaa;
+            font-size: 1.1rem;
+            border-top: 1px solid rgba(255, 215, 0, 0.2);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .fireworks {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        @media (max-width: 992px) {
+            .title { font-size: 3.2rem; }
+            .birthday-message { font-size: 1.6rem; }
+            .message-container { padding: 40px; }
+            .celestial { width: 250px; height: 250px; }
+            .crown { font-size: 3rem; }
+        }
+        
+        @media (max-width: 768px) {
+            .title { font-size: 2.5rem; }
+            .birthday-message { font-size: 1.4rem; }
+            .message-container { padding: 30px; }
+            .celestial { width: 200px; height: 200px; }
+            .crown { font-size: 2.5rem; }
+            .subtitle { font-size: 1.4rem; }
+        }
+        
+        .gold-border {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 2px solid transparent;
+            border-radius: 25px;
+            background: linear-gradient(45deg, #ffd700, #ff6b6b, #c77dff, #4cc9f0, #ffd700) border-box;
+            -webkit-mask: 
+                linear-gradient(#fff 0 0) padding-box, 
+                linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            animation: borderRotate 10s linear infinite;
+        }
+        
+        @keyframes borderRotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .final-reveal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 100;
+            opacity: 0;
+            pointer-events: none;
+            background: rgba(0, 0, 0, 0.9);
+        }
+        
+        .love-word {
+            font-size: 8rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, #ff6b6b, #ffd700, #c77dff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 50px rgba(255, 107, 107, 0.7);
+            letter-spacing: 10px;
+        }
+        
+        /* زر لبدء التجربة (لحل مشكلة الموسيقى) */
+        #startOverlay {
+            position: fixed; inset: 0; background: #000; z-index: 2000;
+            display: flex; justify-content: center; align-items: center;
+        }
+        .start-btn {
+            background: transparent; border: 1px solid #ffd700; color: #ffd700;
+            padding: 15px 40px; font-size: 1.5rem; cursor: pointer;
+        }
+        /* زر إغلاق شاشة أحبك */
+        .close-reveal {
+            position: absolute; top: 30px; right: 40px; font-size: 3rem;
+            color: #ffd700; cursor: pointer; z-index: 101;
+        }
+    </style>
+</head>
+<body>
+    <div id="startOverlay">
+        <button class="start-btn" onclick="startExperience()">ادخلي عالمكِ</button>
+    </div>
+
+    <div class="galaxy"></div>
+    <div class="particles" id="particles"></div>
+    
+    <div class="fireworks" id="fireworks"></div>
+    
+    <div class="music-control" id="musicControl">
+        <i class="fas fa-music"></i>
+    </div>
+    
+    <div class="final-reveal" id="finalReveal">
+        <div class="close-reveal" onclick="closeLove()">×</div>
+        <div class="love-word" id="loveWord">أحبُّكِ</div>
+    </div>
+    
+    <div class="container">
+        <div class="crown">♔</div>
+        
+        <header>
+            <h1 class="title">عيد ميلاد سعيد</h1>
+            <p class="subtitle">يومٌ تضيء فيه السماءُ ببهائك، وتتغنّى الأرضُ بقدومك</p>
+            
+            <div class="celestial">
+                <div class="orb">
+                    <div class="orb-inner"></div>
+                </div>
+                <div class="orbit-ring"></div>
+            </div>
+        </header>
+        
+        <div class="constellation">
+            <div class="star-point" style="--i:0"><div class="star-center"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div></div>
+            <div class="star-point" style="--i:1"><div class="star-center"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div></div>
+            <div class="star-point" style="--i:2"><div class="star-center"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div><div class="star-ray"></div></div>
+        </div>
+        
+        <div class="message-container">
+            <div class="gold-border"></div>
+            <div class="birthday-message">
+                <p>كلُّ عامٍ وأنتِ <span class="gold-text">نورٌ يتجدّد</span> في هذا الكون، وبهاءٌ يزيد الدنيا روعةً وجمالاً.</p>
+                <p>في يوم ميلادكِ، توقّفتِ الأقمارُ تدور، وتجمّعتِ النجومُ تحتفل، <span class="gold-text">فأنتِ أجملُ من كلِّ ما في السماء.</span></p>
+                <p>تمرُّ السنين وأنتِ <span class="gold-text">كالقمرِ تماماً</span>، تزدادينَ جمالاً كلّما مرَّ الزمان، وتعلوينَ رقياً كلّما تعاقبتِ الأيام.</p>
+                <p>عيدُ ميلادكِ ليس مجرّدَ ذكرى، بل هو <span class="gold-text">احتفالٌ كونيّ</span> بوجودِ من جعلتِ الحياةَ أغنيةً لا تنتهي.</p>
+                <p>دامَ عطاؤكِ <span class="gold-text">كالنهرِ الجاري</span>، وحنانكِ كالربيعِ الدائم، ووجودكِ كالشمسِ التي لا تغيب.</p>
+                <p>كلُّ عامٍ وأنتِ <span class="gold-text">روحٌ نقيّة</span>، وقلبٌ كبير، وإنسانةٌ تجعلُ من حولها يرونَ العالمَ أجمل.</p>
+            </div>
+            
+            <div class="elegant-signature">
+                لمن تستحقُ كلَّ النجوم في السماء<br>
+                ولمن تليقُ بها كلُّ الكلمات
+            </div>
+        </div>
+        
+        <div class="royal-gift" id="royalGift">
+            <div class="bow"></div>
+            <div class="gift-lid"></div>
+            <div class="gift-box">
+                <div class="ribbon-vertical"></div>
+                <div class="ribbon-horizontal"></div>
+            </div>
+        </div>
+        <p class="gift-message">الهدية تنتظرُ لمسةَ يدكِ</p>
+        
+        <div class="floating-message">
+            <p class="floating-text">"لو كانت الفرحةُ نجوماً، لجعلتُ كلَّ النجومِ في عيدِ ميلادكِ"</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>❈ عيدُ ميلادٍ يليقُ بمن هي أجملُ من كلِّ ما في الخيال ❈</p>
+        <p>كلُّ عامٍ وأنتِ أغلى ما في الوجود</p>
+    </footer>
+    
+    <audio id="backgroundMusic" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-a-very-happy-birthday-883.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        const backgroundMusic = document.getElementById('backgroundMusic');
+        
+        function startExperience() {
+            document.getElementById('startOverlay').style.display = 'none';
+            backgroundMusic.play();
+            createParticles();
+            createRoyalFireworks();
+            runInitAnims();
+        }
+
+        function createParticles() {
+            const container = document.getElementById('particles');
+            for (let i = 0; i < 200; i++) {
+                const p = document.createElement('div');
+                p.classList.add('particle');
+                const size = Math.random() * 4 + 1;
+                p.style.width = p.style.height = `${size}px`;
+                p.style.left = `${Math.random() * 100}%`;
+                p.style.top = `${Math.random() * 100}%`;
+                container.appendChild(p);
+                anime({ targets: p, translateX: () => anime.random(-100, 100), translateY: () => anime.random(-100, 100), duration: (20 + Math.random() * 30) * 1000, easing: 'linear', loop: true });
+            }
+        }
+        
+        function createRoyalFireworks() {
+            const colors = ['#ffd700', '#ff6b6b', '#c77dff', '#4cc9f0', '#ff8e53'];
+            setInterval(() => {
+                const x = Math.random() * 100, y = Math.random() * 100, color = colors[Math.floor(Math.random() * colors.length)];
+                createExplosion(x, y, color);
+            }, 2000);
+        }
+        
+        function createExplosion(x, y, color) {
+            for (let i = 0; i < 60; i++) {
+                const p = document.createElement('div');
+                p.style.position = 'absolute'; p.style.left = `${x}%`; p.style.top = `${y}%`;
+                p.style.width = p.style.height = '6px'; p.style.borderRadius = '50%';
+                p.style.backgroundColor = color; p.style.boxShadow = `0 0 15px ${color}`;
+                document.getElementById('fireworks').appendChild(p);
+                const angle = Math.random() * Math.PI * 2, velocity = 2 + Math.random() * 3;
+                anime({ targets: p, translateX: Math.cos(angle) * velocity * 80, translateY: Math.sin(angle) * velocity * 80, opacity: [1, 0], scale: [1, 0], duration: 1500, easing: 'easeOutQuad', complete: () => p.remove() });
+            }
+        }
+
+        // التعديل المطلوب: كلمة أحبك ثابتة وتظهر فوراً
+        document.getElementById('royalGift').addEventListener('click', function() {
+            anime({
+                targets: this, scale: [1, 1.3, 0], rotate: '2turn', duration: 1500, easing: 'easeInOutQuad',
+                complete: () => {
+                    const fr = document.getElementById('finalReveal');
+                    fr.style.opacity = '1';
+                    fr.style.pointerEvents = 'all';
+                    document.getElementById('loveWord').textContent = "أحبُّكِ";
+                }
+            });
+        });
+
+        function closeLove() {
+            const fr = document.getElementById('finalReveal');
+            fr.style.opacity = '0';
+            fr.style.pointerEvents = 'none';
+            anime({ targets: '#royalGift', scale: 1, rotate: '0deg', opacity: 1, duration: 1000 });
+        }
+
+        function runInitAnims() {
+            anime({ targets: '.title', opacity: [0, 1], translateY: [-50, 0], duration: 2000, easing: 'easeOutQuint' });
+            anime({ targets: '.crown', opacity: [0, 1], translateY: [-30, 0], duration: 1500, delay: 500 });
+            anime({ targets: '.birthday-message p', opacity: [0, 1], translateY: [30, 0], delay: anime.stagger(400), duration: 1200 });
+        }
+
+        document.getElementById('musicControl').addEventListener('click', () => {
+            if (backgroundMusic.paused) { backgroundMusic.play(); } else { backgroundMusic.pause(); }
+        });
+    </script>
+</body>
+</html>
