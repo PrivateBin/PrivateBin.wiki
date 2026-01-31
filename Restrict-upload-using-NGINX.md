@@ -9,6 +9,7 @@ Alternative methods/solutions [are described in this FAQ question](FAQ#how-can-i
 ## Setup
 1. Create your credentials file at: `/etc/nginx/.htpasswd`. You can use the [htpasswd](https://linux.die.net/man/1/htpasswd) tool, tutorial [here](https://www.cyberciti.biz/faq/create-update-user-authentication-files/).
 2. Use the following NGINX configuration, make sure you replace `server_name` and configure HTTPS:
+> [!WARNING]
 > **Attention:** The [config listed on this page, was insecure for some time](https://github.com/PrivateBin/PrivateBin/discussions/1040) and was revised! Please update your configuration if you still use an insecure old version.
 
 ```nginx
