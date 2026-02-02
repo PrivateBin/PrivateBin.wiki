@@ -2,7 +2,7 @@ PrivateBin comes with multiple templates and of course you can also create your 
 
 ## Creating templates
 
-For beginners it is suggested to copy `tpl/bootstrap.php` and adapt it to your design. You can put the HTML of your template into a PHP file in the directory `tpl`, i.e. `tpl/myawesometemplate.php`.
+For beginners it is suggested to copy `tpl/bootstrap5.php` and adapt it to your design. You can put the HTML of your template into a PHP file in the directory `tpl`, i.e. `tpl/myawesometemplate.php`.
 
 If you don't reuse existing external resources (CSS, images, etc.) in your PrivateBin template, we suggest to put CSS and fonts into a subfolder at `css/myawesometemplate`, images into a subfolder at `img/myawesometemplate` and javascript libraries into the folder `js` (if these are publicly available libraries, it is suggested to include the version number in the file name, to ensure they are reloaded in your visitors browser when you upgrade them).
 
