@@ -175,16 +175,16 @@ Last but not least configure Apache httpd itself.
     MaxRequestsPerChild 10000
     KeepAlive on
     KeepAliveTimeout 120
-    <Directory "/var/www/html/paste/data">
+    <Directory "/var/www/privatebin/data">
      Require all denied
     </Directory>
-    <Directory "/var/www/html/paste/tmp">
+    <Directory "/var/www/privatebin/tmp">
      Require all denied
     </Directory>
-    <Directory "/var/www/html/paste/cfg">
+    <Directory "/var/www/privatebin/cfg">
      Require all denied
     </Directory>
-    <Directory "/var/www/html/paste/lib">
+    <Directory "/var/www/privatebin/lib">
      Require all denied
     </Directory>
      ExpiresActive On
@@ -204,19 +204,46 @@ Last but not least configure Apache httpd itself.
 
 ## Installation
 
-Download the [latest version of PrivateBin](https://github.com/PrivateBin/PrivateBin/releases/latest) and extract it to `/var/www/html/paste`.
+Download the [latest version of PrivateBin](https://github.com/PrivateBin/PrivateBin/releases/latest) and extract it to `/var/www/privatebin`.
 
-Create directories needed by PrivateBin, update permissions and (re)start httpd:
+### Create directories needed by PrivateBin, update permissions and (re)start httpd:
 
-    cd /var/www/html/paste
-    mkdir data
-    mkdir tmp
     chown apache:apache *
-    semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/html/paste/tmp(/.*)?"
-    semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/html/paste/data(/.*)?"
     systemctl restart httpd
 
-Update selinux after some time with:
+### Change context — Set the SELinux security context on files/directories
+    
+```bash
+chcon -Rv -t httpd_sys_rw_content_t /var/www/privatebin
+```
+
+Breaking down the flags:
+
+`-R` = Recursive
+`-t` = Type of SELinux context
+
+SELinux contexts have four parts (user:role:type:level), and type is the one that matters most for access control. `httpd_sys_rw_content_t `specifically tells SELinux that web server processes are allowed to read and write this content.
+
+The common httpd types:
+
+`httpd_sys_content_t` — web server can read only
+`httpd_sys_rw_content_t` — web server can read and write
+`httpd_sys_script_exec_t` — web server can execute these as scripts
+
+#### Verify permissions
+
+`ls -Zd /var/www/privatebin`
+
+### Make changes permanent
+
+`chcon` changes are not persistent across a full filesystem relabel, i.e. if someone runs `restorecon -R / or touches /.autorelabel`. For a permanent fix use `semanage fcontext` and `restorecon`:
+
+```bash
+semanage fcontext -a -t httpd_sys_rw_content_t "/var/www/privatebin(/.*)?"
+restorecon -R /var/www/privatebin
+```
+
+### Update selinux after some time with:
 
     cd /var/log/audit
     grep hugetlbfs audit.log | audit2allow -M hugetlbfs
@@ -226,10 +253,10 @@ Update selinux after some time with:
 
 If using nginx with naxsi on your reverse proxy, add these whitelist_rules:
 
-    BasicRule wl:1015 "mz:$URL:/paste/|$BODY_VAR:data";
-    BasicRule wl:1315 "mz:$URL:/paste/|$HEADERS_VAR:cookie";
-    BasicRule wl:1001 "mz:$URL:/paste/|$BODY_VAR:data";
-    BasicRule wl:1009 "mz:$URL:/paste/|$BODY_VAR:data";
-    BasicRule wl:1009 "mz:$URL:/paste/|$BODY_VAR:nickname";
-    BasicRule wl:1001 "mz:$URL:/paste/|$BODY_VAR:nickname";
-    BasicRule wl:1015 "mz:$URL:/paste/|$BODY_VAR:nickname";
+    BasicRule wl:1015 "mz:$URL:/privatebin/|$BODY_VAR:data";
+    BasicRule wl:1315 "mz:$URL:/privatebin/|$HEADERS_VAR:cookie";
+    BasicRule wl:1001 "mz:$URL:/privatebin/|$BODY_VAR:data";
+    BasicRule wl:1009 "mz:$URL:/privatebin/|$BODY_VAR:data";
+    BasicRule wl:1009 "mz:$URL:/privatebin/|$BODY_VAR:nickname";
+    BasicRule wl:1001 "mz:$URL:/privatebin/|$BODY_VAR:nickname";
+    BasicRule wl:1015 "mz:$URL:/privatebin/|$BODY_VAR:nickname";
