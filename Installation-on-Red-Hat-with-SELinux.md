@@ -217,17 +217,20 @@ Download the [latest version of PrivateBin](https://github.com/PrivateBin/Privat
 chcon -Rv -t httpd_sys_rw_content_t /var/www/privatebin
 ```
 
-Breaking down the flags:
+**Breaking down the flags:**
 
 `-R` = Recursive
+
 `-t` = Type of SELinux context
 
 SELinux contexts have four parts (user:role:type:level), and type is the one that matters most for access control. `httpd_sys_rw_content_t `specifically tells SELinux that web server processes are allowed to read and write this content.
 
-The common httpd types:
+**The common httpd types:**
 
 `httpd_sys_content_t` — web server can read only
+
 `httpd_sys_rw_content_t` — web server can read and write
+
 `httpd_sys_script_exec_t` — web server can execute these as scripts
 
 #### Verify permissions
@@ -245,9 +248,11 @@ restorecon -R /var/www/privatebin
 
 ### Update selinux after some time with:
 
-    cd /var/log/audit
-    grep hugetlbfs audit.log | audit2allow -M hugetlbfs
-    semodule -i hugetlbfs.pp
+```bash
+cd /var/log/audit
+grep hugetlbfs audit.log | audit2allow -M hugetlbfs
+semodule -i hugetlbfs.pp
+```
 
 ## Nginx/Naxsi
 
