@@ -36,11 +36,13 @@ Often a dynamic value should be inserted into the message. In these cases the me
 
 Many languages use plural forms and some even more then one. For number dependent messages, an array of strings instead of a string can be set in the value of an attribute. Each language has a rule to decide which element from the array to use, given a certain number. Most languages will have the singular in the first position and the plural in the second. Here is an example for French:
 
-    {
-    [...]
-        "%d seconds": ["%d seconde", "%d secondes"],
-    [...]
-    }
+```js
+{
+// [...]
+    "%d seconds": ["%d seconde", "%d secondes"],
+// [...]
+}
+```
 
 Some languages can have more then one plural forms. Which form to use, depending on a given number, is [decided based on a formula](http://localization-guide.readthedocs.org/en/latest/l10n/pluralforms.html).
 
@@ -58,9 +60,11 @@ For the language labels displayed in the optional language selection drop down m
 
 If you provide translations for one of the languages not included in the list, you need to add it in there. Create a new property with a (not yet existing) ISO code and the language labels in its native form and translated to English, as in the example below:
 
-    {
-    [...]
-        "qp": ["tlhIngan Hol", "Klingon"],
-        "13": ["1337 5934|<", "Leetspeak"],
-    [...]
-    }
+```js
+{
+// [...]
+    "qp": ["tlhIngan Hol", "Klingon"],
+    "13": ["1337 5934|<", "Leetspeak"],
+// [...]
+}
+```
