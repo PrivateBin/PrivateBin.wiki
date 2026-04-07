@@ -45,7 +45,7 @@ paste_aadata_json = [
 ]
 ```
 Comments are similar, but slightly different. [[ref](https://github.com/PrivateBin/PrivateBin/blob/master/js/types.jsonld#L24)]  [[ref2](https://github.com/PrivateBin/PrivateBin/blob/master/js/comment.jsonld#L28)]
-```
+```js
 comment_data_json = {
     "comment": "text content of the comment",
     "nickname": "comment_maker_nick"
@@ -136,7 +136,7 @@ The main changes in this over version 1 are:
 - proper use of [adata for authenticating](http://web.cs.ucdavis.edu/~rogaway/papers/ad.pdf) the meta data. Clients can be sure the server didn't change the static parts created with the paste. The dynamic parts of the meta data is stored separately.
 
 Paste format:
-```
+```json
 {
     "v": 2,
     "adata": paste_aadata,
@@ -184,7 +184,7 @@ Before PrivateBin version 1.0 the `cipher_mode` was "ccm", from version 1.0 onwa
 
 This format uses 1000 iterations for key derivation when creating new messages, but it can read messages with a higher iteration count.
 
-```
+```js
 kdf_iterations = 1000
 cipher_data = {"iv": cipher_iv,
                "v": 1,
