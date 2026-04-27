@@ -141,9 +141,12 @@ true                | set, e.g. to "fr" | set     | uses browser language or the
 
 ### urlshortener
 
-Optionally PrivateBin can offer a link to a URL shortener service after a new paste is created. It is strongly suggested to only ever use this with self-hosted shortener services as this will leak the pastes encryption key to the service entered here.
+Optionally PrivateBin can offer a link to a URL shortener service after a new paste is created. Please note that this will leak the pastes encryption keys to the service configured here.
 
-Users are advised to _use a password_ when using a URL shortener so the paste can't be decrypted by third parties using the URL based key alone.
+> [!CAUTION]
+> As [explained in the Readme of the project](https://github.com/PrivateBin/PrivateBin#what-it-doesnt-provide) the URL is, by default, everything that protects the content of the paste.
+> Users are thus advised to _use a password_ when using a URL shortener, so the paste cannot be decrypted by third parties using the URL-based key alone.
+> For this reason, the PrivateBin maintainers generally strongly advise **against** using an URL shorter, especially URL shorteners that are not self-hosted and under your own control.
 
 The URL shortener integration now works in following way once you set the urlshortener value in conf.php:
 
