@@ -16,8 +16,8 @@ User created paste content. This is to be encrypted. [[ref](https://github.com/P
 paste_data: UTF-8 string containing a JSON structure with the different components of the paste
 paste_data_json = {
     "paste": "text content of the paste",
-    "attachment": "[data URI as per RFC 2397]",
-    "attachment_name": "filename.ext",
+    "attachment": ["[data URI as per RFC 2397]"],
+    "attachment_name": ["filename.ext"],
     "children": [
         "paste_id#key",
         "https://example.com/"
