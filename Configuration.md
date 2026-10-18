@@ -200,6 +200,19 @@ The equivalent for Apache, in `.htaccess`, is:
 
 Optionally, when using a URL shortener and the option `urlshortener` is set, whether to shorten the URL by default when a new document is created, defaults to false.
 
+### chhoto
+
+Chhoto requires you to make a post call with a generated API key.
+use this section to setup the API key and URL. In order to use this section,
+`urlshortener` needs to point to the base URL of your PrivateBin
+instance with "?shortenviachhoto&link=" appended. For example:
+```
+urlshortener = "${basepath}?shortenviachhoto&link="
+```
+
+This URL will in turn call Chhoto on the server side, using the URL from
+`apiurl` and the API Key from the `apikey` parameters below.
+
 ### shlink
 
 Shlink requires you to make a post call with a generated API key.
@@ -210,7 +223,7 @@ instance with "?shortenviashlink&link=" appended. For example:
 urlshortener = "${basepath}?shortenviashlink&link="
 ```
 
-This URL will in turn call YOURLS on the server side, using the URL from
+This URL will in turn call Shlink on the server side, using the URL from
 `apiurl` and the API Key from the `apikey` parameters below.
 
 ### yourls
