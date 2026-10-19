@@ -103,12 +103,6 @@ PrivateBin template to use, the default one is `bootstrap5`. The templates can b
 
 Currently supported templates are ([Preview](./Templates#templates-included-in-privatebin)):
 * bootstrap5
-* bootstrap
-* bootstrap-page
-* bootstrap-dark
-* bootstrap-dark-page
-* bootstrap-compact
-* bootstrap-compact-page
 
 ### templateselection / availabletemplates
 Optionally `templateselection` enables drop down can be enabled. It is disabled by default, as it makes use of a session cookie named "template" to persist the selected template between calls. It is deleted when the browser is closed. The drop down contains templates from the `availabletemplates` list.
@@ -238,6 +232,14 @@ When using YOURLS as a `urlshortener` config item:
   `urlshortener = "${basepath}?shortenviayourls&link="`
   This URL will in turn call YOURLS on the server side, using the URL from
   `apiurl` and the "access signature" from the `signature` parameters below.
+
+### qrcode
+
+The `qrcode` option enables or disables the QR code sharing feature, defaults to true.
+
+### email
+
+The `email` option enables or disables the email sharing feature, defaults to true.
 
 ### icon
 
