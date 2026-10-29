@@ -21,36 +21,3 @@ To enable the use of a template, configure its name (without the `.php` ending) 
 This is a [bootstrap 5 CSS](http://getbootstrap.com/) based PrivateBin template and the default as of 2.0.0:
 
 ![bootstrap5 PrivateBin template](https://privatebin.info/img/1.7.3/bootstrap5.png)
-
-### bootstrap
-
-This is a [bootstrap 3 CSS](http://getbootstrap.com/) based PrivateBin template and was the default as of 0.20 until 1.7.8:
-
-![bootstrap PrivateBin template](https://privatebin.info/img/1.0/bootstrap.png)
-
-### bootstrap-compact
-
-This is a slightly modified template based on the bootstrap one above. It moves some options into a drop down and the navigation floats fixed to the top, even when scrolling down:
-
-![bootstrap-compact PrivateBin template](https://privatebin.info/img/1.0/bootstrap-compact.png)
-
-
-### bootstrap-page
-
-Not everybody liked the order of the "New" and "Send" buttons so they were switched for usability reasons. For those preferring the order as in the classic "page"-template there is this bootstrap CSS based theme:
-
-![bootstrap PrivateBin template](https://privatebin.info/img/1.0/bootstrap-page.png)
-
-
-### bootstrap-dark
-
-Based on the [darkstrap](https://github.com/danneu/darkstrap) bootstrap CSS theme, this is a dark PrivateBin template:
-
-![bootstrap PrivateBin template](https://privatebin.info/img/1.0/bootstrap-dark.png)
-
-
-### bootstrap-dark-page
-
-Not everybody liked the order of the "New" and "Send" buttons so they were switched for usability reasons. For those preferring the order as in the classic "page"-template there is this [darkstrap](https://github.com/danneu/darkstrap) based theme:
-
-![bootstrap PrivateBin template](https://privatebin.info/img/1.0/bootstrap-dark-page.png)
