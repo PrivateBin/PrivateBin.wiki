@@ -175,14 +175,18 @@ Note that the `.gitignore` will exclude all non-PHP files in the vendor dir when
 
 ### Subresource Integrity for Javascript resources
 
-Because we implemented [Subresource Integrity (SRI)](https://www.w3.org/TR/SRI/), the SRI hashes in the templates need to be regenerated after each change of any JavaScript file. To make this easy, we implemented a mechanism for this into the PHP unit testing bootstrap process. After changing any JavaScript file, update the SRI hashes as follows:
+Because we implemented [Subresource Integrity (SRI)](https://www.w3.org/TR/SRI/), every JavaScript file the browser loads has its SHA-512 hash listed in the `sri` array of [`lib/Configuration.php`](https://github.com/PrivateBin/PrivateBin/blob/master/lib/Configuration.php). Browsers refuse to run a file whose hash doesn't match.
 
-1. Run the PHP unit tests, as described above
-2. Deploy the updated JavaScript file(s) _and_ the updated templates to your webserver
+**You don't need to update these hashes in your pull requests.** After every merge or push into the `master` branch, the [`sri.yml`](https://github.com/PrivateBin/PrivateBin/blob/master/.github/workflows/sri.yml) GitHub workflow regenerates them and commits the result. Leaving them out of pull requests also avoids merge conflicts between pull requests that change the same JavaScript file.
 
-If you do not have PHP runtime in your local development environment, there are 2 other ways to generate SRI:
+To test your JavaScript changes in a browser, regenerate the hashes locally (requires a PHP runtime):
 
-1. You may run `openssl dgst -sha512 -binary js/privatebin.js | openssl enc -base64` from the project main folder to generate SRI. This method is preferred when your development environment is Linux based. You may find this method does not work properly on Windows even if you have WSL installed, this is because your git configuration maybe converting line ending between windows style (CRLF) and Unix style (LF).
-2. You may run `await fetch('/js/privatebin.js').then(r => r.blob()).then(b => b.arrayBuffer()).then(t => crypto.subtle.digest('SHA-512', t)).then(hab => console.log(btoa(String.fromCharCode(...new Uint8Array(hab)))))` directly from your browser web console to generate SRI, after you navigate to your server with modified code deployed. This method is guaranteed to work across the platforms but require your own valid deployment available.
+```shell
+php bin/sri
+```
 
-Of course you can also manually adjust the hashes in [`lib/Configuration.php`](https://github.com/PrivateBin/PrivateBin/blob/743509773122a5bbefb9eb5e9086662d43e0c955/lib/Configuration.php#L109). For more information how to do this [have a look at this article](https://scotthelme.co.uk/subresource-integrity/) or e.g. use [some online generator](https://www.srihash.org/).
+This adds entries for new JS files, drops those of removed ones and updates all changed hashes. You may commit the result or discard it with `git checkout lib/Configuration.php`, either way works. With `php bin/sri --check` the script only reports outdated hashes and exits with status 1 if there are any. The release process uses this: `make increment` updates the hashes and `make sign` refuses to tag a release with outdated hashes.
+
+If you don't have a PHP runtime available, you can calculate a hash with `openssl dgst -sha512 -binary js/privatebin.js | openssl enc -base64` or in the web console of your browser with `await fetch('/js/privatebin.js').then(r => r.arrayBuffer()).then(b => crypto.subtle.digest('SHA-512', b)).then(h => console.log(btoa(String.fromCharCode(...new Uint8Array(h)))))`. Beware that git on Windows may convert line endings, which changes the hash.
+
+If you run your own instance with deliberately changed JavaScript files, don't edit `lib/Configuration.php`, as an update would overwrite it. Instead, set the hashes of the changed files in the `[sri]` section of your `cfg/conf.php`, prefixed with `sha512-`, as shown in [`cfg/conf.sample.php`](https://github.com/PrivateBin/PrivateBin/blob/master/cfg/conf.sample.php).

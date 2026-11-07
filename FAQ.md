@@ -298,7 +298,7 @@ Accidental changes to these files may be done on-transit (see the other FAQ ques
 * Check that any potential reverse proxy does not modify or cache (and optimize) the files. Flushing the cache by restarting your server may help.
 * If this does not help, there might be someone/something else interfering with these files. Most likely this is a (reverse) proxy, such as Cloudflare, certain VPNs, data saver modes in your client, etc. Try to use it from a different internet connection and a different device to figure out what is manipulating the files and if you can disable/circumvent it.
 
-When changing the JS files (or adding new ones) is deliberate, you need to [regenerate the SRI hashes](./Development#subresource-integrity-for-javascript-resources) in your template, so that they match the updated files.
+When changing the JS files (or adding new ones) is deliberate, you need to [set the SRI hashes](./Development#subresource-integrity-for-javascript-resources) of the changed files in the `[sri]` section of your configuration, so that they match the updated files.
 
 ### What are the recommended file and folder permissions for Privatebin?
 
