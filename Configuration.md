@@ -266,6 +266,10 @@ Notes:
   async functions and display an error if not and for Chrome to enable
   webassembly support (used for zlib compression). You can remove it if Chrome
   doesn't need to be supported and old browsers don't need to be warned.
+- Out of the box, the built-in PDF preview feature is broken in modern browsers.
+  If you want it to work, you have to edit the default `cspheader` used by
+  PrivateBin, by uncommenting it in the config file and replacing the section
+  starting from `sandbox` with instead `frame-src blob:`.
 
 ### zerobincompatibility
 
